@@ -1,0 +1,37 @@
+{
+  "name": "lemon-license-exit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Drop-in replacement for the Lemon Squeezy License API (activate/validate/deactivate) that issues keys from Stripe webhooks. Node, Cloudflare Workers (D1) and Postgres.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "start": "node --experimental-strip-types src/node.ts",
+    "import": "node --experimental-strip-types scripts/import.ts",
+    "d1:migration": "node --experimental-strip-types scripts/gen-d1-migration.ts",
+    "export-sql": "node --experimental-strip-types scripts/export-sql.ts"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.13",
+    "hono": "^5.0.3"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@electric-sql/pglite": "^0.6.3",
+    "@lemonsqueezy/lemonsqueezy.js": "^4.0.0",
+    "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
+    "embedded-postgres": "^18.7.0-beta.19",
+    "esbuild": "^0.28.2",
+    "miniflare": "^4.20260730.0",
+    "pg": "^8.23.1",
+    "stripe": "^23.4.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

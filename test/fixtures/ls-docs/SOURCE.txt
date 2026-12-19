@@ -1,0 +1,2 @@
+Response examples copied from docs.lemonsqueezy.com/api/license-api and /api/license-keys on 2026-12-20.
+The docs page obfuscates emails, so customer_email is replaced with customer@example.com. Nothing else is edited.

@@ -1,0 +1,16 @@
+name = "lemon-license-exit"
+main = "src/worker.ts"
+compatibility_date = "2026-07-01"
+
+# Point your shipped apps at this Worker instead of https://api.lemonsqueezy.com
+[[d1_databases]]
+binding = "DB"
+database_name = "licenses"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[vars]
+DISABLE_ON_REFUND = "true"
+KEY_CASE = "lower"
+# PRICE_MAP = '{"price_...":{"store_id":1,"product_id":4,"product_name":"...","variant_id":5,"variant_name":"Default","activation_limit":3}}'
+# Secrets: wrangler secret put STRIPE_WEBHOOK_SECRET  (and STRIPE_SECRET_KEY if you want success-page fulfilment)
