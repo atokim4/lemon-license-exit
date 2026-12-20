@@ -1,0 +1,162 @@
+[
+ {
+  "repo": "github.com/reversenseorg/dexcalibur",
+  "commit": "2408f791ba869e7dba8f901332e44a5fee96a973",
+  "label": "not_ls",
+  "uses_sdk": false,
+  "hardcodes_host": false,
+  "evidence": "src/organization/OrganizationManager.ts: activateLicense is internal org subscription/scan activation via AuditManager; no Lemon Squeezy"
+ },
+ {
+  "repo": "github.com/borghei/Claude-Skills",
+  "commit": "8af464db1719d78007b18bb60079f805ab857739",
+  "label": "tooling_or_docs",
+  "uses_sdk": false,
+  "hardcodes_host": false,
+  "evidence": "engineering/saas-scaffolder/scripts/saas_scaffolder.py: AI skill scaffolder that writes @lemonsqueezy/lemonsqueezy.js dep and LEMONSQUEEZY_* env vars into generated projects"
+ },
+ {
+  "repo": "github.com/pay-rails/pay",
+  "commit": "1c4eb985a243fa3ece4f8e9e92b5af30a7dacae4",
+  "label": "tooling_or_docs",
+  "uses_sdk": false,
+  "hardcodes_host": false,
+  "evidence": "docs/lemon_squeezy/2_javascript.md: Pay gem (payment abstraction library) docs for lemon.js overlay; test dummy layout loads lemon.js"
+ },
+ {
+  "repo": "github.com/caioricciuti/ch-ui",
+  "commit": "6307def7754f9e6c8e20fa9251305f37b3a34a0b",
+  "label": "not_ls",
+  "uses_sdk": false,
+  "hardcodes_host": false,
+  "evidence": "ui/src/lib/stores/license.svelte.ts: activates signed license via own /api/license/activate and license.ch-ui.com; no Lemon Squeezy"
+ },
+ {
+  "repo": "github.com/futantan/OpenGpt",
+  "commit": "20b1a3341454a4b89ddd1836333ec7c2bd70d953",
+  "label": "server_license",
+  "uses_sdk": false,
+  "hardcodes_host": true,
+  "evidence": "src/utils/lemon.ts: fetch api.lemonsqueezy.com/v1/licenses/activate|validate with server env LEMON_API_KEY, instance_name open-gpt.app, exposed via /api/check-license-key in hosted Next.js app"
+ },
+ {
+  "repo": "github.com/lmsqueezy/laravel",
+  "commit": "7e8721ddb9e855629d9cbe54a75702838732d940",
+  "label": "tooling_or_docs",
+  "uses_sdk": false,
+  "hardcodes_host": true,
+  "evidence": "lmsqueezy/laravel: official LS Laravel package; src/LemonSqueezy.php API const api.lemonsqueezy.com/v1, tests/Feature/LicenseTest.php fakes licenses/activate"
+ },
+ {
+  "repo": "github.com/PostHog/posthog",
+  "commit": "91bf421c3992a75773e7b2a5194978f76b57fa22",
+  "label": "tooling_or_docs",
+  "uses_sdk": false,
+  "hardcodes_host": true,
+  "evidence": "products/warehouse_sources/sources/lemon_squeezy/source.py: PostHog data-warehouse connector importing LS data; not selling through LS"
+ },
+ {
+  "repo": "github.com/eliautobot/my-virtual-office",
+  "commit": "79355ce932d604fa042116cbb6eff5fcbf57619e",
+  "label": "shipped_client",
+  "uses_sdk": false,
+  "hardcodes_host": true,
+  "evidence": "app/license.py: self-hosted Docker app calls api.lemonsqueezy.com/v1/licenses/activate|validate|deactivate directly"
+ },
+ {
+  "repo": "github.com/purocean/yn",
+  "commit": "1d6c00f1cec4a8aeda81e2c1e441108ce7aee02d",
+  "label": "not_ls",
+  "uses_sdk": false,
+  "hardcodes_host": false,
+  "evidence": "src/renderer/others/premium.ts: activateLicense calls vendor's own /api/premium license server; no Lemon Squeezy"
+ },
+ {
+  "repo": "github.com/jeffstric/ZJT",
+  "commit": "ec4c9a275b35eda907002c644bdfc38207261154",
+  "label": "not_ls",
+  "uses_sdk": false,
+  "hardcodes_host": false,
+  "evidence": "web/js/admin.js: activateLicense posts to own /api/admin/commercial-license/* token lease backend; no Lemon Squeezy"
+ },
+ {
+  "repo": "github.com/14790897/paper-ai",
+  "commit": "4205508bb02db7a1c11230a62b15bed4e4696b6a",
+  "label": "billing_only",
+  "uses_sdk": false,
+  "hardcodes_host": false,
+  "evidence": "app/api/lemon/callback/route.ts: webhook X-Signature HMAC verification for VIP purchases; SDK only listed in package.json, not imported"
+ },
+ {
+  "repo": "github.com/codelitdev/courselit",
+  "commit": "8d5851091ac2ee34db1a0ab25f09ad759b4b869b",
+  "label": "billing_only",
+  "uses_sdk": false,
+  "hardcodes_host": true,
+  "evidence": "apps/web/components/public/payments/checkout.tsx: lemon.js overlay checkout; apps/web/payments/lemonsqueezy-payment.ts calls api.lemonsqueezy.com/v1 for checkouts, no license API"
+ },
+ {
+  "repo": "github.com/pipeshub-ai/pipeshub-ai",
+  "commit": "43724d1a8b88f5492d2b1c231d29659ae1d6306a",
+  "label": "not_ls",
+  "uses_sdk": false,
+  "hardcodes_host": false,
+  "evidence": "backend/nodejs/apps/src/ee/modules/license/license-billing.ts: POST /v1/licenses/activate against vendor's own pay.pipeshub.com billing service; no LS reference"
+ },
+ {
+  "repo": "github.com/22kk12/mengwei-local-leads-workbench",
+  "commit": "974b026d4dce196cbb318013a3c0119b361dbbc0",
+  "label": "not_ls",
+  "uses_sdk": false,
+  "hardcodes_host": false,
+  "evidence": "backend/tests/test_licenses_api.py: tests app's own /api/v1/licenses endpoints; no Lemon Squeezy"
+ },
+ {
+  "repo": "github.com/taracodlabs/aiden",
+  "commit": "bfb5c6a205acfb84180975d89e9cb4405e39046e",
+  "label": "not_ls",
+  "uses_sdk": false,
+  "hardcodes_host": false,
+  "evidence": "core/licenseManager.ts: activate/validate/deactivate against vendor's own api.taracod.com; no Lemon Squeezy"
+ },
+ {
+  "repo": "github.com/getdokan/dokan",
+  "commit": "43aca6478553e46892b5f43ce4f86e144aac2945",
+  "label": "not_ls",
+  "uses_sdk": false,
+  "hardcodes_host": false,
+  "evidence": "tests/pw/tests/e2e/license/licensePage.ts: Playwright UI helper clicking Dokan Activate License button; no Lemon Squeezy"
+ },
+ {
+  "repo": "github.com/Endermanch/Windows11OOBE",
+  "commit": "60d8968b1c962ce6c9da3de0a150bd00f051b35a",
+  "label": "not_ls",
+  "uses_sdk": false,
+  "hardcodes_host": false,
+  "evidence": "js/deviceUser.js: Windows OOBE deviceUserManager.activateLicenseAsync wrapper; unrelated"
+ },
+ {
+  "repo": "github.com/d-ivashchuk/cascade",
+  "commit": "336691c97e6bf08b1bd8c027c52b147f775e100d",
+  "label": "tooling_or_docs",
+  "uses_sdk": true,
+  "hardcodes_host": false,
+  "evidence": "src/app/layout.tsx loads lemon.js; src/server/api/routers/payment-management.ts imports SDK for subscriptions; open-source SaaS template"
+ },
+ {
+  "repo": "github.com/Tavotto/Tavotto",
+  "commit": "611a33000e03c70cbce063b3d40d92cc708e99b3",
+  "label": "not_ls",
+  "uses_sdk": false,
+  "hardcodes_host": false,
+  "evidence": "web/src/store/licenseStore.ts: activateLicense from @/lib/api to own backend; engine/license.py uses license.tavotto.cn"
+ },
+ {
+  "repo": "github.com/mrbizarro/Phosphene",
+  "commit": "84edb9496ff211756348865bf94bee6d2d2f22b6",
+  "label": "not_ls",
+  "uses_sdk": false,
+  "hardcodes_host": false,
+  "evidence": "pro_licence.py: LS-shaped /api/v1/licenses/* paths but against vendor's own phosphene.video licence server; no LS reference"
+ }
+]

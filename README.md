@@ -95,6 +95,38 @@ subscription that was cancelled before its checkout event arrived produces a key
 idempotent on the Checkout Session id through a UNIQUE column, so webhook retries, duplicate deliveries and the success page
 all end up with the same single key.
 
+## Who this hits: a census of public repos
+
+On 2026-12-20 I searched Sourcegraph's public index for License API calls, `activateLicense(`/`validateLicense(`, the
+official SDK, the lemon.js overlay and webhook signing. That gave 128 repos, each pinned to a commit and read from the
+codeload tarball at that commit. A rule-based classifier (`census/classify.py`) put each repo in a class:
+
+| Class | Repos |
+| --- | --- |
+| License API called from code that runs on someone else's machine (desktop app, browser extension, mobile app, WordPress plugin, self-hosted server) | 15 |
+| License API called only from the vendor's own backend | 8 |
+| Checkout, subscriptions or webhooks only, no license calls | 24 |
+| SDKs, templates, docs, connectors | 14 |
+| Not Lemon Squeezy (a function that happens to be named `activateLicense`, other vendors) | 66 |
+| Excluded (not a seller) | 1 |
+
+The 15 are the ones that can't be fixed by a server deploy: they break the day after the shutdown unless their users have
+installed an update by then. By hand: 2 browser extensions, 5 desktop apps, 1 Android app, 1 WordPress plugin, 6
+self-hosted servers. All 15 have `api.lemonsqueezy.com` written into their own code, and none of them uses the official SDK.
+Only one loads its license base URL from remote config, with the hard-coded host as a fallback. That one can move without
+shipping a release. One self-hosted app already puts its own proxy in front of the License API, so it can move with a
+server deploy.
+
+How the labels were checked: before the classifier was tuned, a separate pass sampled 20 repos with a fixed seed, labelled
+them by hand, and froze the labels (`census/heldout.json`, sha256 in `census/heldout.sha256`). The classifier was tuned only
+on the other 108 repos, then its hash was frozen (`census/classify.frozen.sha256`) and it was scored once. It matched 18 of
+the 20 hand labels. Both misses involved an LS integration with no License API calls: a data-warehouse connector it called
+billing, and a webhook-only app it missed. Six labels were corrected by hand after reading the code. Each correction has
+a written reason in `census/finalize.py`. Every repo, commit and label is in `census/final.json`.
+
+Limits: Sourcegraph indexes a subset of GitHub, so this is a floor and not a total. Private and closed-source apps, which
+is most paid software, aren't counted at all.
+
 ## Updating your app
 
 This is the part nobody can do for you: shipped binaries call `api.lemonsqueezy.com`, and that host won't forward anything.
@@ -114,7 +146,7 @@ Ship an update that points somewhere you control before March 31, 2027, and give
 
 ## Tests
 
-`npm test` runs 76 tests: the License API contract on SQLite and Postgres (PGlite), the unmodified official SDK against the
+`npm test` runs 77 tests: the License API contract on SQLite and Postgres (PGlite), the unmodified official SDK against the
 server, the Stripe lifecycle, the importer against a fake paginated API with a 429, the real Worker bundle on workerd with a
 local D1, and a real Postgres 18 server with a 20-connection pool.
 
@@ -126,6 +158,7 @@ The races are the reason this exists, so each guard has a test that turns it off
 | same, real Worker bundle on workerd + D1, over HTTP | 3 seats | count-then-insert with an await in between oversells on SQLite |
 | same Stripe event delivered 2/5/10 times at once | 1 key | 2 keys (`UNIQUE(source_ref)` removed) |
 | official SDK `activateLicense()` | 200 | 422 (body parser that only knew `application/json`) |
+| Postgres drops the pool's idle connections (restart, failover) | next query reconnects | uncaught `57P01`, the Node process dies (no pool `error` listener) |
 
 Stripe signatures are checked with WebCrypto (works on Workers) and tested both ways against `stripe-node`.
 
@@ -147,6 +180,7 @@ src/importer/    Lemon Squeezy API import
 src/app.ts       HTTP routes (Hono)      src/node.ts / src/worker.ts   entry points
 client/          drop-in replacement for the SDK's three license calls
 test/            contract fixtures copied from the Lemon Squeezy docs, plus all the tests above
+census/          search, fetch, classifier, held-out labels and results of the repo census (Python 3, stdlib only)
 ```
 
 MIT licensed.

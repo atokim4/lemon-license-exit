@@ -1,0 +1,1649 @@
+[
+ {
+  "repo": "github.com/10cl/chatdev",
+  "commit": "a0b8bdc69d9aeb0728ae2d1a2692f6ae19b58e3b",
+  "stars": 588,
+  "queries": [
+   "kw_sdk_validate",
+   "kw_validate",
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/services/lemonsqueezy.ts",
+   "src/services/premium.ts"
+  ]
+ },
+ {
+  "repo": "github.com/14790897/paper-ai",
+  "commit": "4205508bb02db7a1c11230a62b15bed4e4696b6a",
+  "stars": 1766,
+  "queries": [
+   "sdk_import"
+  ],
+  "paths": [
+   "package.json"
+  ]
+ },
+ {
+  "repo": "github.com/1771-Technologies/lytenyte",
+  "commit": "d1cc1db4b9a4e301ebbf8417c884da50d0d81ea7",
+  "stars": 1030,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "packages/commercial-lytenyte-pro/src/license.js"
+  ]
+ },
+ {
+  "repo": "github.com/22kk12/mengwei-local-leads-workbench",
+  "commit": "974b026d4dce196cbb318013a3c0119b361dbbc0",
+  "stars": 191,
+  "queries": [
+   "licenses_path"
+  ],
+  "paths": [
+   "backend/tests/test_licenses_api.py"
+  ]
+ },
+ {
+  "repo": "github.com/activepieces/activepieces",
+  "commit": "a12c58d8f22bb5482487c10bc98340837c2e2a06",
+  "stars": 26185,
+  "queries": [
+   "kw_sdk_validate",
+   "kw_validate",
+   "sdk_activate"
+  ],
+  "paths": [
+   "packages/server/api/src/app/ee/platform/admin/admin-platform.service.ts",
+   "packages/server/api/src/app/ee/platform/platform-plan/platform-plan.controller.ts",
+   "packages/server/api/src/app/platform/billing-provider.ts",
+   "packages/tests-e2e/global-setup.ts"
+  ]
+ },
+ {
+  "repo": "github.com/ahmedkaludi/accelerated-mobile-pages",
+  "commit": "e6099256f51a6dde0026ecb749b1d7eb5c835d03",
+  "stars": 173,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "install/assets/js/merlin.js"
+  ]
+ },
+ {
+  "repo": "github.com/AI-Prompt-Genius/AI-Prompt-Genius",
+  "commit": "34cda9ab3fed99915351b4b8534d30b29d9840b0",
+  "stars": 1308,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/components/js/pro.ts"
+  ]
+ },
+ {
+  "repo": "github.com/alpha-minus/game-twin",
+  "commit": "0d449198b13ffb33905643ded06e9577cd3b4b98",
+  "stars": 168,
+  "queries": [
+   "kw_activate",
+   "kw_instance",
+   "licenses_path"
+  ],
+  "paths": [
+   "app/src/main/java/com/twinlore/app/data/license/LicenseManager.kt"
+  ]
+ },
+ {
+  "repo": "github.com/alpine-collective/alpinejs-devtools",
+  "commit": "07cb5984b4cd3715915e784147db9c1ddae85f14",
+  "stars": 595,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "packages/browser-extension/src/lib/isEarlyAccess.ts"
+  ]
+ },
+ {
+  "repo": "github.com/autobrr/qui",
+  "commit": "35c5c6ff70ffef8fc584ac2f8a9c86e59d12964c",
+  "stars": 4930,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "web/src/hooks/useLicense.ts",
+   "web/src/lib/api.ts"
+  ]
+ },
+ {
+  "repo": "github.com/BigTonyTones/Tonys-Onvf-RTSP-Server",
+  "commit": "62d83019f6cf5f2177bbf436b93a4f3fe11d2ea1",
+  "stars": 223,
+  "queries": [
+   "kw_validate",
+   "licenses_url"
+  ],
+  "paths": [
+   "app/licensing/ls_client.py"
+  ]
+ },
+ {
+  "repo": "github.com/borghei/Claude-Skills",
+  "commit": "8af464db1719d78007b18bb60079f805ab857739",
+  "stars": 1382,
+  "queries": [
+   "sdk_import"
+  ],
+  "paths": [
+   "engineering/saas-scaffolder/scripts/saas_scaffolder.py"
+  ]
+ },
+ {
+  "repo": "github.com/burakorkmez/code-craft",
+  "commit": "d821d33f44b6aa9db5f98d8caa5e2c9970f315f6",
+  "stars": 366,
+  "queries": [
+   "kw_xsig"
+  ],
+  "paths": [
+   "convex/http.ts"
+  ]
+ },
+ {
+  "repo": "github.com/caioricciuti/ch-ui",
+  "commit": "6307def7754f9e6c8e20fa9251305f37b3a34a0b",
+  "stars": 730,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "ui/src/lib/stores/license.svelte.test.ts",
+   "ui/src/lib/stores/license.svelte.ts"
+  ]
+ },
+ {
+  "repo": "github.com/CatMuse/HiNote",
+  "commit": "155ef168304c6e4e18776ba4a2ab706c06a538c9",
+  "stars": 261,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "scripts/test-hicard-view.cjs",
+   "scripts/test-license.cjs",
+   "src/flashcard/components/renderers/FlashcardActivationRenderer.ts",
+   "src/services/LicenseManager.ts",
+   "src/views/hicard/pages/HiCardSettingsPage.ts"
+  ]
+ },
+ {
+  "repo": "github.com/cedar-v/license-manager",
+  "commit": "0ff6d3cc2be2729687b871f57084a788fec3c5bf",
+  "stars": 308,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "frontend/src/api/license.ts"
+  ]
+ },
+ {
+  "repo": "github.com/cgsvv/AISubtitle",
+  "commit": "c66dc11c5c27e5be6b6ecbde9395c33cc197bcac",
+  "stars": 381,
+  "queries": [
+   "kw_instance",
+   "licenses_path",
+   "licenses_url"
+  ],
+  "paths": [
+   "lib/lemon.ts"
+  ]
+ },
+ {
+  "repo": "github.com/chatboxai/chatbox",
+  "commit": "4d524f2636a9ee6698013b4c821d9e6a23aa9b6e",
+  "stars": 42815,
+  "queries": [
+   "kw_instance",
+   "kw_sdk_validate",
+   "kw_validate",
+   "licenses_url",
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/renderer/packages/lemonsqueezy.ts",
+   "src/renderer/packages/remote.ts",
+   "src/renderer/routes/guide/-hooks/useStreamParser.ts",
+   "src/renderer/stores/premiumActions.ts"
+  ]
+ },
+ {
+  "repo": "github.com/chathub-dev/chathub",
+  "commit": "852efba00ca7f2888093510b3add33f3ee01dc9b",
+  "stars": 10660,
+  "queries": [
+   "kw_sdk_validate",
+   "kw_validate",
+   "licenses_url",
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/services/lemonsqueezy.ts",
+   "src/services/premium.ts",
+   "src/services/server-api.ts"
+  ]
+ },
+ {
+  "repo": "github.com/chinchang/web-maker",
+  "commit": "a7221fc291945d49b9b50ec6edac2cf973af8af4",
+  "stars": 2707,
+  "queries": [
+   "lemonjs_overlay"
+  ],
+  "paths": [
+   "extension-changes.patch",
+   "src/hooks/useCheckout.js"
+  ]
+ },
+ {
+  "repo": "github.com/Ciuntuc-BIM-Studio/lapin",
+  "commit": "d5ecbf328c2af453dd9e40a0a5747ad8f67931d4",
+  "stars": 233,
+  "queries": [
+   "kw_validate"
+  ],
+  "paths": [
+   "docs/plan-extensions.md"
+  ]
+ },
+ {
+  "repo": "github.com/clacky-ai/openclacky",
+  "commit": "4d86a237aa1d02e00a16fb5ba191596d93cf8828",
+  "stars": 1220,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "lib/clacky/web/settings.js"
+  ]
+ },
+ {
+  "repo": "github.com/codelitdev/courselit",
+  "commit": "8d5851091ac2ee34db1a0ab25f09ad759b4b869b",
+  "stars": 1315,
+  "queries": [
+   "lemonjs_overlay"
+  ],
+  "paths": [
+   "apps/web/components/public/payments/checkout.tsx"
+  ]
+ },
+ {
+  "repo": "github.com/corsairdev/corsair",
+  "commit": "6e8d00007d03c1187012bf0c1376d93d9327bdfd",
+  "stars": 15565,
+  "queries": [
+   "kw_lemon_squeezy_lic",
+   "kw_xsig"
+  ],
+  "paths": [
+   "docs/plugins/lemonsqueezy/api/license-key-instances.mdx",
+   "docs/plugins/lemonsqueezy/api/webhooks.mdx",
+   "explorer/data/plugins/lemonsqueezy.json",
+   "packages/lemonsqueezy/endpoints/billing.ts",
+   "packages/lemonsqueezy/endpoints/types.ts",
+   "packages/lemonsqueezy/plugin-docs.yaml",
+   "packages/lemonsqueezy/requests.test.ts"
+  ]
+ },
+ {
+  "repo": "github.com/coworkinc/mailflare",
+  "commit": "45e894a02cb54d44fc8d1b5b3d2e968e6161bf89",
+  "stars": 9296,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/app/api/licenses/activate/route.ts",
+   "src/app/api/licenses/deactivate/route.ts",
+   "src/lib/licenses/service.ts"
+  ]
+ },
+ {
+  "repo": "github.com/d-ivashchuk/cascade",
+  "commit": "336691c97e6bf08b1bd8c027c52b147f775e100d",
+  "stars": 656,
+  "queries": [
+   "lemonjs_overlay"
+  ],
+  "paths": [
+   "src/app/layout.tsx"
+  ]
+ },
+ {
+  "repo": "github.com/damms005/devdb-vscode",
+  "commit": "db413026eb7640a2d7ac5f49c2844039c3d3f71d",
+  "stars": 1469,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/services/license/license-manager.ts",
+   "src/services/license/license-service.ts",
+   "src/test/suite/services/license-manager.test.ts"
+  ]
+ },
+ {
+  "repo": "github.com/deliciousbrains/wp-migrate-db",
+  "commit": "4009a798f0e1e8c283df4c8ee93e4084b9ab82ee",
+  "stars": 353,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "frontend/build-free/static/js/56.bbf18528af25.chunk.js"
+  ]
+ },
+ {
+  "repo": "github.com/devswha/patina",
+  "commit": "9ad44bcf45c675914c254c1839eaf4d3acf49f7e",
+  "stars": 399,
+  "queries": [
+   "kw_validate"
+  ],
+  "paths": [
+   "CHANGELOG.md"
+  ]
+ },
+ {
+  "repo": "github.com/dlsandy/Transub",
+  "commit": "e5131ad33cb14c5923e407e4a2917f451299274e",
+  "stars": 307,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "electron/advanced-bridge.js",
+   "electron/advanced-license-lifecycle.js",
+   "tests/advanced-license-lifecycle.test.js"
+  ]
+ },
+ {
+  "repo": "github.com/dOpensource/dsiprouter",
+  "commit": "43786f576146cdf62c0e0d5adf83958e8fe9d99c",
+  "stars": 238,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "gui/static/js/license_manager.js"
+  ]
+ },
+ {
+  "repo": "github.com/dopplertask/dopplertask",
+  "commit": "ddfce5f4d819c575b8e67e2ca3af92a3c1acaae6",
+  "stars": 440,
+  "queries": [
+   "kw_validate",
+   "licenses_url"
+  ],
+  "paths": [
+   "backend/src/main/resources/connectors/lemon-squeezy.json",
+   "backend/src/test/resources/connector-fixtures/lemon-squeezy/validate_license.json"
+  ]
+ },
+ {
+  "repo": "github.com/eliautobot/my-virtual-office",
+  "commit": "79355ce932d604fa042116cbb6eff5fcbf57619e",
+  "stars": 503,
+  "queries": [
+   "kw_activate",
+   "kw_lemon_squeezy_lic",
+   "kw_validate",
+   "licenses_path",
+   "licenses_url",
+   "py_license"
+  ],
+  "paths": [
+   "app/license.py"
+  ]
+ },
+ {
+  "repo": "github.com/elie222/inbox-zero",
+  "commit": "059459bb2aded721f965cefbf3fa669540cc0a3b",
+  "stars": 13414,
+  "queries": [
+   "kw_xsig",
+   "sdk_activate",
+   "sdk_import"
+  ],
+  "paths": [
+   "apps/web/ee/billing/lemon/index.ts",
+   "apps/web/package.json"
+  ]
+ },
+ {
+  "repo": "github.com/Endermanch/Windows11OOBE",
+  "commit": "60d8968b1c962ce6c9da3de0a150bd00f051b35a",
+  "stars": 165,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "js/deviceUser.js"
+  ]
+ },
+ {
+  "repo": "github.com/ericrisco/rsc-harness",
+  "commit": "6e6b4c193053dcb6b933a66c8b86327e55c3ffcc",
+  "stars": 744,
+  "queries": [
+   "kw_lemon_squeezy_lic",
+   "sdk_import"
+  ],
+  "paths": [
+   "skills/harness/references/providers.yaml"
+  ]
+ },
+ {
+  "repo": "github.com/evloghq/evlog",
+  "commit": "b5fbbfa885ac8882ea37dc2d298edc81deb809bc",
+  "stars": 1976,
+  "queries": [
+   "sdk_import"
+  ],
+  "paths": [
+   "apps/docs/content/3.cli/4.scoring.md",
+   "packages/cli/src/lib/map/sensitivity.ts"
+  ]
+ },
+ {
+  "repo": "github.com/fancyboi999/Loomic",
+  "commit": "21206c30054572291b9df000d84568aeca97aeda",
+  "stars": 338,
+  "queries": [
+   "lemonjs_overlay"
+  ],
+  "paths": [
+   "apps/web/src/app/layout.tsx",
+   "apps/web/src/types/lemon-squeezy.d.ts"
+  ]
+ },
+ {
+  "repo": "github.com/Finsys/dockhand",
+  "commit": "76ddb415b691c30b8639524555bcd0cdf3452278",
+  "stars": 7409,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/lib/server/license.ts",
+   "src/routes/api/license/+server.ts"
+  ]
+ },
+ {
+  "repo": "github.com/fosrl/pangolin",
+  "commit": "54a1d493c852d355ebbe4260e314d14e0407a281",
+  "stars": 24333,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "server/private/routers/license/activateLicense.ts"
+  ]
+ },
+ {
+  "repo": "github.com/fupdec/mediaChips",
+  "commit": "7bfa35d7eb59d2d9ec080b1175a39914d4d469b1",
+  "stars": 254,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/stores/registration.ts"
+  ]
+ },
+ {
+  "repo": "github.com/futantan/OpenGpt",
+  "commit": "20b1a3341454a4b89ddd1836333ec7c2bd70d953",
+  "stars": 3877,
+  "queries": [
+   "kw_sdk_validate",
+   "kw_validate",
+   "licenses_path",
+   "licenses_url"
+  ],
+  "paths": [
+   "src/utils/lemon.ts"
+  ]
+ },
+ {
+  "repo": "github.com/future-agi/future-agi",
+  "commit": "b3bd5403426b21f808efee6eaf65b8e034c4b75a",
+  "stars": 3256,
+  "queries": [
+   "kw_instance",
+   "kw_lemon_squeezy_lic",
+   "kw_validate"
+  ],
+  "paths": [
+   "agentcc-gateway/catalog/connectors/apps/lemon-squeezy/providers/futureagi-rest/tools.generated.json",
+   "agentcc-gateway/catalog/connectors/dist/emit/docs/apps/lemon-squeezy.md"
+  ]
+ },
+ {
+  "repo": "github.com/game4automation/realvirtual-WEB",
+  "commit": "67fbd47ff248f79ed231507f726e42194b7a5994",
+  "stars": 215,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/core/hmi/license-store.ts"
+  ]
+ },
+ {
+  "repo": "github.com/GanymedeNil/Keypost",
+  "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+  "stars": 332,
+  "queries": [
+   "kw_activate",
+   "kw_instance",
+   "kw_lemon_squeezy_lic",
+   "kw_validate"
+  ],
+  "paths": [
+   "README.md",
+   "backend/internal/importer/api_test.go",
+   "backend/internal/lsapi/license.go",
+   "backend/internal/server/e2e_test.go",
+   "backend/internal/service/licensing.go",
+   "docs/API_COMPATIBILITY.md",
+   "docs/MIGRATION.md",
+   "docs/RESEARCH_LEMONSQUEEZY.md",
+   "frontend/mock/fixtures.mjs"
+  ]
+ },
+ {
+  "repo": "github.com/GatoGraphQL/GatoGraphQL",
+  "commit": "5b9e1f40009fc9b38e6ece4aabd0e62f39c06654",
+  "stars": 385,
+  "queries": [
+   "kw_instance",
+   "kw_sdk_validate",
+   "kw_validate"
+  ],
+  "paths": [
+   "layers/GatoGraphQLForWP/plugins/gatographql/src/MarketplaceProviders/LemonSqueezyCommercialExtensionActivationService.php",
+   "layers/GatoGraphQLForWP/plugins/gatographql/src/StaticHelpers/SettingsHelpers.php"
+  ]
+ },
+ {
+  "repo": "github.com/getdokan/dokan",
+  "commit": "43aca6478553e46892b5f43ce4f86e144aac2945",
+  "stars": 285,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "tests/pw/tests/e2e/license/license.spec.ts",
+   "tests/pw/tests/e2e/license/licensePage.ts"
+  ]
+ },
+ {
+  "repo": "github.com/gokulkrishh/bmrk.cc",
+  "commit": "e17cff78840c81903e4e58435a4dcb3eede9ea4b",
+  "stars": 329,
+  "queries": [
+   "lemonjs_overlay",
+   "sdk_import"
+  ],
+  "paths": [
+   "components/settings/plan-upgrade.tsx",
+   "package.json"
+  ]
+ },
+ {
+  "repo": "github.com/GravityPoet/ChordVox",
+  "commit": "c620374e9235f0754ca7f4371e6f854a0b37f8ec",
+  "stars": 182,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/helpers/ipcHandlers.js"
+  ]
+ },
+ {
+  "repo": "github.com/HelpCode-ai/anythingmcp",
+  "commit": "28ba01fa549a46e178ee1390866bb0503f8dbc25",
+  "stars": 886,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "packages/backend/src/license/license.service.spec.ts",
+   "packages/backend/src/license/license.service.ts"
+  ]
+ },
+ {
+  "repo": "github.com/hexabot-ai/Hexabot",
+  "commit": "c02376152a05b967321401e43c2573bd1b2847e8",
+  "stars": 1167,
+  "queries": [
+   "kw_activate",
+   "kw_instance",
+   "kw_lemon_squeezy_lic",
+   "kw_sdk_validate",
+   "kw_validate"
+  ],
+  "paths": [
+   "packages/api/src/license/services/lemon-squeezy.service.spec.ts",
+   "packages/api/src/license/services/lemon-squeezy.service.ts",
+   "packages/api/src/license/services/license.service.ts"
+  ]
+ },
+ {
+  "repo": "github.com/Houseofmvps/codesight",
+  "commit": "f9a43d70f0a6538c845884242894d6c0c02f0950",
+  "stars": 1440,
+  "queries": [
+   "sdk_import"
+  ],
+  "paths": [
+   "src/formatter.ts"
+  ]
+ },
+ {
+  "repo": "github.com/hqw700/ScrcpyOverWebRTC",
+  "commit": "d97e6422f7ff0a9a42893e3271c9bcb59ae5cb4a",
+  "stars": 448,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "web-app/src/stores/devices.js"
+  ]
+ },
+ {
+  "repo": "github.com/jeffstric/ZJT",
+  "commit": "ec4c9a275b35eda907002c644bdfc38207261154",
+  "stars": 380,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "web/js/admin.js"
+  ]
+ },
+ {
+  "repo": "github.com/JimmyLv/BibiGPT-v1",
+  "commit": "b879a5057cea6ac26d0c88af19c1c0ed07de9078",
+  "stars": 6303,
+  "queries": [
+   "kw_activate",
+   "kw_instance",
+   "kw_sdk_validate",
+   "kw_validate"
+  ],
+  "paths": [
+   "lib/lemon.ts"
+  ]
+ },
+ {
+  "repo": "github.com/karanhudia/borg-ui",
+  "commit": "c47b73278fe3f8f2806ccb11dc0e44d9299bdf13",
+  "stars": 1703,
+  "queries": [
+   "licenses_path"
+  ],
+  "paths": [
+   "app/services/licensing_service.py",
+   "docs/trust.md"
+  ]
+ },
+ {
+  "repo": "github.com/koel/koel",
+  "commit": "daaaeb3ae088d6ef664e6a2b3578f6126983e8da",
+  "stars": 17384,
+  "queries": [
+   "kw_instance",
+   "kw_sdk_validate",
+   "kw_validate"
+  ],
+  "paths": [
+   "app/Http/Integrations/LemonSqueezy/Requests/ActivateLicenseRequest.php",
+   "app/Http/Integrations/LemonSqueezy/Requests/ValidateLicenseRequest.php",
+   "app/Services/License/LicenseService.php",
+   "tests/Integration/Services/License/LicenseServiceTest.php"
+  ]
+ },
+ {
+  "repo": "github.com/Left-on-Read/leftonread",
+  "commit": "465787d75600f52e0a7700c905c1928decb4cb93",
+  "stars": 209,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "app/src/main/ipcListeners.ts",
+   "app/src/utils/store.ts"
+  ]
+ },
+ {
+  "repo": "github.com/lhz56/bento",
+  "commit": "defcaa133877a110f493fb10a8e01b30dc68e119",
+  "stars": 383,
+  "queries": [
+   "sdk_import"
+  ],
+  "paths": [
+   "src/atlas/catalog.js"
+  ]
+ },
+ {
+  "repo": "github.com/lmsqueezy/laravel",
+  "commit": "7e8721ddb9e855629d9cbe54a75702838732d940",
+  "stars": 593,
+  "queries": [
+   "kw_activate",
+   "kw_instance",
+   "kw_validate",
+   "lemonjs_overlay",
+   "licenses_path",
+   "licenses_url"
+  ],
+  "paths": [
+   "resources/views/js.blade.php",
+   "tests/Feature/LicenseTest.php"
+  ]
+ },
+ {
+  "repo": "github.com/lmsqueezy/lemonsqueezy.js",
+  "commit": "b1f66e905ee0614be87c3711d6529f2582e5729f",
+  "stars": 539,
+  "queries": [
+   "kw_activate",
+   "kw_instance",
+   "licenses_url"
+  ],
+  "paths": [
+   "test/licenseKeyInstances/index.test.ts"
+  ]
+ },
+ {
+  "repo": "github.com/lmsqueezy/nextjs-billing",
+  "commit": "5ddd76809e8d8fdfc06efb0b902c4fd082977f4f",
+  "stars": 742,
+  "queries": [
+   "lemonjs_overlay",
+   "sdk_import"
+  ],
+  "paths": [
+   "package.json",
+   "src/app/actions.ts",
+   "src/app/dashboard/layout.tsx",
+   "src/components/dashboard/billing/plans/plans.tsx",
+   "src/config/lemonsqueezy.ts",
+   "src/lib/utils.ts",
+   "src/lib/webhook.ts",
+   "src/types/types.ts"
+  ]
+ },
+ {
+  "repo": "github.com/LTopx/Le-AI",
+  "commit": "b9c05bad9d7f4297e4c0298306dcb1bccd279c3f",
+  "stars": 162,
+  "queries": [
+   "kw_activate",
+   "kw_instance",
+   "kw_validate",
+   "licenses_url"
+  ],
+  "paths": [
+   "src/app/api/licenses/activate/route.ts"
+  ]
+ },
+ {
+  "repo": "github.com/LuqP2/Image-MetaHub",
+  "commit": "5cdc471c14fec2fa33934516b0ddcf80613bdbfa",
+  "stars": 344,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "__tests__/useLicenseStore.test.ts",
+   "store/useLicenseStore.ts"
+  ]
+ },
+ {
+  "repo": "github.com/magweter/spacepad",
+  "commit": "220a0bf3ac21e71b5bbc5af7c08ec4f3b2c78141",
+  "stars": 295,
+  "queries": [
+   "kw_instance",
+   "kw_sdk_validate",
+   "kw_validate",
+   "licenses_url"
+  ],
+  "paths": [
+   "backend/app/Console/Commands/RefreshAnalytics.php",
+   "backend/tests/Feature/RefreshAnalyticsInstanceMrrTest.php"
+  ]
+ },
+ {
+  "repo": "github.com/markus-global/markus",
+  "commit": "67cacef73246a039a0c83d23c973e2563224e878",
+  "stars": 217,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "packages/org-manager/src/license-service.ts",
+   "packages/org-manager/test/license-service.test.ts"
+  ]
+ },
+ {
+  "repo": "github.com/Marve10s/Better-Fullstack",
+  "commit": "c39deef0e66f83b4445464a4079fe593d88ef5a0",
+  "stars": 847,
+  "queries": [
+   "sdk_import"
+  ],
+  "paths": [
+   "apps/web/content/changelog/index.mdx",
+   "packages/template-generator/src/dependencies/add-deps.ts",
+   "packages/template-generator/src/processors/dependencies/payments-deps.ts",
+   "packages/template-generator/templates/payments/lemon-squeezy/server/base/src/lib/lemonsqueezy.ts.hbs",
+   "packages/template-generator/test/processors/payments-deps.test.ts"
+  ]
+ },
+ {
+  "repo": "github.com/massCodeIO/massCode",
+  "commit": "efb8f2d921a3e59962c3377d782c69d8318aa19c",
+  "stars": 7131,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/main/ipc/handlers/system.ts",
+   "src/main/license/__tests__/license.test.ts",
+   "src/main/license/index.ts"
+  ]
+ },
+ {
+  "repo": "github.com/mercuretechnologies/xprem",
+  "commit": "75136f0ea65d1d6b2dc583141ff6ea98aaff0edd",
+  "stars": 756,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "apps/dashboard/src/lib/api.ts"
+  ]
+ },
+ {
+  "repo": "github.com/merlinfuchs/kite",
+  "commit": "6a72e771304352864b59cf5c0965d762f46ec065",
+  "stars": 334,
+  "queries": [
+   "lemonjs_overlay",
+   "sdk_import"
+  ],
+  "paths": [
+   "kite-web/package.json",
+   "kite-web/src/pages/_document.tsx"
+  ]
+ },
+ {
+  "repo": "github.com/moona3k/macparakeet",
+  "commit": "0c63fca5b74225b9022a3f1ee9c88222578e8da4",
+  "stars": 849,
+  "queries": [
+   "kw_instance",
+   "kw_validate"
+  ],
+  "paths": [
+   "Sources/MacParakeetCore/Licensing/LemonSqueezyLicenseAPI.swift"
+  ]
+ },
+ {
+  "repo": "github.com/mrbizarro/Phosphene",
+  "commit": "84edb9496ff211756348865bf94bee6d2d2f22b6",
+  "stars": 710,
+  "queries": [
+   "licenses_path"
+  ],
+  "paths": [
+   "pro_licence.py"
+  ]
+ },
+ {
+  "repo": "github.com/mrgoonie/claudekit-skills",
+  "commit": "80113d86bc4407f105af40a2c4ea58194f7c370a",
+  "stars": 2257,
+  "queries": [
+   "licenses_path"
+  ],
+  "paths": [
+   ".claude/skills/payment-integration/references/creem/licensing.md"
+  ]
+ },
+ {
+  "repo": "github.com/msgbyte/tianji",
+  "commit": "18fff2976282ff04558fd14b09d51eeeef97a4e2",
+  "stars": 3134,
+  "queries": [
+   "sdk_import"
+  ],
+  "paths": [
+   "src/server/model/billing/index.ts",
+   "src/server/package.json"
+  ]
+ },
+ {
+  "repo": "github.com/mthli/lemonsqueepy",
+  "commit": "3bc9a4b92abe52582c5b06ec171c7e962e8d09d8",
+  "stars": 269,
+  "queries": [
+   "kw_instance",
+   "kw_lemon_squeezy_lic"
+  ],
+  "paths": [
+   "app.py",
+   "lemon.py"
+  ]
+ },
+ {
+  "repo": "github.com/n1m21n/Infinite",
+  "commit": "b41868aea50750ff5f5b87c4274bb729257a7eb1",
+  "stars": 368,
+  "queries": [
+   "kw_validate"
+  ],
+  "paths": [
+   "worker/src/index.js"
+  ]
+ },
+ {
+  "repo": "github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+  "commit": "146d54325545db086c80e2b1fc5349293529b87f",
+  "stars": 3554,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "electron/services/__tests__/LicenceHoldsGumroadTrial2026_11_07.test.mjs",
+   "electron/services/__tests__/LicenseNativeModuleAbsent.test.mjs",
+   "electron/services/__tests__/LicenseNativeModulePresent.test.mjs",
+   "electron/services/__tests__/NativelyIdentity2026_12_17.test.mjs",
+   "electron/services/__tests__/PastedNativelyKeyCleanup2026_11_21.test.mjs",
+   "electron/services/__tests__/PermissionsLicencesUpdates2026_12_17.test.mjs",
+   "electron/services/__tests__/ProGateHardening2026_11_07.test.mjs",
+   "electron/services/__tests__/__native_module_stub.cjs"
+  ]
+ },
+ {
+  "repo": "github.com/nhadaututtheky/neural-memory",
+  "commit": "47e443ba8ca12ff5bc093ec54d8a2377d0db8a10",
+  "stars": 248,
+  "queries": [
+   "kw_lemon_squeezy_lic"
+  ],
+  "paths": [
+   "docs/packaging-free-paid.md"
+  ]
+ },
+ {
+  "repo": "github.com/nikolai-vysotskyi/trace-mcp",
+  "commit": "599b5868eca4b8397431f4262229e66876cf94cb",
+  "stars": 210,
+  "queries": [
+   "sdk_import"
+  ],
+  "paths": [
+   "src/analytics/known-packages.ts"
+  ]
+ },
+ {
+  "repo": "github.com/nomandhoni-cs/blink-eye",
+  "commit": "b038b46150a4b63e21b5354808c963898e9a2496",
+  "stars": 265,
+  "queries": [
+   "kw_instance"
+  ],
+  "paths": [
+   "docs/tauri-commands-api.md",
+   "src/components/window/ActivateLicense.tsx"
+  ]
+ },
+ {
+  "repo": "github.com/nuttyartist/notes",
+  "commit": "7f21f797276a14c99e33b68c7c3e4c4e24a3141b",
+  "stars": 4271,
+  "queries": [
+   "kw_instance",
+   "kw_sdk_validate",
+   "kw_validate"
+  ],
+  "paths": [
+   "src/mainwindow.cpp",
+   "src/qml/SubscriptionWindow.qml"
+  ]
+ },
+ {
+  "repo": "github.com/obsidian-full-calendar-remastered/plugin-full-calendar",
+  "commit": "ba7c1b9a794446147220e6ecd04f2b07f219b5da",
+  "stars": 203,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/features/agent/index.ts",
+   "src/features/agent/infrastructure/managed/identity/LicenseManager.ts",
+   "src/features/agent/infrastructure/managed/protocol/managedTypes.ts",
+   "src/features/agent/infrastructure/managed/ui/ManagedOnboardingModal.ts",
+   "src/features/agent/infrastructure/managed/ui/ManagedSettingsSection.ts",
+   "src/features/agent/ui/AgentWelcomeView.ts"
+  ]
+ },
+ {
+  "repo": "github.com/openbkn-ai/bkn-studio",
+  "commit": "f53d1e0e2f1097df21188f4fc54584748e036efb",
+  "stars": 249,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/modules/system-admin/services/license.service.ts"
+  ]
+ },
+ {
+  "repo": "github.com/opencraft-app/opencraft",
+  "commit": "fdcb1085c543ddcd4b32e96f0adff382b3f60659",
+  "stars": 267,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "apps/opencraft-daemon/src/main.ts",
+   "apps/opencraft-daemon/src/relay-enrollment.ts",
+   "apps/relay-server/src/cloudflare/domain.ts",
+   "apps/relay-server/src/cloudflare/user-relay-do.ts",
+   "tests/protocol/relay-mux.test.ts",
+   "tests/protocol/workerd/cloud-relay.scenarios.ts"
+  ]
+ },
+ {
+  "repo": "github.com/pay-rails/pay",
+  "commit": "1c4eb985a243fa3ece4f8e9e92b5af30a7dacae4",
+  "stars": 2262,
+  "queries": [
+   "kw_xsig",
+   "lemonjs_overlay"
+  ],
+  "paths": [
+   "docs/lemon_squeezy/2_javascript.md",
+   "test/dummy/app/views/layouts/application.html.erb"
+  ]
+ },
+ {
+  "repo": "github.com/pipeshub-ai/pipeshub-ai",
+  "commit": "43724d1a8b88f5492d2b1c231d29659ae1d6306a",
+  "stars": 4214,
+  "queries": [
+   "licenses_path"
+  ],
+  "paths": [
+   "backend/nodejs/apps/src/ee/modules/license/license-billing.ts",
+   "backend/nodejs/apps/tests/ee/modules/license/license-billing.test.ts"
+  ]
+ },
+ {
+  "repo": "github.com/pockethost/pockethost",
+  "commit": "f004ce1b5bbe9bb32a6a089951a5ad34886a4ceb",
+  "stars": 1443,
+  "queries": [
+   "lemonjs_overlay",
+   "sdk_import"
+  ],
+  "paths": [
+   ".claude/skills/lemon-squeezy-integration/SKILL.md",
+   ".claude/skills/lemon-squeezy-integration/integration-checklist.md",
+   ".claude/skills/lemon-squeezy-integration/lemonjs.md",
+   ".claude/skills/lemon-squeezy-integration/server-sdk.md"
+  ]
+ },
+ {
+  "repo": "github.com/polarsource/polar",
+  "commit": "ed009e8e55a9773e278a2a80f506f8c39dbdc8b3",
+  "stars": 10566,
+  "queries": [
+   "kw_lemon_squeezy_lic"
+  ],
+  "paths": [
+   "server/polar/merchant_migration/adapters/lemon_squeezy.py",
+   "server/polar/merchant_migration/benefits.py",
+   "server/polar/merchant_migration/canonical.py",
+   "server/polar/merchant_migration/service.py"
+  ]
+ },
+ {
+  "repo": "github.com/PostHog/posthog",
+  "commit": "91bf421c3992a75773e7b2a5194978f76b57fa22",
+  "stars": 41655,
+  "queries": [
+   "sdk_import"
+  ],
+  "paths": [
+   "products/warehouse_sources/sources/lemon_squeezy/source.py"
+  ]
+ },
+ {
+  "repo": "github.com/purocean/yn",
+  "commit": "1d6c00f1cec4a8aeda81e2c1e441108ce7aee02d",
+  "stars": 6793,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/renderer/others/__tests__/premium.ts",
+   "src/renderer/others/premium.ts"
+  ]
+ },
+ {
+  "repo": "github.com/QoreDB/QoreDB",
+  "commit": "352dd343bf85def96bf93b63010852cef4f188a8",
+  "stars": 157,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/lib/license.ts"
+  ]
+ },
+ {
+  "repo": "github.com/ravendb/ravendb",
+  "commit": "a92dfe55d8f976532aaef4297c3afb7785bda11b",
+  "stars": 4038,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/Raven.Studio/typescript/viewmodels/shell/registration.ts"
+  ]
+ },
+ {
+  "repo": "github.com/raycast/extensions",
+  "commit": "17515b2545ffe8e264a3ed12787b20819de9352e",
+  "stars": 7902,
+  "queries": [
+   "sdk_activate",
+   "sdk_import"
+  ],
+  "paths": [
+   "extensions/clapback/src/license.ts",
+   "extensions/lemon-squeezy/package.json",
+   "extensions/lemon-squeezy/src/lemon-squeezy.ts",
+   "extensions/lemon-squeezy/src/search-orders.tsx",
+   "extensions/lemon-squeezy/src/search-products.tsx"
+  ]
+ },
+ {
+  "repo": "github.com/realchendahuang/FlareMo",
+  "commit": "e179dbb615623facf0a7e07d13a109cfe05a9bd9",
+  "stars": 376,
+  "queries": [
+   "sdk_import"
+  ],
+  "paths": [
+   "apps/worker/src/kernel-boundary.test.ts"
+  ]
+ },
+ {
+  "repo": "github.com/reversenseorg/dexcalibur",
+  "commit": "2408f791ba869e7dba8f901332e44a5fee96a973",
+  "stars": 1199,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/organization/OrganizationManager.ts",
+   "src/webapi/organization.web.api.ts"
+  ]
+ },
+ {
+  "repo": "github.com/richtabor/MerlinWP",
+  "commit": "6c43a1b6ea20be3fdc1f1bc3ae24e94d7b356228",
+  "stars": 700,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "assets/js/merlin.js"
+  ]
+ },
+ {
+  "repo": "github.com/rubenCodeforges/ardudeck",
+  "commit": "c257fe3f252ee0f45bf9b4d9ce7da2b0aa1e65cf",
+  "stars": 197,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "apps/desktop/src/main/modules/module-ipc.ts",
+   "apps/desktop/src/main/modules/module-manager.ts"
+  ]
+ },
+ {
+  "repo": "github.com/rudi-q/leed_pdf_viewer",
+  "commit": "fb071159506144f67b818a793af12f77b5f33745",
+  "stars": 451,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/lib/utils/licenseManager.ts"
+  ]
+ },
+ {
+  "repo": "github.com/saas-js/saas-ui",
+  "commit": "992bcaea5cd0f82a0247007d73d4966633c4dce0",
+  "stars": 1658,
+  "queries": [
+   "lemonjs_overlay"
+  ],
+  "paths": [
+   "apps/website/app/layout.tsx"
+  ]
+ },
+ {
+  "repo": "github.com/saasyland/saasyland.com",
+  "commit": "e0335921008d8e050b4f5b19e86edfdd9b17887e",
+  "stars": 449,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/modules/license/use-cases/deactivate-license.ts"
+  ]
+ },
+ {
+  "repo": "github.com/schedule-x/schedule-x",
+  "commit": "e21b2c2fc0463a565b0a0ac3ff7602cb39b5172b",
+  "stars": 2624,
+  "queries": [
+   "kw_sdk_validate",
+   "lemonjs_overlay",
+   "sdk_import"
+  ],
+  "paths": [
+   "website/app/api/ping-ls/route.ts",
+   "website/app/api/start-checkout/route.ts",
+   "website/app/api/validate-license-key/route.ts",
+   "website/app/layout.tsx",
+   "website/package.json"
+  ]
+ },
+ {
+  "repo": "github.com/Serial-Studio/Serial-Studio",
+  "commit": "be510d517e0b537a5d3b164295205bd7222a582b",
+  "stars": 7374,
+  "queries": [
+   "kw_instance",
+   "kw_lemon_squeezy_lic",
+   "kw_validate",
+   "licenses_url"
+  ],
+  "paths": [
+   "CMakeLists.txt",
+   "app/src/Licensing/Polar.cpp",
+   "doc/help/Privacy-Policy.md"
+  ]
+ },
+ {
+  "repo": "github.com/serpapps/skool-downloader",
+  "commit": "d8d3d0b404899f5a321c4bdeaf83f82daec219d1",
+  "stars": 461,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/popup-enhanced.js"
+  ]
+ },
+ {
+  "repo": "github.com/SigNoz/signoz",
+  "commit": "ed298bc1d6726bacbbb2afee956f56c6e3bb0995",
+  "stars": 32862,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "frontend/src/api/generated/services/licenses/index.ts"
+  ]
+ },
+ {
+  "repo": "github.com/singhharsh1708/scrollcraft",
+  "commit": "41ba584ec5e08f32c83f56dbef737c441f76d820",
+  "stars": 150,
+  "queries": [
+   "kw_validate",
+   "licenses_url"
+  ],
+  "paths": [
+   "src/__tests__/creditsRoute.test.ts",
+   "src/app/api/credits/route.ts"
+  ]
+ },
+ {
+  "repo": "github.com/ssdavidai/alfred",
+  "commit": "6f5262fab076aac75eee653ad1e9d83081b867be",
+  "stars": 242,
+  "queries": [
+   "sdk_import"
+  ],
+  "paths": [
+   "packages/web/package.json"
+  ]
+ },
+ {
+  "repo": "github.com/stacksjs/stacks",
+  "commit": "d62d2a4e2cee23b5480965422dc869df3a7c21b8",
+  "stars": 640,
+  "queries": [
+   "kw_lemon_squeezy_lic",
+   "sdk_activate"
+  ],
+  "paths": [
+   "resources/assets/scripts/main.ts",
+   "storage/framework/core/commerce/src/licensing/service.ts",
+   "storage/framework/core/commerce/src/tests/licensing.test.ts",
+   "storage/framework/defaults/app/Actions/Commerce/Licensing/LicenseActivateAction.ts",
+   "storage/framework/defaults/app/Actions/Commerce/Licensing/LicenseDeactivateAction.ts",
+   "storage/framework/defaults/resources/assets/scripts/main.ts"
+  ]
+ },
+ {
+  "repo": "github.com/starcat-app/Starcat",
+  "commit": "cf0e82fba85f2740e1ea9e68bb1e0b0e2aa9664e",
+  "stars": 236,
+  "queries": [
+   "kw_activate",
+   "kw_sdk_validate",
+   "kw_validate"
+  ],
+  "paths": [
+   "docs/2-\u4ea7\u54c1/\u9700\u6c42\u8ba8\u8bba/\u6b63\u5f0f\u65b9\u6848/\u652f\u4ed8\u5bf9\u63a5\u6b63\u5f0f\u65b9\u6848.md"
+  ]
+ },
+ {
+  "repo": "github.com/Studio-Saelix/sencho",
+  "commit": "9b91b3d8f224eb3ca42b099103451cad4e68a881",
+  "stars": 513,
+  "queries": [
+   "kw_instance",
+   "kw_lemon_squeezy_lic",
+   "kw_validate"
+  ],
+  "paths": [
+   "backend/src/__tests__/license-service-id-validation.test.ts",
+   "backend/src/services/LicenseService.ts"
+  ]
+ },
+ {
+  "repo": "github.com/Supernova3339/changerawr",
+  "commit": "34379bcb21a2fef028f7f767c2f08e064ee2bcb2",
+  "stars": 324,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "app/api/admin/sponsor/route.ts",
+   "lib/services/sponsor/service.ts"
+  ]
+ },
+ {
+  "repo": "github.com/SupersaasHQ/lemonrepo",
+  "commit": "2793b4e771ce2e9993d232046f9835423dc6a122",
+  "stars": 286,
+  "queries": [
+   "kw_sdk_validate",
+   "sdk_activate",
+   "sdk_import"
+  ],
+  "paths": [
+   "package.json",
+   "server/utils/lemon-squeezy.ts"
+  ]
+ },
+ {
+  "repo": "github.com/Syslifters/sysreptor",
+  "commit": "46208879383089f73a925ee2160458844e80265f",
+  "stars": 2662,
+  "queries": [
+   "licenses_path"
+  ],
+  "paths": [
+   "api/src/sysreptor/tasks/tasks.py"
+  ]
+ },
+ {
+  "repo": "github.com/taracodlabs/aiden",
+  "commit": "bfb5c6a205acfb84180975d89e9cb4405e39046e",
+  "stars": 919,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "api/server.ts",
+   "core/licenseManager.ts"
+  ]
+ },
+ {
+  "repo": "github.com/Tavotto/Tavotto",
+  "commit": "611a33000e03c70cbce063b3d40d92cc708e99b3",
+  "stars": 837,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "web/src/store/licenseStore.ts"
+  ]
+ },
+ {
+  "repo": "github.com/TerminalSkills/skills",
+  "commit": "7e76370418c652bea0e656b351cdc1644b446fee",
+  "stars": 246,
+  "queries": [
+   "kw_lemon_squeezy_lic",
+   "kw_sdk_validate"
+  ],
+  "paths": [
+   "skills/lemon-squeezy/SKILL.md"
+  ]
+ },
+ {
+  "repo": "github.com/therealglazou/bluegriffon",
+  "commit": "7abbf5822d1076356c0389f1e32b1657e424805f",
+  "stars": 357,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "base/content/bluegriffon/prefs/license.js"
+  ]
+ },
+ {
+  "repo": "github.com/toeverything/AFFiNE",
+  "commit": "11e25dcb3e7f24d3626972a4dcb73e37daf41346",
+  "stars": 83088,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "packages/backend/server/src/plugins/license/resolver.ts",
+   "packages/common/graphql/src/graphql/index.ts",
+   "packages/frontend/core/src/modules/cloud/services/selfhost-license.ts"
+  ]
+ },
+ {
+  "repo": "github.com/uixmat/firestarta",
+  "commit": "510a229c050e47d555b6b2aa3a533c08b024be8e",
+  "stars": 244,
+  "queries": [
+   "kw_xsig",
+   "lemonjs_overlay",
+   "sdk_import"
+  ],
+  "paths": [
+   "package.json",
+   "src/components/marketing/plans/Plans.tsx",
+   "src/lib/lemonsqueezy/index.ts",
+   "yarn.lock"
+  ]
+ },
+ {
+  "repo": "github.com/UniAlternative/activation-script",
+  "commit": "e6522dd652353ca1e6f35bdcde074506dc8fbee1",
+  "stars": 232,
+  "queries": [
+   "kw_activate",
+   "kw_validate",
+   "licenses_url"
+  ],
+  "paths": [
+   "packages/modules/index.ts",
+   "packages/modules/lemon-squeezy/activate.ts"
+  ]
+ },
+ {
+  "repo": "github.com/VemtoOrg/vemto2",
+  "commit": "964b37268f5c67e347d46e34ae77745e7de0c02b",
+  "stars": 343,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/renderer/services/LicenseHandler.ts"
+  ]
+ },
+ {
+  "repo": "github.com/vercel/next-forge",
+  "commit": "f189de79ceef7c1ef69f61f12e272f99b4cdb699",
+  "stars": 7817,
+  "queries": [
+   "sdk_import"
+  ],
+  "paths": [
+   "docs/content/docs/migrations/payments/lemon-squeezy.mdx"
+  ]
+ },
+ {
+  "repo": "github.com/voidmind-io/voidllm",
+  "commit": "6631f47ec6a89a056bb221d03b7c8fcaf5de23fc",
+  "stars": 151,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "ui/src/hooks/useLicense.ts"
+  ]
+ },
+ {
+  "repo": "github.com/wasp-lang/open-saas",
+  "commit": "147f8683acd30a21deaacefe94327436ea3f02d8",
+  "stars": 16618,
+  "queries": [
+   "sdk_import"
+  ],
+  "paths": [
+   "opensaas-sh/app_diff/package.json.diff",
+   "opensaas-sh/blog/src/content/docs/0.23/guides/payment-integrations/index.mdx",
+   "opensaas-sh/blog/src/content/docs/guides/payment-integrations/index.mdx",
+   "template/app/package.json",
+   "template/app/src/payment/lemonSqueezy/checkoutUtils.ts",
+   "template/app/src/payment/lemonSqueezy/lemonSqueezyTypes.ts",
+   "template/app/src/payment/lemonSqueezy/paymentProcessor.ts",
+   "template/app/src/payment/lemonSqueezy/subscriptionState.ts"
+  ]
+ },
+ {
+  "repo": "github.com/withastro/docs",
+  "commit": "8d99d4dafa6fe1fa984e9eccce4bc9142f841103",
+  "stars": 1716,
+  "queries": [
+   "lemonjs_overlay"
+  ],
+  "paths": [
+   "src/content/docs/en/guides/ecommerce.mdx",
+   "src/content/docs/es/guides/ecommerce.mdx",
+   "src/content/docs/fr/guides/ecommerce.mdx",
+   "src/content/docs/ja/guides/ecommerce.mdx",
+   "src/content/docs/ko/guides/ecommerce.mdx",
+   "src/content/docs/pt-br/guides/ecommerce.mdx",
+   "src/content/docs/zh-cn/guides/ecommerce.mdx"
+  ]
+ },
+ {
+  "repo": "github.com/WordPress/Learn",
+  "commit": "e659f09a1d8f5ed525af83908367c5ba25d28dd4",
+  "stars": 336,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "wp-content/plugins/sensei-pro/modules/sensei-pro-setup/assets/js/ActivateLicense/ActivationForm.js",
+   "wp-content/plugins/sensei-pro/modules/sensei-pro-setup/assets/js/data/actions.js"
+  ]
+ },
+ {
+  "repo": "github.com/yourselfhosted/slash",
+  "commit": "e5a4508b797a5fbdd7c633146152b14a5aba9061",
+  "stars": 3193,
+  "queries": [
+   "kw_instance",
+   "kw_lemon_squeezy_lic",
+   "kw_sdk_validate",
+   "kw_validate",
+   "licenses_path"
+  ],
+  "paths": [
+   "server/service/license/lemonsqueezy/requests.go"
+  ]
+ },
+ {
+  "repo": "github.com/yy838255939/duozhi-workbench",
+  "commit": "e3fb24ebe58eac7f4af40325a5906d4fd61ef0bd",
+  "stars": 165,
+  "queries": [
+   "kw_sdk_validate",
+   "kw_validate",
+   "licenses_url",
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/services/lemonsqueezy.ts",
+   "src/services/premium.ts",
+   "src/services/server-api.ts"
+  ]
+ },
+ {
+  "repo": "github.com/ZacharyL2/KeyEcho",
+  "commit": "ca489a22aabd71733e24864672eb84a8c7811aa6",
+  "stars": 890,
+  "queries": [
+   "sdk_activate"
+  ],
+  "paths": [
+   "src/library.test.ts",
+   "src/library.ts"
+  ]
+ }
+]

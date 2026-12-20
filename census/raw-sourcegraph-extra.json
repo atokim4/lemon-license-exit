@@ -1,0 +1,1734 @@
+{
+ "kw_activate": [
+  {
+   "repo": "github.com/JimmyLv/BibiGPT-v1",
+   "path": "lib/lemon.ts",
+   "commit": "b879a5057cea6ac26d0c88af19c1c0ed07de9078",
+   "stars": 6303,
+   "lines": [
+    "  // https://docs.lemonsqueezy.com/help/licensing/license-api",
+    "  const response = await fetch(`https://api.lemonsqueezy.com/v1/licenses/activate`, {",
+    "  // https://docs.lemonsqueezy.com/help/licensing/license-api"
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/laravel",
+   "path": "src/Concerns/ManagesLicenses.php",
+   "commit": "7e8721ddb9e855629d9cbe54a75702838732d940",
+   "stars": 593,
+   "lines": [
+    "        $res = LemonSqueezy::api('POST', 'licenses/activate', [",
+    "namespace LemonSqueezy\\Laravel\\Concerns;",
+    "use LemonSqueezy\\Laravel\\Exceptions\\LemonSqueezyApiError;"
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/laravel",
+   "path": "tests/Feature/LicenseTest.php",
+   "commit": "7e8721ddb9e855629d9cbe54a75702838732d940",
+   "stars": 593,
+   "lines": [
+    "        'api.lemonsqueezy.com/v1/licenses/activate' => Http::response([",
+    "use LemonSqueezy\\Laravel\\LicenseKey;",
+    "use LemonSqueezy\\Laravel\\Exceptions\\LicenseKeyNotFound;"
+   ]
+  },
+  {
+   "repo": "github.com/hexabot-ai/Hexabot",
+   "path": "packages/api/src/license/services/lemon-squeezy.service.ts",
+   "commit": "c02376152a05b967321401e43c2573bd1b2847e8",
+   "stars": 1167,
+   "lines": [
+    "export class LemonSqueezyService {",
+    "  LemonSqueezyActivationResponse,",
+    "  LemonSqueezyDeactivationResponse,"
+   ]
+  },
+  {
+   "repo": "github.com/hexabot-ai/Hexabot",
+   "path": "packages/api/src/license/services/lemon-squeezy.service.spec.ts",
+   "commit": "c02376152a05b967321401e43c2573bd1b2847e8",
+   "stars": 1167,
+   "lines": [
+    "  LemonSqueezyService,",
+    "  LemonSqueezyActivationResponse,",
+    "  LemonSqueezyDeactivationResponse,"
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "docs/API_COMPATIBILITY.md",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "Baseline: docs.lemonsqueezy.com (fetched 2026-11). **Replace `https://api.lemonsqueezy.com` with `https://<your-domain>`**; the official SDKs (`@lemonsqueezy/lemonsqueezy.js`, etc.) work through a cus",
+    "4. **Download link domain**: changes from `app.lemonsqueezy.com` to your own domain; the link embeds order information and becomes invalid immediately after a refund or once the subscription lapses.",
+    "| `POST /v1/licenses/activate` | \u2705 | Fields, `meta`, and error messages (`This license key has reached the activation limit.`, etc.) match; over-limit/disabled/expired returns 400 with `license_key` a"
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "docs/RESEARCH_LEMONSQUEEZY.md",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "| Base | `https://api.lemonsqueezy.com`, HTTPS only |",
+    "> Research date: 2026-11-17. Source: the migration / API / help pages on docs.lemonsqueezy.com (raw HTML extracted and cross-checked; fields follow the official examples).",
+    "Business teams only need to replace `https://api.lemonsqueezy.com` with their own domain; the rest of their code, SDKs, and webhook handling logic should stay as untouched as possible."
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "backend/internal/server/e2e_test.go",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "func TestLicenseAPIErrorShapesMatchLemonSqueezy(t *testing.T) {",
+    "func TestJSONAPIShapesMatchRealLemonSqueezyData(t *testing.T) {",
+    "\trr3, a3 := e.form(\"/v1/licenses/activate\", map[string]string{\"license_key\": key, \"instance_name\": \"phone\"})"
+   ]
+  },
+  {
+   "repo": "github.com/UniAlternative/activation-script",
+   "path": "packages/modules/lemon-squeezy/activate.ts",
+   "commit": "e6522dd652353ca1e6f35bdcde074506dc8fbee1",
+   "stars": 232,
+   "lines": [
+    " * @url https://api.lemonsqueezy.com/v1/licenses/activate",
+    "export function lemonSqueezyActive() {",
+    "  const license_key = getLemonSqueezyLicenseKeyFromRequest()"
+   ]
+  },
+  {
+   "repo": "github.com/UniAlternative/activation-script",
+   "path": "packages/modules/index.ts",
+   "commit": "e6522dd652353ca1e6f35bdcde074506dc8fbee1",
+   "stars": 232,
+   "lines": [
+    "  lemonSqueezy: {",
+    "    base: 'https://api.lemonsqueezy.com/v1/licenses',",
+    "    activate: lemonSqueezyActive,"
+   ]
+  },
+  {
+   "repo": "github.com/starcat-app/Starcat",
+   "path": "docs/2-\u4ea7\u54c1/\u9700\u6c42\u8ba8\u8bba/\u6b63\u5f0f\u65b9\u6848/\u652f\u4ed8\u5bf9\u63a5\u6b63\u5f0f\u65b9\u6848.md",
+   "commit": "cf0e82fba85f2740e1ea9e68bb1e0b0e2aa9664e",
+   "stars": 236,
+   "lines": [
+    "POST /v1/direct/licenses/activate",
+    "      -> LemonSqueezyProvider\uff08\u5907\u9009\uff09",
+    "| `Direct\u5206\u53d1\u4e0eLemonSqueezy\u6388\u6743\u65b9\u6848.md` | Direct \u6388\u6743\u62bd\u8c61\u4e0e provider-neutral \u7b56\u7565 |"
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/lemonsqueezy.js",
+   "path": "test/licenseKeyInstances/index.test.ts",
+   "commit": "b1f66e905ee0614be87c3711d6529f2582e5729f",
+   "stars": 539,
+   "lines": [
+    "  lemonSqueezySetup({ apiKey: import.meta.env.LEMON_SQUEEZY_API_KEY });",
+    "  await fetch(\"https://api.lemonsqueezy.com/v1/licenses/activate\", {",
+    "  lemonSqueezySetup,"
+   ]
+  },
+  {
+   "repo": "github.com/alpha-minus/game-twin",
+   "path": "app/src/main/java/com/twinlore/app/data/license/LicenseManager.kt",
+   "commit": "0d449198b13ffb33905643ded06e9577cd3b4b98",
+   "stars": 168,
+   "lines": [
+    "            Log.d(TAG, \"API endpoint: https://api.lemonsqueezy.com/v1/licenses/activate\")",
+    "    private val apiClient: LemonSqueezyApiClient,",
+    "                Log.e(TAG, \"Cannot resolve host 'api.lemonsqueezy.com'\", e)"
+   ]
+  },
+  {
+   "repo": "github.com/LTopx/Le-AI",
+   "path": "src/app/api/licenses/activate/route.ts",
+   "commit": "b9c05bad9d7f4297e4c0298306dcb1bccd279c3f",
+   "stars": 162,
+   "lines": [
+    "      \"https://api.lemonsqueezy.com/v1/licenses/activate\",",
+    "      \"https://api.lemonsqueezy.com/v1/licenses/validate\",",
+    "    const variants = await fetch(\"https://api.lemonsqueezy.com/v1/variants\", {"
+   ]
+  },
+  {
+   "repo": "github.com/eliautobot/my-virtual-office",
+   "path": "app/license.py",
+   "commit": "79355ce932d604fa042116cbb6eff5fcbf57619e",
+   "stars": 503,
+   "lines": [
+    "_LS_ACTIVATE_URL = \"https://api.lemonsqueezy.com/v1/licenses/activate\"",
+    "_LS_VALIDATE_URL = \"https://api.lemonsqueezy.com/v1/licenses/validate\"",
+    "_LS_DEACTIVATE_URL = \"https://api.lemonsqueezy.com/v1/licenses/deactivate\""
+   ]
+  }
+ ],
+ "kw_validate": [
+  {
+   "repo": "github.com/chathub-dev/chathub",
+   "path": "src/services/lemonsqueezy.ts",
+   "commit": "852efba00ca7f2888093510b3add33f3ee01dc9b",
+   "stars": 10660,
+   "lines": [
+    "  const resp = await ofetch('https://api.lemonsqueezy.com/v1/licenses/validate', {",
+    "  await ofetch('https://api.lemonsqueezy.com/v1/licenses/deactivate', {"
+   ]
+  },
+  {
+   "repo": "github.com/yourselfhosted/slash",
+   "path": "server/service/license/lemonsqueezy/requests.go",
+   "commit": "e5a4508b797a5fbdd7c633146152b14a5aba9061",
+   "stars": 3193,
+   "lines": [
+    "package lemonsqueezy",
+    "\tbaseAPIURL = \"https://api.lemonsqueezy.com\"",
+    "\t// Link: https://yourselfhosted.lemonsqueezy.com"
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/laravel",
+   "path": "src/Concerns/ManagesLicenses.php",
+   "commit": "7e8721ddb9e855629d9cbe54a75702838732d940",
+   "stars": 593,
+   "lines": [
+    "            $res = LemonSqueezy::api('POST', 'licenses/validate', [",
+    "namespace LemonSqueezy\\Laravel\\Concerns;",
+    "use LemonSqueezy\\Laravel\\Exceptions\\LemonSqueezyApiError;"
+   ]
+  },
+  {
+   "repo": "github.com/koel/koel",
+   "path": "app/Http/Integrations/LemonSqueezy/Requests/ValidateLicenseRequest.php",
+   "commit": "daaaeb3ae088d6ef664e6a2b3578f6126983e8da",
+   "stars": 17384,
+   "lines": [
+    "namespace App\\Http\\Integrations\\LemonSqueezy\\Requests;",
+    "        return '/licenses/validate';"
+   ]
+  },
+  {
+   "repo": "github.com/chatboxai/chatbox",
+   "path": "src/renderer/packages/lemonsqueezy.ts",
+   "commit": "4d524f2636a9ee6698013b4c821d9e6a23aa9b6e",
+   "stars": 42815,
+   "lines": [
+    "  const resp = await ofetch('https://api.lemonsqueezy.com/v1/licenses/validate', {",
+    "  await ofetch('https://api.lemonsqueezy.com/v1/licenses/deactivate', {",
+    "  const res = await fetch('https://api.lemonsqueezy.com/v1/licenses/activate', {"
+   ]
+  },
+  {
+   "repo": "github.com/futantan/OpenGpt",
+   "path": "src/utils/lemon.ts",
+   "commit": "20b1a3341454a4b89ddd1836333ec7c2bd70d953",
+   "stars": 3877,
+   "lines": [
+    "  // https://docs.lemonsqueezy.com/help/licensing/license-api",
+    "    `https://api.lemonsqueezy.com/v1/licenses/validate`,",
+    "    `https://api.lemonsqueezy.com/v1/licenses/activate`,"
+   ]
+  },
+  {
+   "repo": "github.com/devswha/patina",
+   "path": "CHANGELOG.md",
+   "commit": "9ad44bcf45c675914c254c1839eaf4d3acf49f7e",
+   "stars": 399,
+   "lines": [
+    "- The retired Lemon Squeezy payment line: `src/entitlement.js` no longer exports `LS_LICENSE_VALIDATE_URL`, `evaluateLicenseResponse`, `LEMON_SQUEEZY_PROVIDER`, or `createLemonSqueezyLicenseValidator`",
+    "- **Provider selection** in `api/rewrite.js` via `PATINA_LICENSE_PROVIDER`. Unset, `lemonsqueezy`, or an unrecognized value all keep the Lemon Squeezy gate; only the exact value `polar` switches. Sele",
+    "- **Pro tier (validate-only Lemon Squeezy license gate)**: `/api/rewrite` gains a `pro` tier alongside `free`/`byok`. The caller sends `Authorization: Bearer <license_key>`; the server validates it ag"
+   ]
+  },
+  {
+   "repo": "github.com/magweter/spacepad",
+   "path": "backend/app/Console/Commands/RefreshAnalytics.php",
+   "commit": "220a0bf3ac21e71b5bbc5af7c08ec4f3b2c78141",
+   "stars": 295,
+   "lines": [
+    "                \"lemonsqueezy:license-validate:{$licenseKey}\",",
+    "                'https://api.lemonsqueezy.com/v1/licenses/validate',",
+    "            \"lemonsqueezy:price:{$priceId}\","
+   ]
+  },
+  {
+   "repo": "github.com/magweter/spacepad",
+   "path": "backend/tests/Feature/RefreshAnalyticsInstanceMrrTest.php",
+   "commit": "220a0bf3ac21e71b5bbc5af7c08ec4f3b2c78141",
+   "stars": 295,
+   "lines": [
+    "        'api.lemonsqueezy.com/v1/licenses/validate' => Http::response([",
+    "        'api.lemonsqueezy.com/v1/prices/*' => Http::response([",
+    "        'api.lemonsqueezy.com/v1/subscriptions/*' => Http::response(["
+   ]
+  },
+  {
+   "repo": "github.com/nuttyartist/notes",
+   "path": "src/qml/SubscriptionWindow.qml",
+   "commit": "7f21f797276a14c99e33b68c7c3e4c4e24a3141b",
+   "stars": 4271,
+   "lines": [
+    "    property string purchaseApiBaseUrlDefault: \"https://api.lemonsqueezy.com\"",
+    "    property string validateLicenseEndpointDefault: \"/v1/licenses/validate\""
+   ]
+  },
+  {
+   "repo": "github.com/nuttyartist/notes",
+   "path": "src/mainwindow.cpp",
+   "commit": "7f21f797276a14c99e33b68c7c3e4c4e24a3141b",
+   "stars": 4271,
+   "lines": [
+    "            paymentDetailsDefault[\"purchaseApiBase\"] = \"https://api.lemonsqueezy.com\";",
+    "            paymentDetailsDefault[\"validateLicenseEndpoint\"] = \"/v1/licenses/validate\";"
+   ]
+  },
+  {
+   "repo": "github.com/future-agi/future-agi",
+   "path": "agentcc-gateway/catalog/connectors/apps/lemon-squeezy/providers/futureagi-rest/tools.generated.json",
+   "commit": "b3bd5403426b21f808efee6eaf65b8e034c4b75a",
+   "stars": 3256,
+   "lines": [
+    "        \"path\": \"/v1/licenses/validate\"",
+    "    \"url\": \"https://docs.lemonsqueezy.com/api\",",
+    "        \"x-origin\": \"https://api.lemonsqueezy.com\""
+   ]
+  },
+  {
+   "repo": "github.com/JimmyLv/BibiGPT-v1",
+   "path": "lib/lemon.ts",
+   "commit": "b879a5057cea6ac26d0c88af19c1c0ed07de9078",
+   "stars": 6303,
+   "lines": [
+    "  // https://docs.lemonsqueezy.com/help/licensing/license-api",
+    "  const response = await fetch(`https://api.lemonsqueezy.com/v1/licenses/validate`, {",
+    "  // https://docs.lemonsqueezy.com/help/licensing/license-api"
+   ]
+  },
+  {
+   "repo": "github.com/dopplertask/dopplertask",
+   "path": "backend/src/main/resources/connectors/lemon-squeezy.json",
+   "commit": "ddfce5f4d819c575b8e67e2ca3af92a3c1acaae6",
+   "stars": 440,
+   "lines": [
+    "        \"url\": \"https://api.lemonsqueezy.com/v1/licenses/validate\",",
+    "  \"icon\": \"lemonsqueezy\",",
+    "    \"api.lemonsqueezy.com\""
+   ]
+  },
+  {
+   "repo": "github.com/dopplertask/dopplertask",
+   "path": "backend/src/test/resources/connector-fixtures/lemon-squeezy/validate_license.json",
+   "commit": "ddfce5f4d819c575b8e67e2ca3af92a3c1acaae6",
+   "stars": 440,
+   "lines": [
+    "        \"url\": \"https://api.lemonsqueezy.com/v1/licenses/validate\","
+   ]
+  },
+  {
+   "repo": "github.com/eliautobot/my-virtual-office",
+   "path": "app/license.py",
+   "commit": "79355ce932d604fa042116cbb6eff5fcbf57619e",
+   "stars": 503,
+   "lines": [
+    "_LS_ACTIVATE_URL = \"https://api.lemonsqueezy.com/v1/licenses/activate\"",
+    "_LS_VALIDATE_URL = \"https://api.lemonsqueezy.com/v1/licenses/validate\"",
+    "_LS_DEACTIVATE_URL = \"https://api.lemonsqueezy.com/v1/licenses/deactivate\""
+   ]
+  },
+  {
+   "repo": "github.com/hexabot-ai/Hexabot",
+   "path": "packages/api/src/license/services/lemon-squeezy.service.ts",
+   "commit": "c02376152a05b967321401e43c2573bd1b2847e8",
+   "stars": 1167,
+   "lines": [
+    "export class LemonSqueezyService {",
+    "  LemonSqueezyActivationResponse,",
+    "  LemonSqueezyDeactivationResponse,"
+   ]
+  },
+  {
+   "repo": "github.com/hexabot-ai/Hexabot",
+   "path": "packages/api/src/license/services/lemon-squeezy.service.spec.ts",
+   "commit": "c02376152a05b967321401e43c2573bd1b2847e8",
+   "stars": 1167,
+   "lines": [
+    "  LemonSqueezyService,",
+    "  LemonSqueezyActivationResponse,",
+    "  LemonSqueezyDeactivationResponse,"
+   ]
+  },
+  {
+   "repo": "github.com/Ciuntuc-BIM-Studio/lapin",
+   "path": "docs/plan-extensions.md",
+   "commit": "d5ecbf328c2af453dd9e40a0a5747ad8f67931d4",
+   "stars": 233,
+   "lines": [
+    "  purchase: { provider: \"lemonsqueezy\" | \"gumroad\" | \"paddle\" | \u2026,",
+    "   - **Lemon Squeezy, scos:** a \u00eenchis \u00eenscrierile pe 16.11.2026 \u0219i nu mai proceseaz\u0103 pl\u0103\u021bi de la 31.03.2027 (https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy); v\u00e2nz\u0103torii lui sunt tr",
+    "  Un pachet pl\u0103tit nu are copie public\u0103: `package.url` e adresa de desc\u0103rcare a v\u00e2nz\u0103torului sau una a magazinului care cere cheia; Lapin cere cheia de licen\u021b\u0103 la instalare \u0219i o verific\u0103 prin API-ul p"
+   ]
+  },
+  {
+   "repo": "github.com/singhharsh1708/scrollcraft",
+   "path": "src/app/api/credits/route.ts",
+   "commit": "41ba584ec5e08f32c83f56dbef737c441f76d820",
+   "stars": 150,
+   "lines": [
+    "const VALIDATE_URL = \"https://api.lemonsqueezy.com/v1/licenses/validate\";"
+   ]
+  },
+  {
+   "repo": "github.com/singhharsh1708/scrollcraft",
+   "path": "src/__tests__/creditsRoute.test.ts",
+   "commit": "41ba584ec5e08f32c83f56dbef737c441f76d820",
+   "stars": 150,
+   "lines": [
+    "    expect(url).toBe(\"https://api.lemonsqueezy.com/v1/licenses/validate\");"
+   ]
+  },
+  {
+   "repo": "github.com/Serial-Studio/Serial-Studio",
+   "path": "CMakeLists.txt",
+   "commit": "be510d517e0b537a5d3b164295205bd7222a582b",
+   "stars": 7374,
+   "lines": [
+    "#                https://api.lemonsqueezy.com/v1/licenses/validate",
+    "            COMMAND ${CURL_EXECUTABLE} -s -X POST https://api.lemonsqueezy.com/v1/licenses/validate"
+   ]
+  },
+  {
+   "repo": "github.com/Serial-Studio/Serial-Studio",
+   "path": "app/src/Licensing/Polar.cpp",
+   "commit": "be510d517e0b537a5d3b164295205bd7222a582b",
+   "stars": 7374,
+   "lines": [
+    "  const auto url  = QUrl(\"https://api.lemonsqueezy.com/v1/licenses/validate\");",
+    "  const auto url  = QUrl(\"https://api.lemonsqueezy.com/v1/licenses/activate\");",
+    "  const auto url  = QUrl(\"https://api.lemonsqueezy.com/v1/licenses/deactivate\");"
+   ]
+  },
+  {
+   "repo": "github.com/activepieces/activepieces",
+   "path": "packages/pieces/community/lemon-squeezy/src/lib/common/client.ts",
+   "commit": "a12c58d8f22bb5482487c10bc98340837c2e2a06",
+   "stars": 26185,
+   "lines": [
+    "export class LemonSqueezyApiError extends Error {",
+    "export function getLemonSqueezyHeaders(apiKey: string): Record<string, string> {",
+    "    throw new LemonSqueezyApiError("
+   ]
+  },
+  {
+   "repo": "github.com/activepieces/activepieces",
+   "path": "packages/pieces/community/lemon-squeezy/test/actions.test.ts",
+   "commit": "a12c58d8f22bb5482487c10bc98340837c2e2a06",
+   "stars": 26185,
+   "lines": [
+    "      'POST /licenses/validate': () =>",
+    "import { lemonSqueezy } from '../src/index';",
+    "  const actions = Object.values(lemonSqueezy.actions());"
+   ]
+  },
+  {
+   "repo": "github.com/moona3k/macparakeet",
+   "path": "Sources/MacParakeetCore/Licensing/LemonSqueezyLicenseAPI.swift",
+   "commit": "0c63fca5b74225b9022a3f1ee9c88222578e8da4",
+   "stars": 849,
+   "lines": [
+    "public final class LemonSqueezyLicenseAPI: LicenseAPI {",
+    "        let url = baseURL.appendingPathComponent(\"licenses/validate\")",
+    "        baseURL: URL = URL(string: \"https://api.lemonsqueezy.com/v1\")!,"
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "docs/API_COMPATIBILITY.md",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "Baseline: docs.lemonsqueezy.com (fetched 2026-11). **Replace `https://api.lemonsqueezy.com` with `https://<your-domain>`**; the official SDKs (`@lemonsqueezy/lemonsqueezy.js`, etc.) work through a cus",
+    "| `POST /v1/licenses/validate` | \u2705 | With no (or empty) `instance_id`, `instance: null`; looks up the instance first, then checks disabled/expired; `license_key` includes `test_mode` |",
+    "4. **Download link domain**: changes from `app.lemonsqueezy.com` to your own domain; the link embeds order information and becomes invalid immediately after a refund or once the subscription lapses."
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "docs/RESEARCH_LEMONSQUEEZY.md",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "| Base | `https://api.lemonsqueezy.com`, HTTPS only |",
+    "| `POST /v1/licenses/validate` | `license_key`*, `instance_id` | `valid`, `error`, `license_key`, `instance` (`null` when there is no instance_id), `meta` |",
+    "> Research date: 2026-11-17. Source: the migration / API / help pages on docs.lemonsqueezy.com (raw HTML extracted and cross-checked; fields follow the official examples)."
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "docs/MIGRATION.md",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "LEMONSQUEEZY_API_KEY=xxxxx python3 scripts/export-lemonsqueezy.py ls-export.zip --files",
+    "- [ ] Spot-check old customers' keys: `POST /v1/licenses/validate` (with `instance_id`) \u2192 `valid:true`, and `activation_usage` matches LS.",
+    "1. **License API**: replace `https://api.lemonsqueezy.com` in your clients/servers with `https://<your-domain>`. Paths, parameters, responses, and error messages are unchanged; keys and instance IDs c"
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "backend/internal/server/e2e_test.go",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "func TestLicenseAPIErrorShapesMatchLemonSqueezy(t *testing.T) {",
+    "func TestJSONAPIShapesMatchRealLemonSqueezyData(t *testing.T) {",
+    "\t_, v2 := e.form(\"/v1/licenses/validate\", map[string]string{\"license_key\": key})"
+   ]
+  },
+  {
+   "repo": "github.com/yy838255939/duozhi-workbench",
+   "path": "src/services/lemonsqueezy.ts",
+   "commit": "e3fb24ebe58eac7f4af40325a5906d4fd61ef0bd",
+   "stars": 165,
+   "lines": [
+    "  const resp = await ofetch('https://api.lemonsqueezy.com/v1/licenses/validate', {",
+    "  await ofetch('https://api.lemonsqueezy.com/v1/licenses/deactivate', {"
+   ]
+  },
+  {
+   "repo": "github.com/starcat-app/Starcat",
+   "path": "docs/2-\u4ea7\u54c1/\u9700\u6c42\u8ba8\u8bba/\u6b63\u5f0f\u65b9\u6848/\u652f\u4ed8\u5bf9\u63a5\u6b63\u5f0f\u65b9\u6848.md",
+   "commit": "cf0e82fba85f2740e1ea9e68bb1e0b0e2aa9664e",
+   "stars": 236,
+   "lines": [
+    "POST /v1/direct/licenses/validate",
+    "      -> LemonSqueezyProvider\uff08\u5907\u9009\uff09",
+    "| `Direct\u5206\u53d1\u4e0eLemonSqueezy\u6388\u6743\u65b9\u6848.md` | Direct \u6388\u6743\u62bd\u8c61\u4e0e provider-neutral \u7b56\u7565 |"
+   ]
+  },
+  {
+   "repo": "github.com/10cl/chatdev",
+   "path": "src/services/lemonsqueezy.ts",
+   "commit": "a0b8bdc69d9aeb0728ae2d1a2692f6ae19b58e3b",
+   "stars": 588,
+   "lines": [
+    "  const resp = await ofetch('https://api.lemonsqueezy.com/v1/licenses/validate', {",
+    "  await ofetch('https://api.lemonsqueezy.com/v1/licenses/deactivate', {",
+    "  const resp = await ofetch<ActivateResponse>('https://api.lemonsqueezy.com/v1/licenses/activate', {"
+   ]
+  },
+  {
+   "repo": "github.com/LTopx/Le-AI",
+   "path": "src/app/api/licenses/activate/route.ts",
+   "commit": "b9c05bad9d7f4297e4c0298306dcb1bccd279c3f",
+   "stars": 162,
+   "lines": [
+    "      \"https://api.lemonsqueezy.com/v1/licenses/validate\",",
+    "      \"https://api.lemonsqueezy.com/v1/licenses/activate\",",
+    "    const variants = await fetch(\"https://api.lemonsqueezy.com/v1/variants\", {"
+   ]
+  },
+  {
+   "repo": "github.com/BigTonyTones/Tonys-Onvf-RTSP-Server",
+   "path": "app/licensing/ls_client.py",
+   "commit": "62d83019f6cf5f2177bbf436b93a4f3fe11d2ea1",
+   "stars": 223,
+   "lines": [
+    "    POST https://api.lemonsqueezy.com/v1/licenses/activate",
+    "    POST https://api.lemonsqueezy.com/v1/licenses/validate",
+    "    POST https://api.lemonsqueezy.com/v1/licenses/deactivate"
+   ]
+  },
+  {
+   "repo": "github.com/n1m21n/Infinite",
+   "path": "worker/src/index.js",
+   "commit": "b41868aea50750ff5f5b87c4274bb729257a7eb1",
+   "stars": 368,
+   "lines": [
+    "  const r = await fetch('https://api.lemonsqueezy.com/v1/licenses/validate', {"
+   ]
+  },
+  {
+   "repo": "github.com/GatoGraphQL/GatoGraphQL",
+   "path": "layers/GatoGraphQLForWP/plugins/gatographql/src/MarketplaceProviders/LemonSqueezyCommercialExtensionActivationService.php",
+   "commit": "5b9e1f40009fc9b38e6ece4aabd0e62f39c06654",
+   "stars": 385,
+   "lines": [
+    "    protected function getLemonSqueezyAPIBaseURL(): string",
+    "        return 'https://api.lemonsqueezy.com';",
+    "    protected function getLemonSqueezyAPIBaseHeaders(): array"
+   ]
+  },
+  {
+   "repo": "github.com/Studio-Saelix/sencho",
+   "path": "backend/src/services/LicenseService.ts",
+   "commit": "9b91b3d8f224eb3ca42b099103451cad4e68a881",
+   "stars": 513,
+   "lines": [
+    "interface LemonSqueezyActivationResponse {",
+    "interface LemonSqueezyValidationResponse {",
+    "const LEMON_SQUEEZY_API = 'https://api.lemonsqueezy.com/v1/licenses';"
+   ]
+  },
+  {
+   "repo": "github.com/UniAlternative/activation-script",
+   "path": "packages/modules/index.ts",
+   "commit": "e6522dd652353ca1e6f35bdcde074506dc8fbee1",
+   "stars": 232,
+   "lines": [
+    "  lemonSqueezy: {",
+    "    base: 'https://api.lemonsqueezy.com/v1/licenses',",
+    "    activate: lemonSqueezyActive,"
+   ]
+  }
+ ],
+ "kw_instance": [
+  {
+   "repo": "github.com/JimmyLv/BibiGPT-v1",
+   "path": "lib/lemon.ts",
+   "commit": "b879a5057cea6ac26d0c88af19c1c0ed07de9078",
+   "stars": 6303,
+   "lines": [
+    "      license_key: licenseKey,",
+    "      instance_name: bvId || 'b.jimmylv.cn',",
+    "      license_key: licenseKey,"
+   ]
+  },
+  {
+   "repo": "github.com/nuttyartist/notes",
+   "path": "src/mainwindow.cpp",
+   "commit": "7f21f797276a14c99e33b68c7c3e4c4e24a3141b",
+   "stars": 4271,
+   "lines": [
+    "    licenseDataObject[\"license_key\"] = m_userLicenseKey;",
+    "                        licenseDataObject2[\"license_key\"] = m_userLicenseKey;",
+    "                        licenseDataObject2[\"instance_name\"] = \"Notes_Pro\";"
+   ]
+  },
+  {
+   "repo": "github.com/nuttyartist/notes",
+   "path": "src/qml/SubscriptionWindow.qml",
+   "commit": "7f21f797276a14c99e33b68c7c3e4c4e24a3141b",
+   "stars": 4271,
+   "lines": [
+    "        var req = {license_key: licenseTextField.text, instance_name: \"Notes_Pro\"};",
+    "    property string purchaseApiBaseUrlDefault: \"https://api.lemonsqueezy.com\""
+   ]
+  },
+  {
+   "repo": "github.com/koel/koel",
+   "path": "app/Http/Integrations/LemonSqueezy/Requests/ActivateLicenseRequest.php",
+   "commit": "daaaeb3ae088d6ef664e6a2b3578f6126983e8da",
+   "stars": 17384,
+   "lines": [
+    "namespace App\\Http\\Integrations\\LemonSqueezy\\Requests;",
+    "            'license_key' => $this->key,",
+    "            'instance_name' => 'Koel Plus',"
+   ]
+  },
+  {
+   "repo": "github.com/koel/koel",
+   "path": "tests/Integration/Services/License/LicenseServiceTest.php",
+   "commit": "daaaeb3ae088d6ef664e6a2b3578f6126983e8da",
+   "stars": 17384,
+   "lines": [
+    "                    'license_key' => $key,",
+    "                    'instance_name' => 'Koel Plus',",
+    "        config(['lemonsqueezy.store_id' => 42]);"
+   ]
+  },
+  {
+   "repo": "github.com/chatboxai/chatbox",
+   "path": "src/renderer/packages/lemonsqueezy.ts",
+   "commit": "4d524f2636a9ee6698013b4c821d9e6a23aa9b6e",
+   "stars": 42815,
+   "lines": [
+    "      license_key?: {",
+    "      license_key: key,",
+    "      instance_name: instanceName,"
+   ]
+  },
+  {
+   "repo": "github.com/Serial-Studio/Serial-Studio",
+   "path": "app/src/Licensing/Polar.cpp",
+   "commit": "be510d517e0b537a5d3b164295205bd7222a582b",
+   "stars": 7374,
+   "lines": [
+    "  payload.insert(\"license_key\", license());",
+    "  payload.insert(\"instance_name\", machineFingerprint());",
+    "  const auto url  = QUrl(\"https://api.lemonsqueezy.com/v1/licenses/activate\");"
+   ]
+  },
+  {
+   "repo": "github.com/nomandhoni-cs/blink-eye",
+   "path": "src/components/window/ActivateLicense.tsx",
+   "commit": "b038b46150a4b63e21b5354808c963898e9a2496",
+   "stars": 265,
+   "lines": [
+    "            license_key: activationKey,",
+    "            instance_name: userName ? userName : instanceName,",
+    "                    {licenseData?.license_key"
+   ]
+  },
+  {
+   "repo": "github.com/nomandhoni-cs/blink-eye",
+   "path": "docs/tauri-commands-api.md",
+   "commit": "b038b46150a4b63e21b5354808c963898e9a2496",
+   "stars": 265,
+   "lines": [
+    "  license_key: {",
+    "| `instance_name` | `TEXT` | Encrypted |",
+    "| `license_key` | `TEXT` | Encrypted license key |"
+   ]
+  },
+  {
+   "repo": "github.com/future-agi/future-agi",
+   "path": "agentcc-gateway/catalog/connectors/apps/lemon-squeezy/providers/futureagi-rest/tools.generated.json",
+   "commit": "b3bd5403426b21f808efee6eaf65b8e034c4b75a",
+   "stars": 3256,
+   "lines": [
+    "        \"x-origin\": \"https://api.lemonsqueezy.com\",",
+    "          \"license_key\"",
+    "        \"x-origin\": \"https://api.lemonsqueezy.com\","
+   ]
+  },
+  {
+   "repo": "github.com/yourselfhosted/slash",
+   "path": "server/service/license/lemonsqueezy/requests.go",
+   "commit": "e5a4508b797a5fbdd7c633146152b14a5aba9061",
+   "stars": 3193,
+   "lines": [
+    "\tdata := map[string]string{\"license_key\": licenseKey, \"instance_name\": instanceName}",
+    "package lemonsqueezy",
+    "\tdata := map[string]string{\"license_key\": licenseKey}"
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/laravel",
+   "path": "src/Concerns/ManagesLicenses.php",
+   "commit": "7e8721ddb9e855629d9cbe54a75702838732d940",
+   "stars": 593,
+   "lines": [
+    "namespace LemonSqueezy\\Laravel\\Concerns;",
+    "use LemonSqueezy\\Laravel\\Exceptions\\LemonSqueezyApiError;",
+    "use LemonSqueezy\\Laravel\\Exceptions\\LicenseKeyNotFound;"
+   ]
+  },
+  {
+   "repo": "github.com/hexabot-ai/Hexabot",
+   "path": "packages/api/src/license/services/lemon-squeezy.service.ts",
+   "commit": "c02376152a05b967321401e43c2573bd1b2847e8",
+   "stars": 1167,
+   "lines": [
+    "export class LemonSqueezyService {",
+    "  LemonSqueezyActivationResponse,",
+    "  LemonSqueezyDeactivationResponse,"
+   ]
+  },
+  {
+   "repo": "github.com/hexabot-ai/Hexabot",
+   "path": "packages/api/src/license/services/lemon-squeezy.service.spec.ts",
+   "commit": "c02376152a05b967321401e43c2573bd1b2847e8",
+   "stars": 1167,
+   "lines": [
+    "  LemonSqueezyService,",
+    "        license_key: null,",
+    "      const payload: LemonSqueezyValidationResponse = {"
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "docs/API_COMPATIBILITY.md",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "Baseline: docs.lemonsqueezy.com (fetched 2026-11). **Replace `https://api.lemonsqueezy.com` with `https://<your-domain>`**; the official SDKs (`@lemonsqueezy/lemonsqueezy.js`, etc.) work through a cus",
+    "| `POST /v1/licenses/activate` | \u2705 | Fields, `meta`, and error messages (`This license key has reached the activation limit.`, etc.) match; over-limit/disabled/expired returns 400 with `license_key` a",
+    "| `POST /v1/licenses/validate` | \u2705 | With no (or empty) `instance_id`, `instance: null`; looks up the instance first, then checks disabled/expired; `license_key` includes `test_mode` |"
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "docs/RESEARCH_LEMONSQUEEZY.md",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "| `POST /v1/licenses/activate` | `license_key`*, `instance_name`* | `activated`, `error`, `license_key{id,status,key,activation_limit,activation_usage,created_at,expires_at}`, `instance{id(uuid),name,",
+    "| `POST /v1/licenses/validate` | `license_key`*, `instance_id` | `valid`, `error`, `license_key`, `instance` (`null` when there is no instance_id), `meta` |",
+    "| `POST /v1/licenses/deactivate` | `license_key`*, `instance_id`* | `deactivated`, `error`, `license_key`, `meta` |"
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "backend/internal/server/e2e_test.go",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "\t\t{\"activate\", \"activated\", map[string]string{\"license_key\": \"nope\", \"instance_name\": \"abc\"}, \"license_key not found.\"},",
+    "\t\t{\"validate\", \"valid\", map[string]string{\"license_key\": \"nope\"}, \"license_key not found.\"},",
+    "\t\t{\"deactivate\", \"deactivated\", map[string]string{\"license_key\": \"nope\", \"instance_id\": unknown}, \"license_key not found.\"},"
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/lemonsqueezy.js",
+   "path": "test/licenseKeyInstances/index.test.ts",
+   "commit": "b1f66e905ee0614be87c3711d6529f2582e5729f",
+   "stars": 539,
+   "lines": [
+    "      license_key: import.meta.env.LEMON_SQUEEZY_LICENSE_KEY,",
+    "      instance_name: \"Test\",",
+    "  lemonSqueezySetup,"
+   ]
+  },
+  {
+   "repo": "github.com/moona3k/macparakeet",
+   "path": "Sources/MacParakeetCore/Licensing/LemonSqueezyLicenseAPI.swift",
+   "commit": "0c63fca5b74225b9022a3f1ee9c88222578e8da4",
+   "stars": 849,
+   "lines": [
+    "public final class LemonSqueezyLicenseAPI: LicenseAPI {",
+    "            \"license_key\": licenseKey,",
+    "            \"instance_name\": instanceName,"
+   ]
+  },
+  {
+   "repo": "github.com/alpha-minus/game-twin",
+   "path": "app/src/main/java/com/twinlore/app/data/license/LemonSqueezyApi.kt",
+   "commit": "0d449198b13ffb33905643ded06e9577cd3b4b98",
+   "stars": 168,
+   "lines": [
+    " * Documentation: https://docs.lemonsqueezy.com/guides/tutorials/license-keys",
+    " * Base URL: https://api.lemonsqueezy.com/v1/licenses/",
+    "interface LemonSqueezyApi {"
+   ]
+  },
+  {
+   "repo": "github.com/LTopx/Le-AI",
+   "path": "src/app/api/licenses/activate/route.ts",
+   "commit": "b9c05bad9d7f4297e4c0298306dcb1bccd279c3f",
+   "stars": 162,
+   "lines": [
+    "        body: JSON.stringify({ license_key, instance_name }),",
+    "  const { license_key, instance_name } = await request.json();",
+    "  const findActivity = activityCode.find((p) => p.code === license_key);"
+   ]
+  },
+  {
+   "repo": "github.com/mthli/lemonsqueepy",
+   "path": "lemon.py",
+   "commit": "3bc9a4b92abe52582c5b06ec171c7e962e8d09d8",
+   "stars": 269,
+   "lines": [
+    "    LICENSE_KEY_CREATED = 'license_key_created'",
+    "    LICENSE_KEY_UPDATED = 'license_key_updated'",
+    "        'license_key': license_key,"
+   ]
+  },
+  {
+   "repo": "github.com/mthli/lemonsqueepy",
+   "path": "app.py",
+   "commit": "3bc9a4b92abe52582c5b06ec171c7e962e8d09d8",
+   "stars": 269,
+   "lines": [
+    "    license_key = _parse_str_from_dict(body, 'license_key')",
+    "    instance_name = _parse_str_from_dict(body, 'instance_name')",
+    "    res = await activate_license_internal(license_key, instance_name)"
+   ]
+  },
+  {
+   "repo": "github.com/GatoGraphQL/GatoGraphQL",
+   "path": "layers/GatoGraphQLForWP/plugins/gatographql/src/MarketplaceProviders/LemonSqueezyCommercialExtensionActivationService.php",
+   "commit": "5b9e1f40009fc9b38e6ece4aabd0e62f39c06654",
+   "stars": 385,
+   "lines": [
+    "            '%s/v1/licenses/activate?license_key=%s&instance_name=%s',",
+    "            $this->getLemonSqueezyAPIBaseURL(),",
+    "    protected function getLemonSqueezyAPIBaseURL(): string"
+   ]
+  },
+  {
+   "repo": "github.com/GatoGraphQL/GatoGraphQL",
+   "path": "layers/GatoGraphQLForWP/plugins/gatographql/src/StaticHelpers/SettingsHelpers.php",
+   "commit": "5b9e1f40009fc9b38e6ece4aabd0e62f39c06654",
+   "stars": 385,
+   "lines": [
+    "                    $commercialExtensionActivatedLicenseEntry[LicenseProperties::LICENSE_KEY],",
+    "                    $commercialExtensionActivatedLicenseEntry[LicenseProperties::INSTANCE_NAME],",
+    "                    $commercialExtensionActivatedLicenseEntry[LicenseProperties::PRODUCT_ID] ?? null, // nullable because V1-LemonSqueezy does not provide this value, and that JSON is already stored i"
+   ]
+  },
+  {
+   "repo": "github.com/cgsvv/AISubtitle",
+   "path": "lib/lemon.ts",
+   "commit": "c66dc11c5c27e5be6b6ecbde9395c33cc197bcac",
+   "stars": 381,
+   "lines": [
+    "          license_key: licenseKey,",
+    "          instance_name: uid || \"ai.cgsv.top\",",
+    "    // https://docs.lemonsqueezy.com/help/licensing/license-api"
+   ]
+  },
+  {
+   "repo": "github.com/Studio-Saelix/sencho",
+   "path": "backend/src/services/LicenseService.ts",
+   "commit": "9b91b3d8f224eb3ca42b099103451cad4e68a881",
+   "stars": 513,
+   "lines": [
+    "    license_key?: {",
+    "    license_key?: {",
+    "interface LemonSqueezyActivationResponse {"
+   ]
+  },
+  {
+   "repo": "github.com/magweter/spacepad",
+   "path": "backend/app/Http/Controllers/API/Cloud/InstanceController.php",
+   "commit": "220a0bf3ac21e71b5bbc5af7c08ec4f3b2c78141",
+   "stars": 295,
+   "lines": [
+    "use LemonSqueezy\\Laravel\\Exceptions\\LemonSqueezyApiError;",
+    "use LemonSqueezy\\Laravel\\Exceptions\\LicenseKeyNotFound;",
+    "            'license_key' => $request['license_key'],"
+   ]
+  }
+ ],
+ "kw_sdk_validate": [
+  {
+   "repo": "github.com/yourselfhosted/slash",
+   "path": "server/service/license/lemonsqueezy/requests.go",
+   "commit": "e5a4508b797a5fbdd7c633146152b14a5aba9061",
+   "stars": 3193,
+   "lines": [
+    "package lemonsqueezy",
+    "type ValidateLicenseKeyResponse struct {",
+    "func ValidateLicenseKey(licenseKey string, instanceName string) (*ValidateLicenseKeyResponse, error) {"
+   ]
+  },
+  {
+   "repo": "github.com/chathub-dev/chathub",
+   "path": "src/services/lemonsqueezy.ts",
+   "commit": "852efba00ca7f2888093510b3add33f3ee01dc9b",
+   "stars": 10660,
+   "lines": [
+    "async function validateLicense(key: string, instanceId: string): Promise<LicenseKey> {",
+    "  const resp = await ofetch('https://api.lemonsqueezy.com/v1/licenses/validate', {",
+    "export { activateLicense, deactivateLicense, validateLicense }"
+   ]
+  },
+  {
+   "repo": "github.com/yourselfhosted/slash",
+   "path": "server/service/license/license.go",
+   "commit": "e5a4508b797a5fbdd7c633146152b14a5aba9061",
+   "stars": 3193,
+   "lines": [
+    "\t// Try to validate the license key with LemonSqueezy (fallback for existing customers).",
+    "\tlemonsqueezyResponse, err := lemonsqueezy.ValidateLicenseKey(licenseKey, \"\")",
+    "\tif err == nil && lemonsqueezyResponse.Valid {"
+   ]
+  },
+  {
+   "repo": "github.com/chathub-dev/chathub",
+   "path": "src/services/premium.ts",
+   "commit": "852efba00ca7f2888093510b3add33f3ee01dc9b",
+   "stars": 10660,
+   "lines": [
+    "  return lemonsqueezy.validateLicense(activation.licenseKey, activation.instanceId)",
+    "import * as lemonsqueezy from './lemonsqueezy'",
+    "  await lemonsqueezy.deactivateLicense(activation.licenseKey, activation.instanceId)"
+   ]
+  },
+  {
+   "repo": "github.com/yourselfhosted/slash",
+   "path": "server/service/license/lemonsqueezy/requests_test.go",
+   "commit": "e5a4508b797a5fbdd7c633146152b14a5aba9061",
+   "stars": 3193,
+   "lines": [
+    "package lemonsqueezy",
+    "func TestValidateLicenseKey(t *testing.T) {",
+    "\t\t\tresponse, err := ValidateLicenseKey(tt.key, \"test-instance\")"
+   ]
+  },
+  {
+   "repo": "github.com/chatboxai/chatbox",
+   "path": "src/renderer/packages/lemonsqueezy.ts",
+   "commit": "4d524f2636a9ee6698013b4c821d9e6a23aa9b6e",
+   "stars": 42815,
+   "lines": [
+    "type ValidateLicenseKeyResponse = {",
+    "export async function validateLicense(key: string, instanceId: string): Promise<ValidateLicenseKeyResponse> {",
+    "  const resp = await ofetch('https://api.lemonsqueezy.com/v1/licenses/validate', {"
+   ]
+  },
+  {
+   "repo": "github.com/chatboxai/chatbox",
+   "path": "src/renderer/stores/premiumActions.ts",
+   "commit": "4d524f2636a9ee6698013b4c821d9e6a23aa9b6e",
+   "stars": 42815,
+   "lines": [
+    "        // \u5728 lemonsqueezy \u68c0\u67e5 license \u662f\u5426\u6709\u6548\uff0c\u4e3b\u8981\u68c0\u67e5\u662f\u5426\u8fc7\u671f\u3001\u88ab\u7981\u7528\u7684\u60c5\u51b5\u3002\u82e5\u65e0\u6548\u5219\u6e05\u9664\u76f8\u5173\u6570\u636e",
+    "        const result = await remote.validateLicense({"
+   ]
+  },
+  {
+   "repo": "github.com/magweter/spacepad",
+   "path": "backend/routes/console.php",
+   "commit": "220a0bf3ac21e71b5bbc5af7c08ec4f3b2c78141",
+   "stars": 295,
+   "lines": [
+    "use App\\Console\\Commands\\UpdateLemonSqueezySubscriptions;",
+    "use App\\Console\\Commands\\ValidateLicense;",
+    "Schedule::command(ValidateLicense::class)"
+   ]
+  },
+  {
+   "repo": "github.com/activepieces/activepieces",
+   "path": "packages/pieces/community/lemon-squeezy/src/lib/actions/validate-license.ts",
+   "commit": "a12c58d8f22bb5482487c10bc98340837c2e2a06",
+   "stars": 26185,
+   "lines": [
+    "import { lemonSqueezyAuth } from '../common/auth';",
+    "import { isRecord, readPath, validateLicenseKey } from '../common/client';",
+    "import { validateLicenseSchema } from '../common/output-schemas';"
+   ]
+  },
+  {
+   "repo": "github.com/activepieces/activepieces",
+   "path": "packages/pieces/community/lemon-squeezy/src/lib/common/client.ts",
+   "commit": "a12c58d8f22bb5482487c10bc98340837c2e2a06",
+   "stars": 26185,
+   "lines": [
+    "export class LemonSqueezyApiError extends Error {",
+    "export function getLemonSqueezyHeaders(apiKey: string): Record<string, string> {",
+    "export async function validateLicenseKey({ licenseKey, instanceId }: { licenseKey: string; instanceId?: string }) {"
+   ]
+  },
+  {
+   "repo": "github.com/activepieces/activepieces",
+   "path": "packages/pieces/community/lemon-squeezy/src/index.ts",
+   "commit": "a12c58d8f22bb5482487c10bc98340837c2e2a06",
+   "stars": 26185,
+   "lines": [
+    "import { validateLicense } from \"./lib/actions/validate-license\";",
+    "export const lemonSqueezy = createPiece({",
+    "  auth: lemonSqueezyAuth,"
+   ]
+  },
+  {
+   "repo": "github.com/activepieces/activepieces",
+   "path": "packages/pieces/community/lemon-squeezy/test/actions.test.ts",
+   "commit": "a12c58d8f22bb5482487c10bc98340837c2e2a06",
+   "stars": 26185,
+   "lines": [
+    "import { validateLicense } from '../src/lib/actions/validate-license';",
+    "import { lemonSqueezy } from '../src/index';",
+    "  const actions = Object.values(lemonSqueezy.actions());"
+   ]
+  },
+  {
+   "repo": "github.com/nuttyartist/notes",
+   "path": "src/qml/SubscriptionWindow.qml",
+   "commit": "7f21f797276a14c99e33b68c7c3e4c4e24a3141b",
+   "stars": 4271,
+   "lines": [
+    "    property string purchaseApiBaseUrlDefault: \"https://api.lemonsqueezy.com\"",
+    "    property string validateLicenseEndpointDefault: \"/v1/licenses/validate\""
+   ]
+  },
+  {
+   "repo": "github.com/nuttyartist/notes",
+   "path": "src/mainwindow.cpp",
+   "commit": "7f21f797276a14c99e33b68c7c3e4c4e24a3141b",
+   "stars": 4271,
+   "lines": [
+    "    QString validateLicenseEndpoint = m_paymentDetails[\"purchaseApiBase\"].toString() + m_paymentDetails[\"validateLicenseEndpoint\"].toString();",
+    "    QNetworkRequest request{ QUrl(validateLicenseEndpoint) };",
+    "            paymentDetailsDefault[\"purchaseApiBase\"] = \"https://api.lemonsqueezy.com\";"
+   ]
+  },
+  {
+   "repo": "github.com/yy838255939/duozhi-workbench",
+   "path": "src/services/lemonsqueezy.ts",
+   "commit": "e3fb24ebe58eac7f4af40325a5906d4fd61ef0bd",
+   "stars": 165,
+   "lines": [
+    "async function validateLicense(key: string, instanceId: string): Promise<LicenseKey> {",
+    "  const resp = await ofetch('https://api.lemonsqueezy.com/v1/licenses/validate', {",
+    "export { activateLicense, deactivateLicense, validateLicense }"
+   ]
+  },
+  {
+   "repo": "github.com/yy838255939/duozhi-workbench",
+   "path": "src/services/premium.ts",
+   "commit": "e3fb24ebe58eac7f4af40325a5906d4fd61ef0bd",
+   "stars": 165,
+   "lines": [
+    "  return lemonsqueezy.validateLicense(activation.licenseKey, activation.instanceId)",
+    "import * as lemonsqueezy from './lemonsqueezy'",
+    "  await lemonsqueezy.deactivateLicense(activation.licenseKey, activation.instanceId)"
+   ]
+  },
+  {
+   "repo": "github.com/koel/koel",
+   "path": "app/Http/Integrations/LemonSqueezy/Requests/ValidateLicenseRequest.php",
+   "commit": "daaaeb3ae088d6ef664e6a2b3578f6126983e8da",
+   "stars": 17384,
+   "lines": [
+    "namespace App\\Http\\Integrations\\LemonSqueezy\\Requests;",
+    "class ValidateLicenseRequest extends Request implements HasBody"
+   ]
+  },
+  {
+   "repo": "github.com/koel/koel",
+   "path": "app/Services/License/LicenseService.php",
+   "commit": "daaaeb3ae088d6ef664e6a2b3578f6126983e8da",
+   "stars": 17384,
+   "lines": [
+    "use App\\Http\\Integrations\\LemonSqueezy\\LemonSqueezyConnector;",
+    "use App\\Http\\Integrations\\LemonSqueezy\\Requests\\ActivateLicenseRequest;",
+    "use App\\Http\\Integrations\\LemonSqueezy\\Requests\\DeactivateLicenseRequest;"
+   ]
+  },
+  {
+   "repo": "github.com/koel/koel",
+   "path": "tests/Integration/Services/License/LicenseServiceTest.php",
+   "commit": "daaaeb3ae088d6ef664e6a2b3578f6126983e8da",
+   "stars": 17384,
+   "lines": [
+    "use App\\Http\\Integrations\\LemonSqueezy\\Requests\\ActivateLicenseRequest;",
+    "use App\\Http\\Integrations\\LemonSqueezy\\Requests\\DeactivateLicenseRequest;",
+    "use App\\Http\\Integrations\\LemonSqueezy\\Requests\\ValidateLicenseRequest;"
+   ]
+  },
+  {
+   "repo": "github.com/futantan/OpenGpt",
+   "path": "src/utils/lemon.ts",
+   "commit": "20b1a3341454a4b89ddd1836333ec7c2bd70d953",
+   "stars": 3877,
+   "lines": [
+    "export async function validateLicenseKey(licenseKey: string) {",
+    "  // https://docs.lemonsqueezy.com/help/licensing/license-api",
+    "    `https://api.lemonsqueezy.com/v1/licenses/validate`,"
+   ]
+  },
+  {
+   "repo": "github.com/SupersaasHQ/lemonrepo",
+   "path": "server/utils/lemon-squeezy.ts",
+   "commit": "2793b4e771ce2e9993d232046f9835423dc6a122",
+   "stars": 286,
+   "lines": [
+    "} from \"@lemonsqueezy/lemonsqueezy.js\";",
+    "// Initialize LemonSqueezy with API credentials",
+    "function initLemonSqueezy() {"
+   ]
+  },
+  {
+   "repo": "github.com/schedule-x/schedule-x",
+   "path": "website/app/api/validate-license-key/route.ts",
+   "commit": "e21b2c2fc0463a565b0a0ac3ff7602cb39b5172b",
+   "stars": 2624,
+   "lines": [
+    "  lemonSqueezySetup, validateLicense,",
+    "} from \"@lemonsqueezy/lemonsqueezy.js\";",
+    "const lemonSqueezyApiKey = process.env.LEMON_SQUEEZY_API;"
+   ]
+  },
+  {
+   "repo": "github.com/TerminalSkills/skills",
+   "path": "skills/lemon-squeezy/SKILL.md",
+   "commit": "7e76370418c652bea0e656b351cdc1644b446fee",
+   "stars": 246,
+   "lines": [
+    "import { activateLicense, validateLicense } from \"@lemonsqueezy/lemonsqueezy.js\";",
+    "npm install @lemonsqueezy/lemonsqueezy.js",
+    "import { lemonSqueezySetup, createCheckout } from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/starcat-app/Starcat",
+   "path": "docs/2-\u4ea7\u54c1/\u9700\u6c42\u8ba8\u8bba/\u6b63\u5f0f\u65b9\u6848/\u652f\u4ed8\u5bf9\u63a5\u6b63\u5f0f\u65b9\u6848.md",
+   "commit": "cf0e82fba85f2740e1ea9e68bb1e0b0e2aa9664e",
+   "stars": 236,
+   "lines": [
+    "validateLicense(key, instanceId)",
+    "      -> LemonSqueezyProvider\uff08\u5907\u9009\uff09",
+    "| `Direct\u5206\u53d1\u4e0eLemonSqueezy\u6388\u6743\u65b9\u6848.md` | Direct \u6388\u6743\u62bd\u8c61\u4e0e provider-neutral \u7b56\u7565 |"
+   ]
+  },
+  {
+   "repo": "github.com/10cl/chatdev",
+   "path": "src/services/lemonsqueezy.ts",
+   "commit": "a0b8bdc69d9aeb0728ae2d1a2692f6ae19b58e3b",
+   "stars": 588,
+   "lines": [
+    "async function validateLicense(key: string, instanceId: string): Promise<LicenseKey> {",
+    "  const resp = await ofetch('https://api.lemonsqueezy.com/v1/licenses/validate', {",
+    "export { activateLicense, deactivateLicense, validateLicense }"
+   ]
+  },
+  {
+   "repo": "github.com/10cl/chatdev",
+   "path": "src/services/premium.ts",
+   "commit": "a0b8bdc69d9aeb0728ae2d1a2692f6ae19b58e3b",
+   "stars": 588,
+   "lines": [
+    "import { activateLicense, deactivateLicense, validateLicense } from './lemonsqueezy'",
+    "export async function validateLicenseKey(key: string) {",
+    "  return validateLicense(key, instanceId)"
+   ]
+  },
+  {
+   "repo": "github.com/GatoGraphQL/GatoGraphQL",
+   "path": "layers/GatoGraphQLForWP/plugins/gatographql/src/MarketplaceProviders/LemonSqueezyCommercialExtensionActivationService.php",
+   "commit": "5b9e1f40009fc9b38e6ece4aabd0e62f39c06654",
+   "stars": 385,
+   "lines": [
+    "    public function validateLicense(",
+    "     * @see https://docs.lemonsqueezy.com/help/licensing/license-api#post-v1-licenses-validate",
+    "    protected function getValidateLicenseEndpoint("
+   ]
+  },
+  {
+   "repo": "github.com/JimmyLv/BibiGPT-v1",
+   "path": "lib/lemon.ts",
+   "commit": "b879a5057cea6ac26d0c88af19c1c0ed07de9078",
+   "stars": 6303,
+   "lines": [
+    "export async function validateLicenseKey(licenseKey: string, bvId?: string) {",
+    "  // https://docs.lemonsqueezy.com/help/licensing/license-api",
+    "  const response = await fetch(`https://api.lemonsqueezy.com/v1/licenses/validate`, {"
+   ]
+  },
+  {
+   "repo": "github.com/hexabot-ai/Hexabot",
+   "path": "packages/api/src/license/services/license.service.ts",
+   "commit": "c02376152a05b967321401e43c2573bd1b2847e8",
+   "stars": 1167,
+   "lines": [
+    "  private async validateLicenseKeyUpdate(",
+    "  LemonSqueezyActivationResponse,",
+    "  LemonSqueezyLicenseKey,"
+   ]
+  }
+ ],
+ "kw_xsig": [
+  {
+   "repo": "github.com/corsairdev/corsair",
+   "path": "docs/plugins/lemonsqueezy/api/webhooks.mdx",
+   "commit": "6e8d00007d03c1187012bf0c1376d93d9327bdfd",
+   "stars": 15565,
+   "lines": [
+    "await corsair.lemonsqueezy.api.webhooks.list({ storeId: 1 });",
+    "await corsair.lemonsqueezy.api.webhooks.get({ webhookId: '1' });",
+    "await corsair.lemonsqueezy.api.webhooks.create({ storeId: 1, url: 'https://example.com/hooks/lemonsqueezy', events: ['order_created'], secret: '<signing secret>' });"
+   ]
+  },
+  {
+   "repo": "github.com/corsairdev/corsair",
+   "path": "packages/lemonsqueezy/plugin-docs.yaml",
+   "commit": "6e8d00007d03c1187012bf0c1376d93d9327bdfd",
+   "stars": 15565,
+   "lines": [
+    "domain: lemonsqueezy.com",
+    "    call: \"{ storeId: 1, url: 'https://example.com/hooks/lemonsqueezy', events: ['order_created'], secret: '<signing secret>' }\"",
+    "  webhooks.create: '`secret` is required, and Lemon Squeezy signs each delivery with it in the `X-Signature` header. The secret is never returned in a response.'"
+   ]
+  },
+  {
+   "repo": "github.com/corsairdev/corsair",
+   "path": "explorer/data/plugins/lemonsqueezy.json",
+   "commit": "6e8d00007d03c1187012bf0c1376d93d9327bdfd",
+   "stars": 15565,
+   "lines": [
+    "  \"id\": \"lemonsqueezy\",",
+    "      \"path\": \"lemonsqueezy.api.files.get\",",
+    "      \"path\": \"lemonsqueezy.api.users.get\","
+   ]
+  },
+  {
+   "repo": "github.com/corsairdev/corsair",
+   "path": "packages/lemonsqueezy/endpoints/billing.ts",
+   "commit": "6e8d00007d03c1187012bf0c1376d93d9327bdfd",
+   "stars": 15565,
+   "lines": [
+    "\tLemonSqueezyEndpointInputSchemas as Inputs,",
+    "\tLemonSqueezyEndpointOutputSchemas as Outputs,",
+    "import type { LemonSqueezyEndpoints } from '..';"
+   ]
+  },
+  {
+   "repo": "github.com/elie222/inbox-zero",
+   "path": "apps/web/app/api/lemon-squeezy/webhook/route.ts",
+   "commit": "059459bb2aded721f965cefbf3fa669540cc0a3b",
+   "stars": 13414,
+   "lines": [
+    "    lemonSqueezyRenewsAt:",
+    "    lemonSqueezyRenewsAt:",
+    "    lemonSqueezyRenewsAt,"
+   ]
+  },
+  {
+   "repo": "github.com/corsairdev/corsair",
+   "path": "packages/lemonsqueezy/endpoints/types.ts",
+   "commit": "6e8d00007d03c1187012bf0c1376d93d9327bdfd",
+   "stars": 15565,
+   "lines": [
+    "export const LemonSqueezyErrorSchema = z",
+    "export type LemonSqueezyEndpointInputs = {",
+    "export type LemonSqueezyEndpointOutputs = {"
+   ]
+  },
+  {
+   "repo": "github.com/burakorkmez/code-craft",
+   "path": "convex/http.ts",
+   "commit": "d821d33f44b6aa9db5f98d8caa5e2c9970f315f6",
+   "stars": 366,
+   "lines": [
+    "          lemonSqueezyCustomerId: data.attributes.customer_id.toString(),",
+    "          lemonSqueezyOrderId: data.id,",
+    "        \"svix-signature\": svix_signature,"
+   ]
+  },
+  {
+   "repo": "github.com/pay-rails/pay",
+   "path": "app/controllers/pay/webhooks/lemon_squeezy_controller.rb",
+   "commit": "1c4eb985a243fa3ece4f8e9e92b5af30a7dacae4",
+   "stars": 2262,
+   "lines": [
+    "    class LemonSqueezyController < BaseController",
+    "        raise Pay::LemonSqueezy::Error, \"Unable to verify Lemon Squeezy webhook signature\" unless valid_signature?(request.headers[\"X-Signature\"])",
+    "        secret = Pay::LemonSqueezy.signing_secret"
+   ]
+  },
+  {
+   "repo": "github.com/pay-rails/pay",
+   "path": "test/controllers/pay/webhooks/lemon_squeezy_controller_test.rb",
+   "commit": "1c4eb985a243fa3ece4f8e9e92b5af30a7dacae4",
+   "stars": 2262,
+   "lines": [
+    "class Pay::Webhooks::LemonSqueezyControllerTest < EngineIntegrationTest",
+    "    Pay::LemonSqueezy.stubs(:signing_secret).returns(\"\")",
+    "    Pay::LemonSqueezy.stubs(:signing_secret).returns(nil)"
+   ]
+  },
+  {
+   "repo": "github.com/uixmat/firestarta",
+   "path": "src/app/api/ls/webhook/route.ts",
+   "commit": "510a229c050e47d555b6b2aa3a533c08b024be8e",
+   "stars": 244,
+   "lines": [
+    "    const payload = JSON.parse(rawBody) as LemonsqueezyWebhookPayload;",
+    "    const lemonSqueezyId = parseInt(payload.data.id);",
+    "            lemonSqueezyId: lemonSqueezyId,"
+   ]
+  }
+ ],
+ "kw_lemon_squeezy_lic": [
+  {
+   "repo": "github.com/corsairdev/corsair",
+   "path": "explorer/data/plugins/lemonsqueezy.json",
+   "commit": "6e8d00007d03c1187012bf0c1376d93d9327bdfd",
+   "stars": 15565,
+   "lines": [
+    "  \"displayName\": \"Lemon Squeezy\",",
+    "            \"type\": \"(order_created | order_refunded | customer_updated | subscription_created | subscription_updated | subscription_cancelled | subscription_resumed | subscription_expired | subscript",
+    "            \"type\": \"(order_created | order_refunded | customer_updated | subscription_created | subscription_updated | subscription_cancelled | subscription_resumed | subscription_expired | subscript"
+   ]
+  },
+  {
+   "repo": "github.com/corsairdev/corsair",
+   "path": "docs/plugins/lemonsqueezy/api/webhooks.mdx",
+   "commit": "6e8d00007d03c1187012bf0c1376d93d9327bdfd",
+   "stars": 15565,
+   "lines": [
+    "title: \"Lemon Squeezy API: Webhooks\"",
+    "description: \"Lemon Squeezy API reference for Webhooks: 5 `lemonsqueezy.api.*` operations with input and output types.\"",
+    "| `url` | `string` | Yes | The https URL Lemon Squeezy posts events to. |"
+   ]
+  },
+  {
+   "repo": "github.com/corsairdev/corsair",
+   "path": "docs/plugins/lemonsqueezy/api/license-key-instances.mdx",
+   "commit": "6e8d00007d03c1187012bf0c1376d93d9327bdfd",
+   "stars": 15565,
+   "lines": [
+    "    license_key_id?: number | null,",
+    "    license_key_id?: number | null,",
+    "title: \"Lemon Squeezy API: License Key Instances\""
+   ]
+  },
+  {
+   "repo": "github.com/corsairdev/corsair",
+   "path": "packages/lemonsqueezy/endpoints/types.ts",
+   "commit": "6e8d00007d03c1187012bf0c1376d93d9327bdfd",
+   "stars": 15565,
+   "lines": [
+    "\t'license_key_created',",
+    "\t'license_key_updated',",
+    "\t'affiliate_activated',"
+   ]
+  },
+  {
+   "repo": "github.com/corsairdev/corsair",
+   "path": "packages/lemonsqueezy/requests.test.ts",
+   "commit": "6e8d00007d03c1187012bf0c1376d93d9327bdfd",
+   "stars": 15565,
+   "lines": [
+    "\t\t\t'affiliate_activated',",
+    "\t\t\tquery: { 'filter[license_key_id]': '8' },",
+    "\t\t\tevents: ['customer_updated', 'affiliate_activated'],"
+   ]
+  },
+  {
+   "repo": "github.com/polarsource/polar",
+   "path": "server/polar/merchant_migration/adapters/lemon_squeezy.py",
+   "commit": "ed009e8e55a9773e278a2a80f506f8c39dbdc8b3",
+   "stars": 10566,
+   "lines": [
+    "def _activated(license_key: dict[str, Any]) -> bool:",
+    "    return bool(license_key[\"attributes\"].get(\"instances_count\"))",
+    "            await self._load_activations(str(license_key[\"id\"]))"
+   ]
+  },
+  {
+   "repo": "github.com/polarsource/polar",
+   "path": "server/polar/merchant_migration/benefits.py",
+   "commit": "ed009e8e55a9773e278a2a80f506f8c39dbdc8b3",
+   "stars": 10566,
+   "lines": [
+    "                license_key=license_key,",
+    "    license_key_id = grant.properties.get(\"license_key_id\")",
+    "    if license_key_id is None:"
+   ]
+  },
+  {
+   "repo": "github.com/polarsource/polar",
+   "path": "server/polar/merchant_migration/canonical.py",
+   "commit": "ed009e8e55a9773e278a2a80f506f8c39dbdc8b3",
+   "stars": 10566,
+   "lines": [
+    "    license_key_disabled: bool = False",
+    "    license_key: CanonicalLicenseKey | None",
+    "    # Lemon Squeezy product of the variant, which outlives a deleted variant."
+   ]
+  },
+  {
+   "repo": "github.com/polarsource/polar",
+   "path": "server/polar/merchant_migration/service.py",
+   "commit": "ed009e8e55a9773e278a2a80f506f8c39dbdc8b3",
+   "stars": 10566,
+   "lines": [
+    "                for settings in [proposal.source.license_keys]",
+    "    STEP_CUTOVER: MerchantMigrationStep.activate_subscriptions,",
+    "    STEP_MOVE_SUBSCRIPTIONS: MerchantMigrationStep.activate_subscriptions,"
+   ]
+  },
+  {
+   "repo": "github.com/Serial-Studio/Serial-Studio",
+   "path": "app/tests/tst_polar_license.cpp",
+   "commit": "be510d517e0b537a5d3b164295205bd7222a582b",
+   "stars": 7374,
+   "lines": [
+    "  check(Licensing::PolarApi::activateBody(key, kMachine));",
+    "  check(Licensing::PolarApi::deactivateBody(key, kActivation));",
+    "  const auto activate = QJsonDocument::fromJson(Licensing::PolarApi::activateBody(key, kMachine));"
+   ]
+  },
+  {
+   "repo": "github.com/Serial-Studio/Serial-Studio",
+   "path": "app/src/Licensing/Polar.cpp",
+   "commit": "be510d517e0b537a5d3b164295205bd7222a582b",
+   "stars": 7374,
+   "lines": [
+    " * @brief Activates a key Polar does not hold against the Lemon Squeezy API.",
+    "void Licensing::Polar::activateOnLegacyStore()",
+    " *        own: one activated on Lemon Squeezy after the key moved. A full key is a refusal the"
+   ]
+  },
+  {
+   "repo": "github.com/Serial-Studio/Serial-Studio",
+   "path": "CMakeLists.txt",
+   "commit": "be510d517e0b537a5d3b164295205bd7222a582b",
+   "stars": 7374,
+   "lines": [
+    "# SERIAL_STUDIO_LICENSE_KEY:",
+    "#   - License key for Serial Studio Pro (from Polar, or Lemon Squeezy until it moves)",
+    "#   - Validated against Polar, then Lemon Squeezy, at configure time"
+   ]
+  },
+  {
+   "repo": "github.com/Serial-Studio/Serial-Studio",
+   "path": ".github/workflows/ci.yml",
+   "commit": "be510d517e0b537a5d3b164295205bd7222a582b",
+   "stars": 7374,
+   "lines": [
+    "          -ArgumentList '--activate',\"$env:SERIAL_STUDIO_LICENSE_KEY\" `",
+    "        ./build/app/${{env.EXECUTABLE}}.app/Contents/MacOS/${{env.EXECUTABLE}} --activate \"$SERIAL_STUDIO_LICENSE_KEY\"",
+    "        SERIAL_STUDIO_LICENSE_KEY: ${{secrets.SERIAL_STUDIO_LICENSE_KEY}}"
+   ]
+  },
+  {
+   "repo": "github.com/future-agi/future-agi",
+   "path": "agentcc-gateway/catalog/connectors/apps/lemon-squeezy/providers/futureagi-rest/tools.generated.json",
+   "commit": "b3bd5403426b21f808efee6eaf65b8e034c4b75a",
+   "stars": 3256,
+   "lines": [
+    "      \"name\": \"activate_ls_license\",",
+    "      \"title\": \"Activate Lemon Squeezy License\",",
+    "      \"description\": \"Activate a software license key for a specific machine instance.\","
+   ]
+  },
+  {
+   "repo": "github.com/future-agi/future-agi",
+   "path": "agentcc-gateway/catalog/connectors/dist/emit/docs/apps/lemon-squeezy.md",
+   "commit": "b3bd5403426b21f808efee6eaf65b8e034c4b75a",
+   "stars": 3256,
+   "lines": [
+    "# Lemon Squeezy",
+    "| `list_ls_orders` | Retrieve a paginated list of ls orders from Lemon Squeezy. | yes | no | auto |",
+    "| `get_ls_order` | Fetch full details for one Lemon Squeezy ls order by ls\\_order\\_id. | yes | no | auto |"
+   ]
+  },
+  {
+   "repo": "github.com/yourselfhosted/slash",
+   "path": "server/service/license/lemonsqueezy/requests.go",
+   "commit": "e5a4508b797a5fbdd7c633146152b14a5aba9061",
+   "stars": 3193,
+   "lines": [
+    "\tActivated  bool            `json:\"activated\"`",
+    "\tLicenseKey *LicenseKey     `json:\"license_key\"`",
+    "\t// The base API URL for the Lemon Squeezy API."
+   ]
+  },
+  {
+   "repo": "github.com/hexabot-ai/Hexabot",
+   "path": "packages/api/src/license/services/lemon-squeezy.service.ts",
+   "commit": "c02376152a05b967321401e43c2573bd1b2847e8",
+   "stars": 1167,
+   "lines": [
+    "  async activate(licenseKey: string) {",
+    "  async deactivate(licenseKey: string, instanceId: string) {",
+    "        `${LEMON_SQUEEZY_API_BASE_URL}/v1/licenses/activate`,"
+   ]
+  },
+  {
+   "repo": "github.com/hexabot-ai/Hexabot",
+   "path": "packages/api/src/license/services/license.service.ts",
+   "commit": "c02376152a05b967321401e43c2573bd1b2847e8",
+   "stars": 1167,
+   "lines": [
+    "        activated.error ||",
+    "          `Unable to activate license (status=${activated.license_key?.status ?? 'unknown'}).`,",
+    "  /** Activates this instance with a license key that has a free slot. */"
+   ]
+  },
+  {
+   "repo": "github.com/hexabot-ai/Hexabot",
+   "path": "packages/api/src/license/services/lemon-squeezy.service.spec.ts",
+   "commit": "c02376152a05b967321401e43c2573bd1b2847e8",
+   "stars": 1167,
+   "lines": [
+    "        activated: true,",
+    "        license_key: null,",
+    "        license_key: null,"
+   ]
+  },
+  {
+   "repo": "github.com/ericrisco/rsc-harness",
+   "path": "skills/harness/references/providers.yaml",
+   "commit": "6e6b4c193053dcb6b933a66c8b86327e55c3ffcc",
+   "stars": 744,
+   "lines": [
+    "        API surface: workflows CRUD + `/activate` `/deactivate` + `/workflows/{id}/execute`",
+    "        echo \"OK \u2014 Lemon Squeezy authed as $NAME.\"",
+    "        `NEW_RELIC_LICENSE_KEY` \u2014 for agents (ingest)."
+   ]
+  },
+  {
+   "repo": "github.com/stacksjs/stacks",
+   "path": "storage/framework/core/commerce/src/licensing/service.ts",
+   "commit": "d62d2a4e2cee23b5480965422dc869df3a7c21b8",
+   "stars": 640,
+   "lines": [
+    "export type ActivateLicenseResult =",
+    "export interface ActivateLicenseInput {",
+    "export async function activateLicense(input: ActivateLicenseInput, options?: LicensingOptions): Promise<ActivateLicenseResult> {"
+   ]
+  },
+  {
+   "repo": "github.com/stacksjs/stacks",
+   "path": "storage/framework/defaults/ai/skills/stacks-licensing/SKILL.md",
+   "commit": "d62d2a4e2cee23b5480965422dc869df3a7c21b8",
+   "stars": 640,
+   "lines": [
+    "| `POST /licenses/activate` | `LicenseActivateAction` | `{ key, deviceHash, deviceName?, platform?, appVersion?, email? }`. 409 `device-limit` lists `devices`. |",
+    "| `POST /licenses/deactivate` | `LicenseDeactivateAction` | `{ key, deviceHash }` |",
+    "   the license columns to `license_keys`."
+   ]
+  },
+  {
+   "repo": "github.com/eliautobot/my-virtual-office",
+   "path": "app/license.py",
+   "commit": "79355ce932d604fa042116cbb6eff5fcbf57619e",
+   "stars": 503,
+   "lines": [
+    "    # Call Lemon Squeezy activate endpoint",
+    "    response = _call_lemonsqueezy(_LS_ACTIVATE_URL, {",
+    "        \"license_key\": key,"
+   ]
+  },
+  {
+   "repo": "github.com/Studio-Saelix/sencho",
+   "path": "backend/src/services/LicenseService.ts",
+   "commit": "9b91b3d8f224eb3ca42b099103451cad4e68a881",
+   "stars": 513,
+   "lines": [
+    "     * Activate a license key with Lemon Squeezy.",
+    "    public async activate(licenseKey: string): Promise<{ success: boolean; error?: string }> {",
+    " * True only when a Lemon Squeezy validate / activate meta block belongs to"
+   ]
+  },
+  {
+   "repo": "github.com/Studio-Saelix/sencho",
+   "path": "backend/src/__tests__/license-service-id-validation.test.ts",
+   "commit": "9b91b3d8f224eb3ca42b099103451cad4e68a881",
+   "stars": 513,
+   "lines": [
+    " * Tests for the Lemon Squeezy catalog-ID guard in LicenseService.activate()",
+    "            activated: true,",
+    "            license_key: { id: 1, status: 'active', key: 'k', activation_limit: 1, activation_usage: 1, created_at: '2026-01-01', expires_at: null },"
+   ]
+  },
+  {
+   "repo": "github.com/mthli/lemonsqueepy",
+   "path": "app.py",
+   "commit": "3bc9a4b92abe52582c5b06ec171c7e962e8d09d8",
+   "stars": 269,
+   "lines": [
+    "    res = await activate_license_internal(license_key, instance_name)",
+    "@app.post('/api/licenses/activate')",
+    "async def activate_license():"
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "docs/API_COMPATIBILITY.md",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "# Compatibility with the Lemon Squeezy API",
+    "## What was compared against real Lemon Squeezy",
+    "| `POST /v1/licenses/activate` | \u2705 | Fields, `meta`, and error messages (`This license key has reached the activation limit.`, etc.) match; over-limit/disabled/expired returns 400 with `license_key` a"
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "backend/internal/lsapi/license.go",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "\to := a.S.ActivateLicense(r.Context(), p[\"license_key\"], p[\"instance_name\"])",
+    "\tbody := map[string]any{\"activated\": o.OK, \"error\": nilIfEmpty(o.Err)}",
+    "\t\tbody[\"license_key\"], body[\"meta\"] = a.keyOut(o), o.Meta"
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "docs/RESEARCH_LEMONSQUEEZY.md",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "| `POST /v1/licenses/activate` | `license_key`*, `instance_name`* | `activated`, `error`, `license_key{id,status,key,activation_limit,activation_usage,created_at,expires_at}`, `instance{id(uuid),name,",
+    "| `POST /v1/licenses/validate` | `license_key`*, `instance_id` | `valid`, `error`, `license_key`, `instance` (`null` when there is no instance_id), `meta` |",
+    "| `POST /v1/licenses/deactivate` | `license_key`*, `instance_id`* | `deactivated`, `error`, `license_key`, `meta` |"
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "backend/internal/service/licensing.go",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "// ActivateLicense creates a new instance for the key (License API: activate).",
+    "func (s *Svc) ActivateLicense(ctx context.Context, key, instanceName string) LicenseOutcome {",
+    "// DeactivateLicense removes an instance and frees one activation."
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "README.md",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "## Migrate from Lemon Squeezy",
+    "> **Checked against a real account.** The License API and the JSON:API were compared field by field and scenario by scenario with a real Lemon Squeezy test-mode account (activate, over the limit, vali",
+    "| What you use on Lemon Squeezy | Stripe alone | With Keypost |"
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "docs/MIGRATION.md",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "# Migrating from Lemon Squeezy",
+    "## 2. Importing Lemon Squeezy data",
+    "On import, **all Lemon Squeezy IDs are kept** (`license_keys.id`, `orders.id`, `customers.id`, order `identifier`/`order_number`, license instance `identifier` = `instance_id` \u2026),"
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "frontend/mock/fixtures.mjs",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "  'license_key_created',",
+    "  'license_key_updated',",
+    "  'affiliate_activated',"
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "backend/internal/server/e2e_test.go",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "\t\t{\"activate\", \"activated\", map[string]string{\"license_key\": \"nope\", \"instance_name\": \"abc\"}, \"license_key not found.\"},",
+    "\t\t{\"validate\", \"valid\", map[string]string{\"license_key\": \"nope\"}, \"license_key not found.\"},",
+    "\t\t{\"deactivate\", \"deactivated\", map[string]string{\"license_key\": \"nope\", \"instance_id\": unknown}, \"license_key not found.\"},"
+   ]
+  },
+  {
+   "repo": "github.com/GanymedeNil/Keypost",
+   "path": "backend/internal/importer/api_test.go",
+   "commit": "672992819eb5121fee50e51f1aa2963c88866e24",
+   "stars": 332,
+   "lines": [
+    "\t\tcase \"license_keys\":",
+    "\tif r := e.svc.ActivateLicense(ctx, keyActive, \"new machine\"); !r.OK {",
+    "\t\tt.Fatalf(\"activate: %+v\", r)"
+   ]
+  },
+  {
+   "repo": "github.com/nhadaututtheky/neural-memory",
+   "path": "docs/packaging-free-paid.md",
+   "commit": "47e443ba8ca12ff5bc093ec54d8a2377d0db8a10",
+   "stars": 248,
+   "lines": [
+    "### Option C: Polar.sh / Lemon Squeezy",
+    "#### 1.2 `license_key.py` \u2014 License validation",
+    "nmem license activate <key>    \u2014 Activate license"
+   ]
+  },
+  {
+   "repo": "github.com/TerminalSkills/skills",
+   "path": "skills/lemon-squeezy/SKILL.md",
+   "commit": "7e76370418c652bea0e656b351cdc1644b446fee",
+   "stars": 246,
+   "lines": [
+    "# Lemon Squeezy",
+    "### Activate and validate a license in a desktop app",
+    "    case \"license_key_created\":"
+   ]
+  }
+ ]
+}

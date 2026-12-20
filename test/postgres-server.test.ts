@@ -7,6 +7,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { createApp } from '../src/app.ts';
 import { fromPgPool } from '../src/db/pg.ts';
 import { PostgresRepo } from '../src/db/postgres-repo.ts';
+import { openNodeRepo } from '../src/node-repo.ts';
 import { NOW, docsLicense, testConfig } from './helpers.ts';
 import { checkoutCompleted, deliver } from './stripe-fixtures.ts';
 
@@ -23,6 +24,8 @@ beforeAll(async () => {
   await server.initialise();
   await server.start();
   pool = new pg.Pool({ host: 'localhost', port, user: 'postgres', password: 'local-test-only', database: 'postgres', max: 20 });
+  // Test-only pool: idle clients get 57P01 when the server stops in afterAll.
+  pool.on('error', () => undefined);
 }, 120_000);
 
 afterAll(async () => {
@@ -75,5 +78,27 @@ describe('real Postgres 18, 20 pooled connections', () => {
     expect(out.filter((o) => o.body.action === 'issued')).toHaveLength(1);
     const n = await pool.query("SELECT count(*)::int AS n FROM licenses WHERE source_ref = 'cs_test_pgsrv'");
     expect(n.rows[0].n).toBe(1);
+  }, 60_000);
+
+  it('Node entry pool survives Postgres killing its idle connections (failover/restart) and keeps serving', async () => {
+    const uncaught: unknown[] = [];
+    const onUncaught = (e: unknown) => uncaught.push(e);
+    process.on('uncaughtException', onUncaught);
+    try {
+      const url = `postgres://postgres:local-test-only@localhost:${port}/postgres`;
+      const repo = await openNodeRepo({ DATABASE_URL: url, PG_POOL_MAX: '3' });
+      await repo.upsertImportedLicense(docsLicense({ id: 2, key: 'IDLE-KILL-KEY', activation_limit: 3 }));
+      await Promise.all([1, 2, 3].map(() => repo.usage(2)));
+      const killed = await pool.query(
+        "SELECT count(pg_terminate_backend(pid))::int AS n FROM pg_stat_activity WHERE application_name = 'lemon-license-exit' AND state = 'idle'",
+      );
+      expect(killed.rows[0].n).toBeGreaterThan(0);
+      await new Promise((r) => setTimeout(r, 300));
+      expect(await repo.usage(2)).toBe(0);
+      expect(uncaught).toEqual([]);
+      await (repo as PostgresRepo & { close?: () => Promise<void> }).close?.();
+    } finally {
+      process.off('uncaughtException', onUncaught);
+    }
   }, 60_000);
 });

@@ -1,0 +1,2246 @@
+{
+ "licenses_url": [
+  {
+   "repo": "github.com/chathub-dev/chathub",
+   "path": "src/services/lemonsqueezy.ts",
+   "commit": "852efba00ca7f2888093510b3add33f3ee01dc9b",
+   "stars": 10660,
+   "lines": [
+    "  await ofetch('https://api.lemonsqueezy.com/v1/licenses/deactivate', {",
+    "  const resp = await ofetch('https://api.lemonsqueezy.com/v1/licenses/validate', {"
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/laravel",
+   "path": "tests/Feature/LicenseTest.php",
+   "commit": "7e8721ddb9e855629d9cbe54a75702838732d940",
+   "stars": 593,
+   "lines": [
+    "        'api.lemonsqueezy.com/v1/licenses/activate' => Http::response(["
+   ]
+  },
+  {
+   "repo": "github.com/cgsvv/AISubtitle",
+   "path": "lib/lemon.ts",
+   "commit": "c66dc11c5c27e5be6b6ecbde9395c33cc197bcac",
+   "stars": 381,
+   "lines": [
+    "      `https://api.lemonsqueezy.com/v1/licenses/activate`,"
+   ]
+  },
+  {
+   "repo": "github.com/magweter/spacepad",
+   "path": "backend/app/Console/Commands/RefreshAnalytics.php",
+   "commit": "220a0bf3ac21e71b5bbc5af7c08ec4f3b2c78141",
+   "stars": 295,
+   "lines": [
+    "                'https://api.lemonsqueezy.com/v1/licenses/validate',"
+   ]
+  },
+  {
+   "repo": "github.com/magweter/spacepad",
+   "path": "backend/tests/Feature/RefreshAnalyticsInstanceMrrTest.php",
+   "commit": "220a0bf3ac21e71b5bbc5af7c08ec4f3b2c78141",
+   "stars": 295,
+   "lines": [
+    "        'api.lemonsqueezy.com/v1/licenses/validate' => Http::response(["
+   ]
+  },
+  {
+   "repo": "github.com/chatboxai/chatbox",
+   "path": "src/renderer/packages/lemonsqueezy.ts",
+   "commit": "4d524f2636a9ee6698013b4c821d9e6a23aa9b6e",
+   "stars": 42815,
+   "lines": [
+    "  const res = await fetch('https://api.lemonsqueezy.com/v1/licenses/activate', {",
+    "  await ofetch('https://api.lemonsqueezy.com/v1/licenses/deactivate', {",
+    "  const resp = await ofetch('https://api.lemonsqueezy.com/v1/licenses/validate', {"
+   ]
+  },
+  {
+   "repo": "github.com/dopplertask/dopplertask",
+   "path": "backend/src/main/resources/connectors/lemon-squeezy.json",
+   "commit": "ddfce5f4d819c575b8e67e2ca3af92a3c1acaae6",
+   "stars": 440,
+   "lines": [
+    "        \"url\": \"https://api.lemonsqueezy.com/v1/licenses/validate\","
+   ]
+  },
+  {
+   "repo": "github.com/dopplertask/dopplertask",
+   "path": "backend/src/test/resources/connector-fixtures/lemon-squeezy/validate_license.json",
+   "commit": "ddfce5f4d819c575b8e67e2ca3af92a3c1acaae6",
+   "stars": 440,
+   "lines": [
+    "        \"url\": \"https://api.lemonsqueezy.com/v1/licenses/validate\","
+   ]
+  },
+  {
+   "repo": "github.com/Serial-Studio/Serial-Studio",
+   "path": "CMakeLists.txt",
+   "commit": "be510d517e0b537a5d3b164295205bd7222a582b",
+   "stars": 7374,
+   "lines": [
+    "#                https://api.lemonsqueezy.com/v1/licenses/validate",
+    "            COMMAND ${CURL_EXECUTABLE} -s -X POST https://api.lemonsqueezy.com/v1/licenses/validate"
+   ]
+  },
+  {
+   "repo": "github.com/Serial-Studio/Serial-Studio",
+   "path": "doc/help/Privacy-Policy.md",
+   "commit": "be510d517e0b537a5d3b164295205bd7222a582b",
+   "stars": 7374,
+   "lines": [
+    "(`https://api.lemonsqueezy.com/v1/licenses/...`). Polar and Lemon Squeezy are"
+   ]
+  },
+  {
+   "repo": "github.com/Serial-Studio/Serial-Studio",
+   "path": "app/src/Licensing/Polar.cpp",
+   "commit": "be510d517e0b537a5d3b164295205bd7222a582b",
+   "stars": 7374,
+   "lines": [
+    "  const auto url  = QUrl(\"https://api.lemonsqueezy.com/v1/licenses/activate\");",
+    "  const auto url  = QUrl(\"https://api.lemonsqueezy.com/v1/licenses/validate\");",
+    "  const auto url  = QUrl(\"https://api.lemonsqueezy.com/v1/licenses/deactivate\");"
+   ]
+  },
+  {
+   "repo": "github.com/eliautobot/my-virtual-office",
+   "path": "app/license.py",
+   "commit": "79355ce932d604fa042116cbb6eff5fcbf57619e",
+   "stars": 503,
+   "lines": [
+    "_LS_ACTIVATE_URL = \"https://api.lemonsqueezy.com/v1/licenses/activate\"",
+    "_LS_VALIDATE_URL = \"https://api.lemonsqueezy.com/v1/licenses/validate\"",
+    "_LS_DEACTIVATE_URL = \"https://api.lemonsqueezy.com/v1/licenses/deactivate\""
+   ]
+  },
+  {
+   "repo": "github.com/singhharsh1708/scrollcraft",
+   "path": "src/app/api/credits/route.ts",
+   "commit": "41ba584ec5e08f32c83f56dbef737c441f76d820",
+   "stars": 150,
+   "lines": [
+    "const VALIDATE_URL = \"https://api.lemonsqueezy.com/v1/licenses/validate\";"
+   ]
+  },
+  {
+   "repo": "github.com/singhharsh1708/scrollcraft",
+   "path": "src/__tests__/creditsRoute.test.ts",
+   "commit": "41ba584ec5e08f32c83f56dbef737c441f76d820",
+   "stars": 150,
+   "lines": [
+    "    expect(url).toBe(\"https://api.lemonsqueezy.com/v1/licenses/validate\");"
+   ]
+  },
+  {
+   "repo": "github.com/futantan/OpenGpt",
+   "path": "src/utils/lemon.ts",
+   "commit": "20b1a3341454a4b89ddd1836333ec7c2bd70d953",
+   "stars": 3877,
+   "lines": [
+    "    `https://api.lemonsqueezy.com/v1/licenses/activate`,",
+    "    `https://api.lemonsqueezy.com/v1/licenses/validate`,"
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/lemonsqueezy.js",
+   "path": "test/licenseKeyInstances/index.test.ts",
+   "commit": "b1f66e905ee0614be87c3711d6529f2582e5729f",
+   "stars": 539,
+   "lines": [
+    "  await fetch(\"https://api.lemonsqueezy.com/v1/licenses/activate\", {"
+   ]
+  },
+  {
+   "repo": "github.com/BigTonyTones/Tonys-Onvf-RTSP-Server",
+   "path": "app/licensing/ls_client.py",
+   "commit": "62d83019f6cf5f2177bbf436b93a4f3fe11d2ea1",
+   "stars": 223,
+   "lines": [
+    "    POST https://api.lemonsqueezy.com/v1/licenses/activate",
+    "    POST https://api.lemonsqueezy.com/v1/licenses/validate",
+    "    POST https://api.lemonsqueezy.com/v1/licenses/deactivate"
+   ]
+  },
+  {
+   "repo": "github.com/yy838255939/duozhi-workbench",
+   "path": "src/services/lemonsqueezy.ts",
+   "commit": "e3fb24ebe58eac7f4af40325a5906d4fd61ef0bd",
+   "stars": 165,
+   "lines": [
+    "  await ofetch('https://api.lemonsqueezy.com/v1/licenses/deactivate', {",
+    "  const resp = await ofetch('https://api.lemonsqueezy.com/v1/licenses/validate', {"
+   ]
+  },
+  {
+   "repo": "github.com/UniAlternative/activation-script",
+   "path": "packages/modules/index.ts",
+   "commit": "e6522dd652353ca1e6f35bdcde074506dc8fbee1",
+   "stars": 232,
+   "lines": [
+    "    base: 'https://api.lemonsqueezy.com/v1/licenses',"
+   ]
+  },
+  {
+   "repo": "github.com/UniAlternative/activation-script",
+   "path": "packages/modules/lemon-squeezy/activate.ts",
+   "commit": "e6522dd652353ca1e6f35bdcde074506dc8fbee1",
+   "stars": 232,
+   "lines": [
+    " * @url https://api.lemonsqueezy.com/v1/licenses/activate"
+   ]
+  },
+  {
+   "repo": "github.com/LTopx/Le-AI",
+   "path": "src/app/api/licenses/activate/route.ts",
+   "commit": "b9c05bad9d7f4297e4c0298306dcb1bccd279c3f",
+   "stars": 162,
+   "lines": [
+    "      \"https://api.lemonsqueezy.com/v1/licenses/validate\",",
+    "      \"https://api.lemonsqueezy.com/v1/licenses/activate\","
+   ]
+  }
+ ],
+ "licenses_path": [
+  {
+   "repo": "github.com/Syslifters/sysreptor",
+   "path": "api/src/sysreptor/tasks/tasks.py",
+   "commit": "46208879383089f73a925ee2160458844e80265f",
+   "stars": 2662,
+   "lines": [
+    "            url='https://sysreptor.com/api/v1/licenses/activate/',"
+   ]
+  },
+  {
+   "repo": "github.com/mrbizarro/Phosphene",
+   "path": "pro_licence.py",
+   "commit": "84edb9496ff211756348865bf94bee6d2d2f22b6",
+   "stars": 710,
+   "lines": [
+    "    POST https://phosphene.video/api/v1/licenses/activate    license_key, instance_name [, install_source, install_via]"
+   ]
+  },
+  {
+   "repo": "github.com/mrgoonie/claudekit-skills",
+   "path": ".claude/skills/payment-integration/references/creem/licensing.md",
+   "commit": "80113d86bc4407f105af40a2c4ea58194f7c370a",
+   "stars": 2257,
+   "lines": [
+    "// POST /v1/licenses/activate",
+    "    const response = await fetch('https://api.creem.io/v1/licenses/activate', {"
+   ]
+  },
+  {
+   "repo": "github.com/futantan/OpenGpt",
+   "path": "src/utils/lemon.ts",
+   "commit": "20b1a3341454a4b89ddd1836333ec7c2bd70d953",
+   "stars": 3877,
+   "lines": [
+    "    `https://api.lemonsqueezy.com/v1/licenses/activate`,"
+   ]
+  },
+  {
+   "repo": "github.com/cgsvv/AISubtitle",
+   "path": "lib/lemon.ts",
+   "commit": "c66dc11c5c27e5be6b6ecbde9395c33cc197bcac",
+   "stars": 381,
+   "lines": [
+    "      `https://api.lemonsqueezy.com/v1/licenses/activate`,"
+   ]
+  },
+  {
+   "repo": "github.com/eliautobot/my-virtual-office",
+   "path": "app/license.py",
+   "commit": "79355ce932d604fa042116cbb6eff5fcbf57619e",
+   "stars": 503,
+   "lines": [
+    "_LS_ACTIVATE_URL = \"https://api.lemonsqueezy.com/v1/licenses/activate\""
+   ]
+  },
+  {
+   "repo": "github.com/karanhudia/borg-ui",
+   "path": "app/services/licensing_service.py",
+   "commit": "c47b73278fe3f8f2806ccb11dc0e44d9299bdf13",
+   "stars": 1703,
+   "lines": [
+    "        \"/v1/licenses/activate\","
+   ]
+  },
+  {
+   "repo": "github.com/pipeshub-ai/pipeshub-ai",
+   "path": "backend/nodejs/apps/src/ee/modules/license/license-billing.ts",
+   "commit": "43724d1a8b88f5492d2b1c231d29659ae1d6306a",
+   "stars": 4214,
+   "lines": [
+    "    await call('POST', '/v1/licenses/activate', {"
+   ]
+  },
+  {
+   "repo": "github.com/yourselfhosted/slash",
+   "path": "server/service/license/lemonsqueezy/requests.go",
+   "commit": "e5a4508b797a5fbdd7c633146152b14a5aba9061",
+   "stars": 3193,
+   "lines": [
+    "\treq, err := http.NewRequest(\"POST\", fmt.Sprintf(\"%s/v1/licenses/activate\", baseAPIURL), bytes.NewBuffer(payload))"
+   ]
+  },
+  {
+   "repo": "github.com/pipeshub-ai/pipeshub-ai",
+   "path": "backend/nodejs/apps/tests/ee/modules/license/license-billing.test.ts",
+   "commit": "43724d1a8b88f5492d2b1c231d29659ae1d6306a",
+   "stars": 4214,
+   "lines": [
+    "      replies['POST /v1/licenses/activate'] = refusal(",
+    "      const checkIn = calls.find((c) => c.path === '/v1/licenses/activate');",
+    "      replies['POST /v1/licenses/activate'] = { status: 200, body: {} };"
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/laravel",
+   "path": "tests/Feature/LicenseTest.php",
+   "commit": "7e8721ddb9e855629d9cbe54a75702838732d940",
+   "stars": 593,
+   "lines": [
+    "        'api.lemonsqueezy.com/v1/licenses/activate' => Http::response(["
+   ]
+  },
+  {
+   "repo": "github.com/karanhudia/borg-ui",
+   "path": "docs/trust.md",
+   "commit": "c47b73278fe3f8f2806ccb11dc0e44d9299bdf13",
+   "stars": 1703,
+   "lines": [
+    "| License activation (`/v1/licenses/activate`) | `instance_id`, `license_key`, `app_version` |"
+   ]
+  },
+  {
+   "repo": "github.com/22kk12/mengwei-local-leads-workbench",
+   "path": "backend/tests/test_licenses_api.py",
+   "commit": "974b026d4dce196cbb318013a3c0119b361dbbc0",
+   "stars": 191,
+   "lines": [
+    "        \"/api/v1/licenses/activate\",",
+    "        \"/api/v1/licenses/activate\",",
+    "        \"/api/v1/licenses/activate\","
+   ]
+  },
+  {
+   "repo": "github.com/alpha-minus/game-twin",
+   "path": "app/src/main/java/com/twinlore/app/data/license/LicenseManager.kt",
+   "commit": "0d449198b13ffb33905643ded06e9577cd3b4b98",
+   "stars": 168,
+   "lines": [
+    "            Log.d(TAG, \"API endpoint: https://api.lemonsqueezy.com/v1/licenses/activate\")"
+   ]
+  }
+ ],
+ "licenses_validate": [],
+ "sdk_activate": [
+  {
+   "repo": "github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+   "path": "electron/services/__tests__/PermissionsLicencesUpdates2026_12_17.test.mjs",
+   "commit": "146d54325545db086c80e2b1fc5349293529b87f",
+   "stars": 3554,
+   "lines": [
+    "      const res = await lm.activateLicense(KEY)",
+    "      const res = await lm.activateLicense(KEY)",
+    "      const res = await lm.activateLicense(KEY)"
+   ]
+  },
+  {
+   "repo": "github.com/serpapps/skool-downloader",
+   "path": "src/popup-enhanced.js",
+   "commit": "d8d3d0b404899f5a321c4bdeaf83f82daec219d1",
+   "stars": 461,
+   "lines": [
+    "document.addEventListener(\"DOMContentLoaded\",()=>{console.log(\" Unified popup script loaded and DOM ready\");const D=document.getElementById(\"status\"),_=document.getElementById(\"videoInfo\"),E=document."
+   ]
+  },
+  {
+   "repo": "github.com/opencraft-app/opencraft",
+   "path": "apps/relay-server/src/cloudflare/domain.ts",
+   "commit": "fdcb1085c543ddcd4b32e96f0adff382b3f60659",
+   "stars": 267,
+   "lines": [
+    "  activateLicense(input: {"
+   ]
+  },
+  {
+   "repo": "github.com/activepieces/activepieces",
+   "path": "packages/server/api/src/app/ee/platform/admin/admin-platform.service.ts",
+   "commit": "a12c58d8f22bb5482487c10bc98340837c2e2a06",
+   "stars": 26185,
+   "lines": [
+    "        await billingProvider.get(log).activateLicense({"
+   ]
+  },
+  {
+   "repo": "github.com/saasyland/saasyland.com",
+   "path": "src/modules/license/use-cases/deactivate-license.ts",
+   "commit": "e0335921008d8e050b4f5b19e86edfdd9b17887e",
+   "stars": 449,
+   "lines": [
+    "  mutationFn: (data: License[\"deactivateLicense\"]) => deactivateLicense({ data }),"
+   ]
+  },
+  {
+   "repo": "github.com/markus-global/markus",
+   "path": "packages/org-manager/test/license-service.test.ts",
+   "commit": "67cacef73246a039a0c83d23c973e2563224e878",
+   "stars": 217,
+   "lines": [
+    "      const result = await service.activateLicense('key-abc');",
+    "      const result = await service.activateLicense('ent-key');",
+    "      const result = await service.activateLicense('bad-key');"
+   ]
+  },
+  {
+   "repo": "github.com/stacksjs/stacks",
+   "path": "storage/framework/defaults/resources/assets/scripts/main.ts",
+   "commit": "d62d2a4e2cee23b5480965422dc869df3a7c21b8",
+   "stars": 640,
+   "lines": [
+    "function activateLicense() {"
+   ]
+  },
+  {
+   "repo": "github.com/fosrl/pangolin",
+   "path": "server/private/routers/license/activateLicense.ts",
+   "commit": "54a1d493c852d355ebbe4260e314d14e0407a281",
+   "stars": 24333,
+   "lines": [
+    "export async function activateLicense("
+   ]
+  },
+  {
+   "repo": "github.com/yy838255939/duozhi-workbench",
+   "path": "src/services/premium.ts",
+   "commit": "e3fb24ebe58eac7f4af40325a5906d4fd61ef0bd",
+   "stars": 165,
+   "lines": [
+    "  const instanceId = await lemonsqueezy.activateLicense(licenseKey, getInstanceName())",
+    "  await lemonsqueezy.deactivateLicense(activation.licenseKey, activation.instanceId)"
+   ]
+  },
+  {
+   "repo": "github.com/CatMuse/HiNote",
+   "path": "scripts/test-license.cjs",
+   "commit": "155ef168304c6e4e18776ba4a2ab706c06a538c9",
+   "stars": 261,
+   "lines": [
+    "    assert.equal(await fresh.manager().activateLicense('synthetic'), true);",
+    "    assert.equal(await fixture().manager().activateLicense('synthetic'), false);"
+   ]
+  },
+  {
+   "repo": "github.com/coworkinc/mailflare",
+   "path": "src/app/api/licenses/deactivate/route.ts",
+   "commit": "45e894a02cb54d44fc8d1b5b3d2e968e6161bf89",
+   "stars": 9296,
+   "lines": [
+    "\t\tconst license = await deactivateLicense(env);"
+   ]
+  },
+  {
+   "repo": "github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+   "path": "electron/services/__tests__/LicenseNativeModulePresent.test.mjs",
+   "commit": "146d54325545db086c80e2b1fc5349293529b87f",
+   "stars": 3554,
+   "lines": [
+    "    const result = await freshManager().activateLicense('DODO-NEW');",
+    "    const result = await freshManager().activateLicense('DODO-DUP');",
+    "    const result = await freshManager().activateLicense('DODO-DUP');"
+   ]
+  },
+  {
+   "repo": "github.com/WordPress/Learn",
+   "path": "wp-content/plugins/sensei-pro/modules/sensei-pro-setup/assets/js/data/actions.js",
+   "commit": "e659f09a1d8f5ed525af83908367c5ba25d28dd4",
+   "stars": 336,
+   "lines": [
+    "export function* activateLicense( payload = {} ) {"
+   ]
+  },
+  {
+   "repo": "github.com/deliciousbrains/wp-migrate-db",
+   "path": "frontend/build-free/static/js/56.bbf18528af25.chunk.js",
+   "commit": "4009a798f0e1e8c283df4c8ee93e4084b9ab82ee",
+   "stars": 353,
+   "lines": [
+    "\"use strict\";(self.webpackJSONPwpmdb=self.webpackJSONPwpmdb||[]).push([[56],{98056(e,t,a){a.r(t),a.d(t,{default:()=>j});var n=a(84255),c=a(52888),i=a(24819),s=a(82511),r=a(45494),l=a(62206),o=a(58347)"
+   ]
+  },
+  {
+   "repo": "github.com/obsidian-full-calendar-remastered/plugin-full-calendar",
+   "path": "src/features/agent/infrastructure/managed/protocol/managedTypes.ts",
+   "commit": "ba7c1b9a794446147220e6ecd04f2b07f219b5da",
+   "stars": 203,
+   "lines": [
+    "  activateLicense(rawLicenseKey: string, deviceLabel?: string): Promise<ManagedSessionMetadata>;"
+   ]
+  },
+  {
+   "repo": "github.com/purocean/yn",
+   "path": "src/renderer/others/premium.ts",
+   "commit": "1d6c00f1cec4a8aeda81e2c1e441108ce7aee02d",
+   "stars": 6793,
+   "lines": [
+    "    await activateLicense(licenseId)"
+   ]
+  },
+  {
+   "repo": "github.com/autobrr/qui",
+   "path": "web/src/hooks/useLicense.ts",
+   "commit": "35c5c6ff70ffef8fc584ac2f8a9c86e59d12964c",
+   "stars": 4930,
+   "lines": [
+    "    mutationFn: (licenseKey: string) => api.activateLicense(licenseKey),"
+   ]
+  },
+  {
+   "repo": "github.com/yy838255939/duozhi-workbench",
+   "path": "src/services/lemonsqueezy.ts",
+   "commit": "e3fb24ebe58eac7f4af40325a5906d4fd61ef0bd",
+   "stars": 165,
+   "lines": [
+    "async function activateLicense(key: string, instanceName: string) {",
+    "  const resp = await serverApi.activateLicense(key, instanceName)",
+    "async function deactivateLicense(key: string, instanceId: string) {"
+   ]
+  },
+  {
+   "repo": "github.com/HelpCode-ai/anythingmcp",
+   "path": "packages/backend/src/license/license.service.spec.ts",
+   "commit": "28ba01fa549a46e178ee1390866bb0503f8dbc25",
+   "stars": 886,
+   "lines": [
+    "    await expect(svc.activateLicense(KEY, 'org-1')).resolves.toBe(true);",
+    "    await svc.activateLicense(KEY, 'org-1');"
+   ]
+  },
+  {
+   "repo": "github.com/CatMuse/HiNote",
+   "path": "scripts/test-hicard-view.cjs",
+   "commit": "155ef168304c6e4e18776ba4a2ab706c06a538c9",
+   "stars": 261,
+   "lines": [
+    "    async activateLicense(key) {"
+   ]
+  },
+  {
+   "repo": "github.com/fupdec/mediaChips",
+   "path": "src/stores/registration.ts",
+   "commit": "7bfa35d7eb59d2d9ec080b1175a39914d4d469b1",
+   "stars": 254,
+   "lines": [
+    "    async activateLicense(licenseCode: string, fingerprint?: string) {",
+    "        const activateData = await this.activateLicense(licenseCode)",
+    "    async deactivateLicense(licenseCode: string, fingerprint?: string) {"
+   ]
+  },
+  {
+   "repo": "github.com/openbkn-ai/bkn-studio",
+   "path": "src/modules/system-admin/services/license.service.ts",
+   "commit": "f53d1e0e2f1097df21188f4fc54584748e036efb",
+   "stars": 249,
+   "lines": [
+    "export async function activateLicense(): Promise<LicenseDetail> {"
+   ]
+  },
+  {
+   "repo": "github.com/rubenCodeforges/ardudeck",
+   "path": "apps/desktop/src/main/modules/module-ipc.ts",
+   "commit": "c257fe3f252ee0f45bf9b4d9ce7da2b0aa1e65cf",
+   "stars": 197,
+   "lines": [
+    "      const result = await activateLicense(key, (progress) => {"
+   ]
+  },
+  {
+   "repo": "github.com/Finsys/dockhand",
+   "path": "src/lib/server/license.ts",
+   "commit": "76ddb415b691c30b8639524555bcd0cdf3452278",
+   "stars": 7409,
+   "lines": [
+    "export async function activateLicense(",
+    "export async function deactivateLicense(): Promise<boolean> {"
+   ]
+  },
+  {
+   "repo": "github.com/raycast/extensions",
+   "path": "extensions/clapback/src/license.ts",
+   "commit": "17515b2545ffe8e264a3ed12787b20819de9352e",
+   "stars": 7902,
+   "lines": [
+    "export async function activateLicense(key: string): Promise<void> {"
+   ]
+  },
+  {
+   "repo": "github.com/activepieces/activepieces",
+   "path": "packages/server/api/src/app/platform/billing-provider.ts",
+   "commit": "a12c58d8f22bb5482487c10bc98340837c2e2a06",
+   "stars": 26185,
+   "lines": [
+    "    activateLicense(params: ActivateLicenseParams): Promise<void>"
+   ]
+  },
+  {
+   "repo": "github.com/opencraft-app/opencraft",
+   "path": "apps/relay-server/src/cloudflare/user-relay-do.ts",
+   "commit": "fdcb1085c543ddcd4b32e96f0adff382b3f60659",
+   "stars": 267,
+   "lines": [
+    "      const updated = this.#store.activateLicense({"
+   ]
+  },
+  {
+   "repo": "github.com/10cl/chatdev",
+   "path": "src/services/lemonsqueezy.ts",
+   "commit": "a0b8bdc69d9aeb0728ae2d1a2692f6ae19b58e3b",
+   "stars": 588,
+   "lines": [
+    "async function activateLicense(key: string, instanceName: string) {",
+    "async function deactivateLicense(key: string, instanceId: string) {"
+   ]
+  },
+  {
+   "repo": "github.com/Supernova3339/changerawr",
+   "path": "app/api/admin/sponsor/route.ts",
+   "commit": "34379bcb21a2fef028f7f767c2f08e064ee2bcb2",
+   "stars": 324,
+   "lines": [
+    "        const activateResult = await SponsorService.activateLicense(licenseKey, instanceId, instanceName)",
+    "            await SponsorService.deactivateLicense(licenseKey, instanceId)"
+   ]
+  },
+  {
+   "repo": "github.com/mercuretechnologies/xprem",
+   "path": "apps/dashboard/src/lib/api.ts",
+   "commit": "75136f0ea65d1d6b2dc583141ff6ea98aaff0edd",
+   "stars": 756,
+   "lines": [
+    "  public async activateLicense(key: string) {"
+   ]
+  },
+  {
+   "repo": "github.com/markus-global/markus",
+   "path": "packages/org-manager/src/license-service.ts",
+   "commit": "67cacef73246a039a0c83d23c973e2563224e878",
+   "stars": 217,
+   "lines": [
+    "  async activateLicense(licenseKey: string): Promise<{ success: boolean; error?: string }> {"
+   ]
+  },
+  {
+   "repo": "github.com/obsidian-full-calendar-remastered/plugin-full-calendar",
+   "path": "src/features/agent/index.ts",
+   "commit": "ba7c1b9a794446147220e6ecd04f2b07f219b5da",
+   "stars": 203,
+   "lines": [
+    "        await subsystem.activationService.activateLicense(rawKey);"
+   ]
+  },
+  {
+   "repo": "github.com/damms005/devdb-vscode",
+   "path": "src/test/suite/services/license-manager.test.ts",
+   "commit": "db413026eb7640a2d7ac5f49c2844039c3d3f71d",
+   "stars": 1469,
+   "lines": [
+    "\t\tconst result = await new LicenseManager(context.secrets).activateLicense('DEVDBY-KEY');",
+    "\t\tconst result = await manager.deactivateLicense();",
+    "\t\tconst result = await manager.deactivateLicense();"
+   ]
+  },
+  {
+   "repo": "github.com/dlsandy/Transub",
+   "path": "electron/advanced-bridge.js",
+   "commit": "e5131ad33cb14c5923e407e4a2917f451299274e",
+   "stars": 307,
+   "lines": [
+    "    register('transub-advanced-deactivate', async () => deactivateLicense());"
+   ]
+  },
+  {
+   "repo": "github.com/chatboxai/chatbox",
+   "path": "src/renderer/stores/premiumActions.ts",
+   "commit": "4d524f2636a9ee6698013b4c821d9e6a23aa9b6e",
+   "stars": 42815,
+   "lines": [
+    "      remote.activateLicense({ licenseKey: key, instanceName: await platform.getInstanceName() }),",
+    "    await remote.deactivateLicense({",
+    "      void remote.deactivateLicense({ licenseKey: oldKey, instanceId: oldInstance }).catch(() => {"
+   ]
+  },
+  {
+   "repo": "github.com/toeverything/AFFiNE",
+   "path": "packages/frontend/core/src/modules/cloud/services/selfhost-license.ts",
+   "commit": "11e25dcb3e7f24d3626972a4dcb73e37daf41346",
+   "stars": 83088,
+   "lines": [
+    "  async activateLicense(workspaceId: string, licenseKey: string) {",
+    "  async deactivateLicense(workspaceId: string) {"
+   ]
+  },
+  {
+   "repo": "github.com/yy838255939/duozhi-workbench",
+   "path": "src/services/server-api.ts",
+   "commit": "e3fb24ebe58eac7f4af40325a5906d4fd61ef0bd",
+   "stars": 165,
+   "lines": [
+    "export async function activateLicense(key: string, instanceName: string) {"
+   ]
+  },
+  {
+   "repo": "github.com/1771-Technologies/lytenyte",
+   "path": "packages/commercial-lytenyte-pro/src/license.js",
+   "commit": "d1cc1db4b9a4e301ebbf8417c884da50d0d81ea7",
+   "stars": 1030,
+   "lines": [
+    "export function activateLicense(license) {"
+   ]
+  },
+  {
+   "repo": "github.com/reversenseorg/dexcalibur",
+   "path": "src/webapi/organization.web.api.ts",
+   "commit": "2408f791ba869e7dba8f901332e44a5fee96a973",
+   "stars": 1199,
+   "lines": [
+    "                $.sendSuccess(res,await $.context.getOrgManager().activateLicense("
+   ]
+  },
+  {
+   "repo": "github.com/getdokan/dokan",
+   "path": "tests/pw/tests/e2e/license/license.spec.ts",
+   "commit": "43aca6478553e46892b5f43ce4f86e144aac2945",
+   "stars": 285,
+   "lines": [
+    "        await admin.activateLicense(testData.dokanLicense.incorrectKey, 'incorrect');",
+    "        await admin.activateLicense(testData.dokanLicense.correctKey);",
+    "        await admin.deactivateLicense();"
+   ]
+  },
+  {
+   "repo": "github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+   "path": "electron/services/__tests__/LicenseNativeModuleAbsent.test.mjs",
+   "commit": "146d54325545db086c80e2b1fc5349293529b87f",
+   "stars": 3554,
+   "lines": [
+    "      // `skipped` made activateLicense() render the empty error as \"Failed to"
+   ]
+  },
+  {
+   "repo": "github.com/massCodeIO/massCode",
+   "path": "src/main/license/__tests__/license.test.ts",
+   "commit": "efb8f2d921a3e59962c3377d782c69d8318aa19c",
+   "stars": 7131,
+   "lines": [
+    "    expect(activateLicense(VALID_KEY)).toEqual({",
+    "    expect(activateLicense(EMAIL_ONLY_KEY)).toEqual({",
+    "    expect(activateLicense('garbage')).toEqual({"
+   ]
+  },
+  {
+   "repo": "github.com/Tavotto/Tavotto",
+   "path": "web/src/store/licenseStore.ts",
+   "commit": "611a33000e03c70cbce063b3d40d92cc708e99b3",
+   "stars": 837,
+   "lines": [
+    "    activate: (code) => run(() => activateLicense(code.trim())),"
+   ]
+  },
+  {
+   "repo": "github.com/richtabor/MerlinWP",
+   "path": "assets/js/merlin.js",
+   "commit": "6c43a1b6ea20be3fdc1f1bc3ae24e94d7b356228",
+   "stars": 700,
+   "lines": [
+    "            var license = new ActivateLicense();",
+    "function ActivateLicense() {"
+   ]
+  },
+  {
+   "repo": "github.com/coworkinc/mailflare",
+   "path": "src/lib/licenses/service.ts",
+   "commit": "45e894a02cb54d44fc8d1b5b3d2e968e6161bf89",
+   "stars": 9296,
+   "lines": [
+    "export function activateLicense(",
+    "export function deactivateLicense(env: CloudflareEnv) {"
+   ]
+  },
+  {
+   "repo": "github.com/chathub-dev/chathub",
+   "path": "src/services/lemonsqueezy.ts",
+   "commit": "852efba00ca7f2888093510b3add33f3ee01dc9b",
+   "stars": 10660,
+   "lines": [
+    "async function activateLicense(key: string, instanceName: string) {",
+    "  const resp = await serverApi.activateLicense(key, instanceName)",
+    "async function deactivateLicense(key: string, instanceId: string) {"
+   ]
+  },
+  {
+   "repo": "github.com/massCodeIO/massCode",
+   "path": "src/main/ipc/handlers/system.ts",
+   "commit": "efb8f2d921a3e59962c3377d782c69d8318aa19c",
+   "stars": 7131,
+   "lines": [
+    "      return activateLicense(payload.key)"
+   ]
+  },
+  {
+   "repo": "github.com/stacksjs/stacks",
+   "path": "resources/assets/scripts/main.ts",
+   "commit": "d62d2a4e2cee23b5480965422dc869df3a7c21b8",
+   "stars": 640,
+   "lines": [
+    "function activateLicense() {"
+   ]
+  },
+  {
+   "repo": "github.com/stacksjs/stacks",
+   "path": "storage/framework/defaults/app/Actions/Commerce/Licensing/LicenseActivateAction.ts",
+   "commit": "d62d2a4e2cee23b5480965422dc869df3a7c21b8",
+   "stars": 640,
+   "lines": [
+    "      const result = await licensing.activateLicense({"
+   ]
+  },
+  {
+   "repo": "github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+   "path": "electron/services/__tests__/__native_module_stub.cjs",
+   "commit": "146d54325545db086c80e2b1fc5349293529b87f",
+   "stars": 3554,
+   "lines": [
+    "// and the whole activateLicense() (Gumroad/Dodo) path are unreachable from this"
+   ]
+  },
+  {
+   "repo": "github.com/stacksjs/stacks",
+   "path": "storage/framework/core/commerce/src/tests/licensing.test.ts",
+   "commit": "d62d2a4e2cee23b5480965422dc869df3a7c21b8",
+   "stars": 640,
+   "lines": [
+    "    expect((await activateLicense({ key, deviceHash: laptop }, options)).ok).toBe(true)",
+    "    const result = await activateLicense({ key: license.key.toLowerCase(), deviceHash: laptop, deviceName: 'Laptop', platform: 'darwin', appVersion: '1.0.0' }, options)",
+    "    await activateLicense({ key: license.key, deviceHash: laptop, deviceName: 'Laptop', platform: 'darwin' }, options)"
+   ]
+  },
+  {
+   "repo": "github.com/SupersaasHQ/lemonrepo",
+   "path": "server/utils/lemon-squeezy.ts",
+   "commit": "2793b4e771ce2e9993d232046f9835423dc6a122",
+   "stars": 286,
+   "lines": [
+    "  return await activateLicense(licenseKey, instanceName);"
+   ]
+  },
+  {
+   "repo": "github.com/elie222/inbox-zero",
+   "path": "apps/web/ee/billing/lemon/index.ts",
+   "commit": "059459bb2aded721f965cefbf3fa669540cc0a3b",
+   "stars": 13414,
+   "lines": [
+    "  return activateLicense(licenseKey, name);"
+   ]
+  },
+  {
+   "repo": "github.com/damms005/devdb-vscode",
+   "path": "src/services/license/license-service.ts",
+   "commit": "db413026eb7640a2d7ac5f49c2844039c3d3f71d",
+   "stars": 1469,
+   "lines": [
+    "\t\t\tconst result = await this.licenseManager.activateLicense(token);",
+    "\t\t\tconst result = await this.licenseManager.deactivateLicense();"
+   ]
+  },
+  {
+   "repo": "github.com/reversenseorg/dexcalibur",
+   "path": "src/organization/OrganizationManager.ts",
+   "commit": "2408f791ba869e7dba8f901332e44a5fee96a973",
+   "stars": 1199,
+   "lines": [
+    "    async activateLicense( pUser:UserAccount,"
+   ]
+  },
+  {
+   "repo": "github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+   "path": "electron/services/__tests__/ProGateHardening2026_11_07.test.mjs",
+   "commit": "146d54325545db086c80e2b1fc5349293529b87f",
+   "stars": 3554,
+   "lines": [
+    "    const res = await fresh().activateLicense('DODO-KEY');"
+   ]
+  },
+  {
+   "repo": "github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+   "path": "electron/services/__tests__/LicenceHoldsGumroadTrial2026_11_07.test.mjs",
+   "commit": "146d54325545db086c80e2b1fc5349293529b87f",
+   "stars": 3554,
+   "lines": [
+    "    const res = await fresh().activateLicense('GUM-REFUNDED');"
+   ]
+  },
+  {
+   "repo": "github.com/opencraft-app/opencraft",
+   "path": "apps/opencraft-daemon/src/relay-enrollment.ts",
+   "commit": "fdcb1085c543ddcd4b32e96f0adff382b3f60659",
+   "stars": 267,
+   "lines": [
+    "  async activateLicense(licenseKey: string): Promise<{"
+   ]
+  },
+  {
+   "repo": "github.com/opencraft-app/opencraft",
+   "path": "tests/protocol/workerd/cloud-relay.scenarios.ts",
+   "commit": "fdcb1085c543ddcd4b32e96f0adff382b3f60659",
+   "stars": 267,
+   "lines": [
+    "        const activated = await enroll1.activateLicense(licenseKey);"
+   ]
+  },
+  {
+   "repo": "github.com/getdokan/dokan",
+   "path": "tests/pw/tests/e2e/license/licensePage.ts",
+   "commit": "43aca6478553e46892b5f43ce4f86e144aac2945",
+   "stars": 285,
+   "lines": [
+    "    async activateLicense(key: string, type: 'correct' | 'incorrect' = 'correct'): Promise<void> {",
+    "    async deactivateLicense(): Promise<void> {"
+   ]
+  },
+  {
+   "repo": "github.com/Finsys/dockhand",
+   "path": "src/routes/api/license/+server.ts",
+   "commit": "76ddb415b691c30b8639524555bcd0cdf3452278",
+   "stars": 7409,
+   "lines": [
+    "\t\tconst result = await activateLicense(name, key);",
+    "\t\tawait deactivateLicense();"
+   ]
+  },
+  {
+   "repo": "github.com/chatboxai/chatbox",
+   "path": "src/renderer/packages/remote.ts",
+   "commit": "4d524f2636a9ee6698013b4c821d9e6a23aa9b6e",
+   "stars": 42815,
+   "lines": [
+    "export async function activateLicense(params: { licenseKey: string; instanceName: string }) {",
+    "export async function deactivateLicense(params: { licenseKey: string; instanceId: string }) {"
+   ]
+  },
+  {
+   "repo": "github.com/taracodlabs/aiden",
+   "path": "core/licenseManager.ts",
+   "commit": "bfb5c6a205acfb84180975d89e9cb4405e39046e",
+   "stars": 919,
+   "lines": [
+    "export async function activateLicense(\r",
+    "export async function deactivateLicense(): Promise<boolean> {\r"
+   ]
+  },
+  {
+   "repo": "github.com/stacksjs/stacks",
+   "path": "storage/framework/defaults/app/Actions/Commerce/Licensing/LicenseDeactivateAction.ts",
+   "commit": "d62d2a4e2cee23b5480965422dc869df3a7c21b8",
+   "stars": 640,
+   "lines": [
+    "    const result = await licensing.deactivateLicense({ key: request.get('key'), deviceHash: request.get('deviceHash') })"
+   ]
+  },
+  {
+   "repo": "github.com/LuqP2/Image-MetaHub",
+   "path": "__tests__/useLicenseStore.test.ts",
+   "commit": "5cdc471c14fec2fa33934516b0ddcf80613bdbfa",
+   "stars": 344,
+   "lines": [
+    "    const activated = await useLicenseStore.getState().activateLicense('ABCD-EFGH-IJKL-MNOP', 'test@example.com');"
+   ]
+  },
+  {
+   "repo": "github.com/Left-on-Read/leftonread",
+   "path": "app/src/main/ipcListeners.ts",
+   "commit": "465787d75600f52e0a7700c905c1928decb4cb93",
+   "stars": 209,
+   "lines": [
+    "    activateLicense(licenseKey);",
+    "      activateLicense('123');",
+    "    deactivateLicense();"
+   ]
+  },
+  {
+   "repo": "github.com/activepieces/activepieces",
+   "path": "packages/tests-e2e/global-setup.ts",
+   "commit": "a12c58d8f22bb5482487c10bc98340837c2e2a06",
+   "stars": 26185,
+   "lines": [
+    "async function activateLicense({ page, token, licenseKey }: { page: Page; token: string; licenseKey: string }) {",
+    "      await activateLicense({ page, token: session.token, licenseKey: process.env.E2E_LICENSE_KEY });"
+   ]
+  },
+  {
+   "repo": "github.com/damms005/devdb-vscode",
+   "path": "src/services/license/license-manager.ts",
+   "commit": "db413026eb7640a2d7ac5f49c2844039c3d3f71d",
+   "stars": 1469,
+   "lines": [
+    "\tasync activateLicense(token: string): Promise<LicenseActionResult> {",
+    "\tasync deactivateLicense(): Promise<LicenseActionResult> {"
+   ]
+  },
+  {
+   "repo": "github.com/LuqP2/Image-MetaHub",
+   "path": "store/useLicenseStore.ts",
+   "commit": "5cdc471c14fec2fa33934516b0ddcf80613bdbfa",
+   "stars": 344,
+   "lines": [
+    "          const result = await window.electronAPI.activateLicense(key, email);",
+    "        const result = await window.electronAPI.deactivateLicense();"
+   ]
+  },
+  {
+   "repo": "github.com/chatboxai/chatbox",
+   "path": "src/renderer/packages/lemonsqueezy.ts",
+   "commit": "4d524f2636a9ee6698013b4c821d9e6a23aa9b6e",
+   "stars": 42815,
+   "lines": [
+    "export async function activateLicense(",
+    "export async function deactivateLicense(key: string, instanceId: string) {"
+   ]
+  },
+  {
+   "repo": "github.com/jeffstric/ZJT",
+   "path": "web/js/admin.js",
+   "commit": "ec4c9a275b35eda907002c644bdfc38207261154",
+   "stars": 380,
+   "lines": [
+    "        async activateLicense() {",
+    "        async reactivateLicense() {",
+    "        async confirmDeactivateLicense() {"
+   ]
+  },
+  {
+   "repo": "github.com/toeverything/AFFiNE",
+   "path": "packages/common/graphql/src/graphql/index.ts",
+   "commit": "11e25dcb3e7f24d3626972a4dcb73e37daf41346",
+   "stars": 83088,
+   "lines": [
+    "  query: `mutation activateLicense($workspaceId: String!, $license: String!) {",
+    "  activateLicense(workspaceId: $workspaceId, license: $license) {",
+    "  query: `mutation deactivateLicense($workspaceId: String!) {"
+   ]
+  },
+  {
+   "repo": "github.com/chathub-dev/chathub",
+   "path": "src/services/premium.ts",
+   "commit": "852efba00ca7f2888093510b3add33f3ee01dc9b",
+   "stars": 10660,
+   "lines": [
+    "  const instanceId = await lemonsqueezy.activateLicense(licenseKey, getInstanceName())",
+    "  await lemonsqueezy.deactivateLicense(activation.licenseKey, activation.instanceId)"
+   ]
+  },
+  {
+   "repo": "github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+   "path": "electron/services/__tests__/PastedNativelyKeyCleanup2026_11_21.test.mjs",
+   "commit": "146d54325545db086c80e2b1fc5349293529b87f",
+   "stars": 3554,
+   "lines": [
+    "    const res = await freshManager().activateLicense('natively_sk');",
+    "    const res = await freshManager().activateLicense('natively_sk_');",
+    "    const res = await freshManager().activateLicense('natively-sk-CENo5bzrIyek9ex0qGKIXUzV');"
+   ]
+  },
+  {
+   "repo": "github.com/VemtoOrg/vemto2",
+   "path": "src/renderer/services/LicenseHandler.ts",
+   "commit": "964b37268f5c67e347d46e34ae77745e7de0c02b",
+   "stars": 343,
+   "lines": [
+    "    async activateLicense(email:string, license: string): Promise<boolean> {"
+   ]
+  },
+  {
+   "repo": "github.com/WordPress/Learn",
+   "path": "wp-content/plugins/sensei-pro/modules/sensei-pro-setup/assets/js/ActivateLicense/ActivationForm.js",
+   "commit": "e659f09a1d8f5ed525af83908367c5ba25d28dd4",
+   "stars": 336,
+   "lines": [
+    "\t\t\tactivateLicense( { licenseKey } );"
+   ]
+  },
+  {
+   "repo": "github.com/rudi-q/leed_pdf_viewer",
+   "path": "src/lib/utils/licenseManager.ts",
+   "commit": "fb071159506144f67b818a793af12f77b5f33745",
+   "stars": 451,
+   "lines": [
+    "\tasync activateLicense(licenseKey: string): Promise<LicenseValidationResult> {"
+   ]
+  },
+  {
+   "repo": "github.com/caioricciuti/ch-ui",
+   "path": "ui/src/lib/stores/license.svelte.test.ts",
+   "commit": "6307def7754f9e6c8e20fa9251305f37b3a34a0b",
+   "stars": 730,
+   "lines": [
+    "    await store.activateLicense('{\"signed\":\"json\"}')",
+    "    await expect(store.activateLicense('bad')).rejects.toThrow('Invalid or expired license')",
+    "    await store.activateLicense('{}')"
+   ]
+  },
+  {
+   "repo": "github.com/CatMuse/HiNote",
+   "path": "src/flashcard/components/renderers/FlashcardActivationRenderer.ts",
+   "commit": "155ef168304c6e4e18776ba4a2ab706c06a538c9",
+   "stars": 261,
+   "lines": [
+    "        const activated = await this.component.getLicenseManager().activateLicense(licenseKey);"
+   ]
+  },
+  {
+   "repo": "github.com/10cl/chatdev",
+   "path": "src/services/premium.ts",
+   "commit": "a0b8bdc69d9aeb0728ae2d1a2692f6ae19b58e3b",
+   "stars": 588,
+   "lines": [
+    "    instanceId = await activateLicense(key, getInstanceName())",
+    "  await deactivateLicense(key, instanceId)"
+   ]
+  },
+  {
+   "repo": "github.com/ahmedkaludi/accelerated-mobile-pages",
+   "path": "install/assets/js/merlin.js",
+   "commit": "e6099256f51a6dde0026ecb749b1d7eb5c835d03",
+   "stars": 173,
+   "lines": [
+    "            var license = new ActivateLicense();"
+   ]
+  },
+  {
+   "repo": "github.com/ravendb/ravendb",
+   "path": "src/Raven.Studio/typescript/viewmodels/shell/registration.ts",
+   "commit": "a92dfe55d8f976532aaef4297c3afb7785bda11b",
+   "stars": 4038,
+   "lines": [
+    "        this.spinners.activateLicense(true);",
+    "            .always(() => this.spinners.activateLicense(false));"
+   ]
+  },
+  {
+   "repo": "github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+   "path": "electron/services/__tests__/NativelyIdentity2026_12_17.test.mjs",
+   "commit": "146d54325545db086c80e2b1fc5349293529b87f",
+   "stars": 3554,
+   "lines": [
+    "    assert.deepEqual(await h.lm.activateLicense(GUMROAD), { success: true });"
+   ]
+  },
+  {
+   "repo": "github.com/HelpCode-ai/anythingmcp",
+   "path": "packages/backend/src/license/license.service.ts",
+   "commit": "28ba01fa549a46e178ee1390866bb0503f8dbc25",
+   "stars": 886,
+   "lines": [
+    "  async activateLicense(licenseKey: string, organizationId?: string): Promise<boolean> {",
+    "        if (!(await this.activateLicense(licence.key, target.organizationId))) return 'failed';",
+    "    this.activateLicense(licenseKey, organizationId).catch((err) =>"
+   ]
+  },
+  {
+   "repo": "github.com/dOpensource/dsiprouter",
+   "path": "gui/static/js/license_manager.js",
+   "commit": "43786f576146cdf62c0e0d5adf83958e8fe9d99c",
+   "stars": 238,
+   "lines": [
+    "  function activateLicense() {",
+    "        activateLicense();",
+    "  function deactivateLicense() {"
+   ]
+  },
+  {
+   "repo": "github.com/QoreDB/QoreDB",
+   "path": "src/lib/license.ts",
+   "commit": "352dd343bf85def96bf93b63010852cef4f188a8",
+   "stars": 157,
+   "lines": [
+    "export async function activateLicense(key: string): Promise<LicenseStatus> {",
+    "export async function deactivateLicense(): Promise<void> {"
+   ]
+  },
+  {
+   "repo": "github.com/obsidian-full-calendar-remastered/plugin-full-calendar",
+   "path": "src/features/agent/infrastructure/managed/identity/LicenseManager.ts",
+   "commit": "ba7c1b9a794446147220e6ecd04f2b07f219b5da",
+   "stars": 203,
+   "lines": [
+    "  public async activateLicense("
+   ]
+  },
+  {
+   "repo": "github.com/activepieces/activepieces",
+   "path": "packages/server/api/src/app/ee/platform/platform-plan/platform-plan.controller.ts",
+   "commit": "a12c58d8f22bb5482487c10bc98340837c2e2a06",
+   "stars": 26185,
+   "lines": [
+    "        await billingProvider.get(request.log).activateLicense({"
+   ]
+  },
+  {
+   "repo": "github.com/game4automation/realvirtual-WEB",
+   "path": "src/core/hmi/license-store.ts",
+   "commit": "67fbd47ff248f79ed231507f726e42194b7a5994",
+   "stars": 215,
+   "lines": [
+    "export async function deactivateLicense(serverUrl: string, licenseKey: string): Promise<boolean> {"
+   ]
+  },
+  {
+   "repo": "github.com/voidmind-io/voidllm",
+   "path": "ui/src/hooks/useLicense.ts",
+   "commit": "6631f47ec6a89a056bb221d03b7c8fcaf5de23fc",
+   "stars": 151,
+   "lines": [
+    "export function useActivateLicense() {"
+   ]
+  },
+  {
+   "repo": "github.com/Endermanch/Windows11OOBE",
+   "path": "js/deviceUser.js",
+   "commit": "60d8968b1c962ce6c9da3de0a150bd00f051b35a",
+   "stars": 165,
+   "lines": [
+    "        function activateLicense(contentId, policyId) {"
+   ]
+  },
+  {
+   "repo": "github.com/ZacharyL2/KeyEcho",
+   "path": "src/library.test.ts",
+   "commit": "ca489a22aabd71733e24864672eb84a8c7811aa6",
+   "stars": 890,
+   "lines": [
+    "  await activateLicense('KE1.key', notify);"
+   ]
+  },
+  {
+   "repo": "github.com/chatboxai/chatbox",
+   "path": "src/renderer/routes/guide/-hooks/useStreamParser.ts",
+   "commit": "4d524f2636a9ee6698013b4c821d9e6a23aa9b6e",
+   "stars": 42815,
+   "lines": [
+    "async function handleActivateLicense(",
+    "              await handleActivateLicense(toolPart, { markGuideCompleted, appendErrorToMessage, t })",
+    "    const result = await activateLicense(licenseKey, 'manual')"
+   ]
+  },
+  {
+   "repo": "github.com/purocean/yn",
+   "path": "src/renderer/others/__tests__/premium.ts",
+   "commit": "1d6c00f1cec4a8aeda81e2c1e441108ce7aee02d",
+   "stars": 6793,
+   "lines": [
+    "    await premium.activateLicense('lic-2')",
+    "    await expect(premium.activateLicense('bad-license')).rejects.toThrow('Error, license status [expired]')"
+   ]
+  },
+  {
+   "repo": "github.com/coworkinc/mailflare",
+   "path": "src/app/api/licenses/activate/route.ts",
+   "commit": "45e894a02cb54d44fc8d1b5b3d2e968e6161bf89",
+   "stars": 9296,
+   "lines": [
+    "\t\tconst license = await activateLicense(env, licenseKey, getLicenseInstanceUrl(request), plan);"
+   ]
+  },
+  {
+   "repo": "github.com/alpine-collective/alpinejs-devtools",
+   "path": "packages/browser-extension/src/lib/isEarlyAccess.ts",
+   "commit": "07cb5984b4cd3715915e784147db9c1ddae85f14",
+   "stars": 595,
+   "lines": [
+    "export async function activateLicense("
+   ]
+  },
+  {
+   "repo": "github.com/autobrr/qui",
+   "path": "web/src/lib/api.ts",
+   "commit": "35c5c6ff70ffef8fc584ac2f8a9c86e59d12964c",
+   "stars": 4930,
+   "lines": [
+    "  async activateLicense(licenseKey: string): Promise<{"
+   ]
+  },
+  {
+   "repo": "github.com/CatMuse/HiNote",
+   "path": "src/views/hicard/pages/HiCardSettingsPage.ts",
+   "commit": "155ef168304c6e4e18776ba4a2ab706c06a538c9",
+   "stars": 261,
+   "lines": [
+    "    private async activateLicense(",
+    "            void this.activateLicense(input, button, message, licenseManager, container);",
+    "        const activated = await licenseManager.activateLicense(licenseKey);"
+   ]
+  },
+  {
+   "repo": "github.com/stacksjs/stacks",
+   "path": "storage/framework/core/commerce/src/licensing/service.ts",
+   "commit": "d62d2a4e2cee23b5480965422dc869df3a7c21b8",
+   "stars": 640,
+   "lines": [
+    "export async function activateLicense(input: ActivateLicenseInput, options?: LicensingOptions): Promise<ActivateLicenseResult> {",
+    "export async function deactivateLicense(input: { key: unknown, deviceHash: unknown }, options?: LicensingOptions): Promise<{ ok: boolean, released: boolean }> {"
+   ]
+  },
+  {
+   "repo": "github.com/GravityPoet/ChordVox",
+   "path": "src/helpers/ipcHandlers.js",
+   "commit": "c620374e9235f0754ca7f4371e6f854a0b37f8ec",
+   "stars": 182,
+   "lines": [
+    "      return this.licenseManager.activateLicense(licenseKey);"
+   ]
+  },
+  {
+   "repo": "github.com/SigNoz/signoz",
+   "path": "frontend/src/api/generated/services/licenses/index.ts",
+   "commit": "ed298bc1d6726bacbbb2afee956f56c6e3bb0995",
+   "stars": 32862,
+   "lines": [
+    "\t\treturn activateLicense(data);"
+   ]
+  },
+  {
+   "repo": "github.com/obsidian-full-calendar-remastered/plugin-full-calendar",
+   "path": "src/features/agent/infrastructure/managed/ui/ManagedSettingsSection.ts",
+   "commit": "ba7c1b9a794446147220e6ecd04f2b07f219b5da",
+   "stars": 203,
+   "lines": [
+    "          await deps.activationService.activateLicense(rawLicenseInput);"
+   ]
+  },
+  {
+   "repo": "github.com/clacky-ai/openclacky",
+   "path": "lib/clacky/web/settings.js",
+   "commit": "4d86a237aa1d02e00a16fb5ba191596d93cf8828",
+   "stars": 1220,
+   "lines": [
+    "  async function _activateLicense() {",
+    "      if (e.key === \"Enter\") _activateLicense();"
+   ]
+  },
+  {
+   "repo": "github.com/cedar-v/license-manager",
+   "path": "frontend/src/api/license.ts",
+   "commit": "0ff6d3cc2be2729687b871f57084a788fec3c5bf",
+   "stars": 308,
+   "lines": [
+    "export function activateLicense(id: string): Promise<ApiResponse<AuthorizationCode>> {",
+    "export function deactivateLicense(id: string): Promise<ApiResponse<AuthorizationCode>> {"
+   ]
+  },
+  {
+   "repo": "github.com/rubenCodeforges/ardudeck",
+   "path": "apps/desktop/src/main/modules/module-manager.ts",
+   "commit": "c257fe3f252ee0f45bf9b4d9ce7da2b0aa1e65cf",
+   "stars": 197,
+   "lines": [
+    "export async function activateLicense(",
+    "  return activateLicense(key, onProgress, { reactivate: true, skipApp: opts?.skipApp });",
+    "  return activateLicense(installed.licenseKey, onProgress, { reactivate: true });"
+   ]
+  },
+  {
+   "repo": "github.com/obsidian-full-calendar-remastered/plugin-full-calendar",
+   "path": "src/features/agent/ui/AgentWelcomeView.ts",
+   "commit": "ba7c1b9a794446147220e6ecd04f2b07f219b5da",
+   "stars": 203,
+   "lines": [
+    "          await onboarding.onActivateLicense(rawKey);"
+   ]
+  },
+  {
+   "repo": "github.com/therealglazou/bluegriffon",
+   "path": "base/content/bluegriffon/prefs/license.js",
+   "commit": "7abbf5822d1076356c0389f1e32b1657e424805f",
+   "stars": 357,
+   "lines": [
+    "function ActivateLicense()",
+    "function DeactivateLicense()"
+   ]
+  },
+  {
+   "repo": "github.com/dlsandy/Transub",
+   "path": "tests/advanced-license-lifecycle.test.js",
+   "commit": "e5131ad33cb14c5923e407e4a2917f451299274e",
+   "stars": 307,
+   "lines": [
+    "        const cleared = await api.deactivateLicense();"
+   ]
+  },
+  {
+   "repo": "github.com/toeverything/AFFiNE",
+   "path": "packages/backend/server/src/plugins/license/resolver.ts",
+   "commit": "11e25dcb3e7f24d3626972a4dcb73e37daf41346",
+   "stars": 83088,
+   "lines": [
+    "  async activateLicense(",
+    "  async deactivateLicense("
+   ]
+  },
+  {
+   "repo": "github.com/ZacharyL2/KeyEcho",
+   "path": "src/library.ts",
+   "commit": "ca489a22aabd71733e24864672eb84a8c7811aa6",
+   "stars": 890,
+   "lines": [
+    "export async function activateLicense("
+   ]
+  },
+  {
+   "repo": "github.com/hqw700/ScrcpyOverWebRTC",
+   "path": "web-app/src/stores/devices.js",
+   "commit": "d97e6422f7ff0a9a42893e3271c9bcb59ae5cb4a",
+   "stars": 448,
+   "lines": [
+    "  async function activateLicense(licenseKey) {"
+   ]
+  },
+  {
+   "repo": "github.com/chathub-dev/chathub",
+   "path": "src/services/server-api.ts",
+   "commit": "852efba00ca7f2888093510b3add33f3ee01dc9b",
+   "stars": 10660,
+   "lines": [
+    "export async function activateLicense(key: string, instanceName: string) {"
+   ]
+  },
+  {
+   "repo": "github.com/opencraft-app/opencraft",
+   "path": "tests/protocol/relay-mux.test.ts",
+   "commit": "fdcb1085c543ddcd4b32e96f0adff382b3f60659",
+   "stars": 267,
+   "lines": [
+    "    const proProfile = users.activateLicense({"
+   ]
+  },
+  {
+   "repo": "github.com/massCodeIO/massCode",
+   "path": "src/main/license/index.ts",
+   "commit": "efb8f2d921a3e59962c3377d782c69d8318aa19c",
+   "stars": 7131,
+   "lines": [
+    "export function activateLicense(key: string): LicenseStatus {"
+   ]
+  },
+  {
+   "repo": "github.com/taracodlabs/aiden",
+   "path": "api/server.ts",
+   "commit": "bfb5c6a205acfb84180975d89e9cb4405e39046e",
+   "stars": 919,
+   "lines": [
+    "      const result = await activateLicense(key.trim())\r",
+    "      const success = await deactivateLicense()\r"
+   ]
+  },
+  {
+   "repo": "github.com/dlsandy/Transub",
+   "path": "electron/advanced-license-lifecycle.js",
+   "commit": "e5131ad33cb14c5923e407e4a2917f451299274e",
+   "stars": 307,
+   "lines": [
+    "    async function deactivateLicense() {"
+   ]
+  },
+  {
+   "repo": "github.com/Left-on-Read/leftonread",
+   "path": "app/src/utils/store.ts",
+   "commit": "465787d75600f52e0a7700c905c1928decb4cb93",
+   "stars": 209,
+   "lines": [
+    "export function activateLicense(licenseKey: string) {",
+    "export function deactivateLicense() {"
+   ]
+  },
+  {
+   "repo": "github.com/obsidian-full-calendar-remastered/plugin-full-calendar",
+   "path": "src/features/agent/infrastructure/managed/ui/ManagedOnboardingModal.ts",
+   "commit": "ba7c1b9a794446147220e6ecd04f2b07f219b5da",
+   "stars": 203,
+   "lines": [
+    "            await activationService.activateLicense(rawKey);"
+   ]
+  },
+  {
+   "repo": "github.com/AI-Prompt-Genius/AI-Prompt-Genius",
+   "path": "src/components/js/pro.ts",
+   "commit": "34cda9ab3fed99915351b4b8534d30b29d9840b0",
+   "stars": 1308,
+   "lines": [
+    "export async function activateLicense(licenseKey: string): Promise<boolean | \"full\"> {"
+   ]
+  },
+  {
+   "repo": "github.com/opencraft-app/opencraft",
+   "path": "apps/opencraft-daemon/src/main.ts",
+   "commit": "fdcb1085c543ddcd4b32e96f0adff382b3f60659",
+   "stars": 267,
+   "lines": [
+    "          const activated = await relayEnrollment.activateLicense(record.licenseKey.trim());"
+   ]
+  },
+  {
+   "repo": "github.com/caioricciuti/ch-ui",
+   "path": "ui/src/lib/stores/license.svelte.ts",
+   "commit": "6307def7754f9e6c8e20fa9251305f37b3a34a0b",
+   "stars": 730,
+   "lines": [
+    "export async function activateLicense(licenseText: string): Promise<LicenseStatus> {",
+    "export async function deactivateLicense(): Promise<LicenseStatus> {"
+   ]
+  },
+  {
+   "repo": "github.com/CatMuse/HiNote",
+   "path": "src/services/LicenseManager.ts",
+   "commit": "155ef168304c6e4e18776ba4a2ab706c06a538c9",
+   "stars": 261,
+   "lines": [
+    "    async activateLicense(licenseKey: string): Promise<boolean> {"
+   ]
+  },
+  {
+   "repo": "github.com/Supernova3339/changerawr",
+   "path": "lib/services/sponsor/service.ts",
+   "commit": "34379bcb21a2fef028f7f767c2f08e064ee2bcb2",
+   "stars": 324,
+   "lines": [
+    "    static async activateLicense(licenseKey: string, instanceId: string, instanceName?: string): Promise<_AR> {",
+    "    static async deactivateLicense(licenseKey: string, instanceId: string): Promise<void> {"
+   ]
+  }
+ ],
+ "sdk_validate": [],
+ "sdk_import": [
+  {
+   "repo": "github.com/schedule-x/schedule-x",
+   "path": "website/package.json",
+   "commit": "e21b2c2fc0463a565b0a0ac3ff7602cb39b5172b",
+   "stars": 2624,
+   "lines": [
+    "        \"@lemonsqueezy/lemonsqueezy.js\": \"^4.0.0\","
+   ]
+  },
+  {
+   "repo": "github.com/schedule-x/schedule-x",
+   "path": "website/app/api/ping-ls/route.ts",
+   "commit": "e21b2c2fc0463a565b0a0ac3ff7602cb39b5172b",
+   "stars": 2624,
+   "lines": [
+    "} from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/schedule-x/schedule-x",
+   "path": "website/app/api/start-checkout/route.ts",
+   "commit": "e21b2c2fc0463a565b0a0ac3ff7602cb39b5172b",
+   "stars": 2624,
+   "lines": [
+    "} from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/schedule-x/schedule-x",
+   "path": "website/app/api/validate-license-key/route.ts",
+   "commit": "e21b2c2fc0463a565b0a0ac3ff7602cb39b5172b",
+   "stars": 2624,
+   "lines": [
+    "} from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/evloghq/evlog",
+   "path": "packages/cli/src/lib/map/sensitivity.ts",
+   "commit": "b5fbbfa885ac8882ea37dc2d298edc81deb809bc",
+   "stars": 1976,
+   "lines": [
+    "const MONEY_IMPORTS = ['stripe', '@stripe/stripe-js', 'paddle-sdk', '@lemonsqueezy/lemonsqueezy.js']"
+   ]
+  },
+  {
+   "repo": "github.com/PostHog/posthog",
+   "path": "products/warehouse_sources/sources/lemon_squeezy/source.py",
+   "commit": "91bf421c3992a75773e7b2a5194978f76b57fa22",
+   "stars": 41655,
+   "lines": [
+    "        npm=(\"@lemonsqueezy/lemonsqueezy.js\",),"
+   ]
+  },
+  {
+   "repo": "github.com/evloghq/evlog",
+   "path": "apps/docs/content/3.cli/4.scoring.md",
+   "commit": "b5fbbfa885ac8882ea37dc2d298edc81deb809bc",
+   "stars": 1976,
+   "lines": [
+    "- **Imports** `stripe`, `@stripe/stripe-js`, `paddle-sdk`, or `@lemonsqueezy/lemonsqueezy.js`"
+   ]
+  },
+  {
+   "repo": "github.com/wasp-lang/open-saas",
+   "path": "template/app/package.json",
+   "commit": "147f8683acd30a21deaacefe94327436ea3f02d8",
+   "stars": 16618,
+   "lines": [
+    "    \"@lemonsqueezy/lemonsqueezy.js\": \"^3.2.0\","
+   ]
+  },
+  {
+   "repo": "github.com/wasp-lang/open-saas",
+   "path": "opensaas-sh/app_diff/package.json.diff",
+   "commit": "147f8683acd30a21deaacefe94327436ea3f02d8",
+   "stars": 16618,
+   "lines": [
+    "-    \"@lemonsqueezy/lemonsqueezy.js\": \"^3.2.0\","
+   ]
+  },
+  {
+   "repo": "github.com/wasp-lang/open-saas",
+   "path": "template/app/src/payment/lemonSqueezy/checkoutUtils.ts",
+   "commit": "147f8683acd30a21deaacefe94327436ea3f02d8",
+   "stars": 16618,
+   "lines": [
+    "import { type Checkout, createCheckout } from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/wasp-lang/open-saas",
+   "path": "template/app/src/payment/lemonSqueezy/paymentProcessor.ts",
+   "commit": "147f8683acd30a21deaacefe94327436ea3f02d8",
+   "stars": 16618,
+   "lines": [
+    "} from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/wasp-lang/open-saas",
+   "path": "template/app/src/payment/lemonSqueezy/subscriptionState.ts",
+   "commit": "147f8683acd30a21deaacefe94327436ea3f02d8",
+   "stars": 16618,
+   "lines": [
+    "import { getCustomer } from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/wasp-lang/open-saas",
+   "path": "template/app/src/payment/lemonSqueezy/lemonSqueezyTypes.ts",
+   "commit": "147f8683acd30a21deaacefe94327436ea3f02d8",
+   "stars": 16618,
+   "lines": [
+    "} from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/wasp-lang/open-saas",
+   "path": "opensaas-sh/blog/src/content/docs/guides/payment-integrations/index.mdx",
+   "commit": "147f8683acd30a21deaacefe94327436ea3f02d8",
+   "stars": 16618,
+   "lines": [
+    "  - Lemon Squeezy: `npm uninstall @lemonsqueezy/lemonsqueezy.js`"
+   ]
+  },
+  {
+   "repo": "github.com/wasp-lang/open-saas",
+   "path": "opensaas-sh/blog/src/content/docs/0.23/guides/payment-integrations/index.mdx",
+   "commit": "147f8683acd30a21deaacefe94327436ea3f02d8",
+   "stars": 16618,
+   "lines": [
+    "  * Lemon Squeezy: `npm uninstall @lemonsqueezy/lemonsqueezy.js`"
+   ]
+  },
+  {
+   "repo": "github.com/gokulkrishh/bmrk.cc",
+   "path": "package.json",
+   "commit": "e17cff78840c81903e4e58435a4dcb3eede9ea4b",
+   "stars": 329,
+   "lines": [
+    "    \"@lemonsqueezy/lemonsqueezy.js\": \"^4.0.0\","
+   ]
+  },
+  {
+   "repo": "github.com/14790897/paper-ai",
+   "path": "package.json",
+   "commit": "4205508bb02db7a1c11230a62b15bed4e4696b6a",
+   "stars": 1766,
+   "lines": [
+    "    \"@lemonsqueezy/lemonsqueezy.js\": \"^2.0.0\","
+   ]
+  },
+  {
+   "repo": "github.com/pockethost/pockethost",
+   "path": ".claude/skills/lemon-squeezy-integration/server-sdk.md",
+   "commit": "f004ce1b5bbe9bb32a6a089951a5ad34886a4ceb",
+   "stars": 1443,
+   "lines": [
+    "# Server SDK \u2014 @lemonsqueezy/lemonsqueezy.js",
+    "Package: https://www.npmjs.com/package/@lemonsqueezy/lemonsqueezy.js",
+    "npm install @lemonsqueezy/lemonsqueezy.js"
+   ]
+  },
+  {
+   "repo": "github.com/msgbyte/tianji",
+   "path": "src/server/package.json",
+   "commit": "18fff2976282ff04558fd14b09d51eeeef97a4e2",
+   "stars": 3134,
+   "lines": [
+    "    \"@lemonsqueezy/lemonsqueezy.js\": \"^4.0.0\","
+   ]
+  },
+  {
+   "repo": "github.com/msgbyte/tianji",
+   "path": "src/server/model/billing/index.ts",
+   "commit": "18fff2976282ff04558fd14b09d51eeeef97a4e2",
+   "stars": 3134,
+   "lines": [
+    "} from '@lemonsqueezy/lemonsqueezy.js';"
+   ]
+  },
+  {
+   "repo": "github.com/pockethost/pockethost",
+   "path": ".claude/skills/lemon-squeezy-integration/SKILL.md",
+   "commit": "f004ce1b5bbe9bb32a6a089951a5ad34886a4ceb",
+   "stars": 1443,
+   "lines": [
+    "  Full Lemon Squeezy integration \u2014 REST API, @lemonsqueezy/lemonsqueezy.js server",
+    "| Admin / dynamic checkout | REST API or `@lemonsqueezy/lemonsqueezy.js` | Server only |",
+    "- [server-sdk.md](server-sdk.md) \u2014 `@lemonsqueezy/lemonsqueezy.js`"
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/nextjs-billing",
+   "path": "package.json",
+   "commit": "5ddd76809e8d8fdfc06efb0b902c4fd082977f4f",
+   "stars": 742,
+   "lines": [
+    "    \"@lemonsqueezy/lemonsqueezy.js\": \"^3.2.0\","
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/nextjs-billing",
+   "path": "src/lib/utils.ts",
+   "commit": "5ddd76809e8d8fdfc06efb0b902c4fd082977f4f",
+   "stars": 742,
+   "lines": [
+    "import { type Subscription } from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/nextjs-billing",
+   "path": "src/app/actions.ts",
+   "commit": "5ddd76809e8d8fdfc06efb0b902c4fd082977f4f",
+   "stars": 742,
+   "lines": [
+    "} from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/nextjs-billing",
+   "path": "src/lib/webhook.ts",
+   "commit": "5ddd76809e8d8fdfc06efb0b902c4fd082977f4f",
+   "stars": 742,
+   "lines": [
+    "} from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/nextjs-billing",
+   "path": "src/types/types.ts",
+   "commit": "5ddd76809e8d8fdfc06efb0b902c4fd082977f4f",
+   "stars": 742,
+   "lines": [
+    "import { type Subscription } from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/nextjs-billing",
+   "path": "src/config/lemonsqueezy.ts",
+   "commit": "5ddd76809e8d8fdfc06efb0b902c4fd082977f4f",
+   "stars": 742,
+   "lines": [
+    "import { lemonSqueezySetup } from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/nextjs-billing",
+   "path": "src/components/dashboard/billing/plans/plans.tsx",
+   "commit": "5ddd76809e8d8fdfc06efb0b902c4fd082977f4f",
+   "stars": 742,
+   "lines": [
+    "import { type Subscription } from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/pockethost/pockethost",
+   "path": ".claude/skills/lemon-squeezy-integration/integration-checklist.md",
+   "commit": "f004ce1b5bbe9bb32a6a089951a5ad34886a4ceb",
+   "stars": 1443,
+   "lines": [
+    "- [ ] `@lemonsqueezy/lemonsqueezy.js` installed server-side only"
+   ]
+  },
+  {
+   "repo": "github.com/ssdavidai/alfred",
+   "path": "packages/web/package.json",
+   "commit": "6f5262fab076aac75eee653ad1e9d83081b867be",
+   "stars": 242,
+   "lines": [
+    "    \"@lemonsqueezy/lemonsqueezy.js\": \"^3.2.0\","
+   ]
+  },
+  {
+   "repo": "github.com/nikolai-vysotskyi/trace-mcp",
+   "path": "src/analytics/known-packages.ts",
+   "commit": "599b5868eca4b8397431f4262229e66876cf94cb",
+   "stars": 210,
+   "lines": [
+    "  '@lemonsqueezy/lemonsqueezy.js': { category: 'infra', priority: 'low', plugin: null },"
+   ]
+  },
+  {
+   "repo": "github.com/ericrisco/rsc-harness",
+   "path": "skills/harness/references/providers.yaml",
+   "commit": "6e6b4c193053dcb6b933a66c8b86327e55c3ffcc",
+   "stars": 744,
+   "lines": [
+    "      imports: [\"@lemonsqueezy/lemonsqueezy.js\"]",
+    "      deps: [\"@lemonsqueezy/lemonsqueezy.js\"]"
+   ]
+  },
+  {
+   "repo": "github.com/lhz56/bento",
+   "path": "src/atlas/catalog.js",
+   "commit": "defcaa133877a110f493fb10a8e01b30dc68e119",
+   "stars": 383,
+   "lines": [
+    "    'npm:@lemonsqueezy/lemonsqueezy.js env:LEMON',"
+   ]
+  },
+  {
+   "repo": "github.com/merlinfuchs/kite",
+   "path": "kite-web/package.json",
+   "commit": "6a72e771304352864b59cf5c0965d762f46ec065",
+   "stars": 334,
+   "lines": [
+    "    \"@lemonsqueezy/lemonsqueezy.js\": \"^2.2.0\","
+   ]
+  },
+  {
+   "repo": "github.com/raycast/extensions",
+   "path": "extensions/lemon-squeezy/package.json",
+   "commit": "17515b2545ffe8e264a3ed12787b20819de9352e",
+   "stars": 7902,
+   "lines": [
+    "    \"@lemonsqueezy/lemonsqueezy.js\": \"^4.0.0\","
+   ]
+  },
+  {
+   "repo": "github.com/raycast/extensions",
+   "path": "extensions/lemon-squeezy/src/lemon-squeezy.ts",
+   "commit": "17515b2545ffe8e264a3ed12787b20819de9352e",
+   "stars": 7902,
+   "lines": [
+    "import { lemonSqueezySetup } from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/raycast/extensions",
+   "path": "extensions/lemon-squeezy/src/search-orders.tsx",
+   "commit": "17515b2545ffe8e264a3ed12787b20819de9352e",
+   "stars": 7902,
+   "lines": [
+    "import { listOrders, Order } from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/raycast/extensions",
+   "path": "extensions/lemon-squeezy/src/search-products.tsx",
+   "commit": "17515b2545ffe8e264a3ed12787b20819de9352e",
+   "stars": 7902,
+   "lines": [
+    "import { listProducts } from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/uixmat/firestarta",
+   "path": "yarn.lock",
+   "commit": "510a229c050e47d555b6b2aa3a533c08b024be8e",
+   "stars": 244,
+   "lines": [
+    "\"@lemonsqueezy/lemonsqueezy.js@npm:^1.2.5\":",
+    "  resolution: \"@lemonsqueezy/lemonsqueezy.js@npm:1.2.5\"",
+    "    \"@lemonsqueezy/lemonsqueezy.js\": \"npm:^1.2.5\""
+   ]
+  },
+  {
+   "repo": "github.com/uixmat/firestarta",
+   "path": "package.json",
+   "commit": "510a229c050e47d555b6b2aa3a533c08b024be8e",
+   "stars": 244,
+   "lines": [
+    "    \"@lemonsqueezy/lemonsqueezy.js\": \"^1.2.5\","
+   ]
+  },
+  {
+   "repo": "github.com/uixmat/firestarta",
+   "path": "src/lib/lemonsqueezy/index.ts",
+   "commit": "510a229c050e47d555b6b2aa3a533c08b024be8e",
+   "stars": 244,
+   "lines": [
+    "import { LemonSqueezy } from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/realchendahuang/FlareMo",
+   "path": "apps/worker/src/kernel-boundary.test.ts",
+   "commit": "e179dbb615623facf0a7e07d13a109cfe05a9bd9",
+   "stars": 376,
+   "lines": [
+    "  \"@lemonsqueezy/lemonsqueezy.js\","
+   ]
+  },
+  {
+   "repo": "github.com/SupersaasHQ/lemonrepo",
+   "path": "package.json",
+   "commit": "2793b4e771ce2e9993d232046f9835423dc6a122",
+   "stars": 286,
+   "lines": [
+    "    \"@lemonsqueezy/lemonsqueezy.js\": \"^4.0.0\","
+   ]
+  },
+  {
+   "repo": "github.com/SupersaasHQ/lemonrepo",
+   "path": "server/utils/lemon-squeezy.ts",
+   "commit": "2793b4e771ce2e9993d232046f9835423dc6a122",
+   "stars": 286,
+   "lines": [
+    "} from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/elie222/inbox-zero",
+   "path": "apps/web/package.json",
+   "commit": "059459bb2aded721f965cefbf3fa669540cc0a3b",
+   "stars": 13414,
+   "lines": [
+    "    \"@lemonsqueezy/lemonsqueezy.js\": \"4.0.0\","
+   ]
+  },
+  {
+   "repo": "github.com/elie222/inbox-zero",
+   "path": "apps/web/ee/billing/lemon/index.ts",
+   "commit": "059459bb2aded721f965cefbf3fa669540cc0a3b",
+   "stars": 13414,
+   "lines": [
+    "} from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/borghei/Claude-Skills",
+   "path": "engineering/saas-scaffolder/scripts/saas_scaffolder.py",
+   "commit": "8af464db1719d78007b18bb60079f805ab857739",
+   "stars": 1382,
+   "lines": [
+    "PAY_DEPS = {\"stripe\": {\"stripe\": \"latest\"}, \"lemonsqueezy\": {\"@lemonsqueezy/lemonsqueezy.js\": \"latest\"}, \"none\": {}}"
+   ]
+  },
+  {
+   "repo": "github.com/Houseofmvps/codesight",
+   "path": "src/formatter.ts",
+   "commit": "f9a43d70f0a6538c845884242894d6c0c02f0950",
+   "stars": 1440,
+   "lines": [
+    "    \"stripe\", \"@polar-sh/sdk\", \"resend\", \"@lemonsqueezy/lemonsqueezy.js\","
+   ]
+  },
+  {
+   "repo": "github.com/vercel/next-forge",
+   "path": "docs/content/docs/migrations/payments/lemon-squeezy.mdx",
+   "commit": "f189de79ceef7c1ef69f61f12e272f99b4cdb699",
+   "stars": 7817,
+   "lines": [
+    "npm install @lemonsqueezy/lemonsqueezy.js --filter @repo/payments",
+    "import { lemonSqueezySetup } from '@lemonsqueezy/lemonsqueezy.js';",
+    "export * from '@lemonsqueezy/lemonsqueezy.js';"
+   ]
+  },
+  {
+   "repo": "github.com/Marve10s/Better-Fullstack",
+   "path": "packages/template-generator/src/dependencies/add-deps.ts",
+   "commit": "c39deef0e66f83b4445464a4079fe593d88ef5a0",
+   "stars": 847,
+   "lines": [
+    "  \"@lemonsqueezy/lemonsqueezy.js\": \"^4.0.0\","
+   ]
+  },
+  {
+   "repo": "github.com/Marve10s/Better-Fullstack",
+   "path": "packages/template-generator/src/processors/dependencies/payments-deps.ts",
+   "commit": "c39deef0e66f83b4445464a4079fe593d88ef5a0",
+   "stars": 847,
+   "lines": [
+    "        dependencies: [\"@lemonsqueezy/lemonsqueezy.js\"],",
+    "        dependencies: [\"@lemonsqueezy/lemonsqueezy.js\"],"
+   ]
+  },
+  {
+   "repo": "github.com/Marve10s/Better-Fullstack",
+   "path": "packages/template-generator/templates/payments/lemon-squeezy/server/base/src/lib/lemonsqueezy.ts.hbs",
+   "commit": "c39deef0e66f83b4445464a4079fe593d88ef5a0",
+   "stars": 847,
+   "lines": [
+    "} from \"@lemonsqueezy/lemonsqueezy.js\";"
+   ]
+  },
+  {
+   "repo": "github.com/Marve10s/Better-Fullstack",
+   "path": "packages/template-generator/test/processors/payments-deps.test.ts",
+   "commit": "c39deef0e66f83b4445464a4079fe593d88ef5a0",
+   "stars": 847,
+   "lines": [
+    "      \"@lemonsqueezy/lemonsqueezy.js\",",
+    "      \"@lemonsqueezy/lemonsqueezy.js\","
+   ]
+  },
+  {
+   "repo": "github.com/Marve10s/Better-Fullstack",
+   "path": "apps/web/content/changelog/index.mdx",
+   "commit": "c39deef0e66f83b4445464a4079fe593d88ef5a0",
+   "stars": 847,
+   "lines": [
+    "- Lemon Squeezy: aligned with `@lemonsqueezy/lemonsqueezy.js` v4 types."
+   ]
+  }
+ ],
+ "lemonjs_overlay": [
+  {
+   "repo": "github.com/chinchang/web-maker",
+   "path": "extension-changes.patch",
+   "commit": "a7221fc291945d49b9b50ec6edac2cf973af8af4",
+   "stars": 2707,
+   "lines": [
+    "-\t\tscript.src = 'https://app.lemonsqueezy.com/js/lemon.js';"
+   ]
+  },
+  {
+   "repo": "github.com/chinchang/web-maker",
+   "path": "src/hooks/useCheckout.js",
+   "commit": "a7221fc291945d49b9b50ec6edac2cf973af8af4",
+   "stars": 2707,
+   "lines": [
+    "\t\tscript.src = 'https://app.lemonsqueezy.com/js/lemon.js';"
+   ]
+  },
+  {
+   "repo": "github.com/fancyboi999/Loomic",
+   "path": "apps/web/src/app/layout.tsx",
+   "commit": "21206c30054572291b9df000d84568aeca97aeda",
+   "stars": 338,
+   "lines": [
+    "          src=\"https://app.lemonsqueezy.com/js/lemon.js\""
+   ]
+  },
+  {
+   "repo": "github.com/fancyboi999/Loomic",
+   "path": "apps/web/src/types/lemon-squeezy.d.ts",
+   "commit": "21206c30054572291b9df000d84568aeca97aeda",
+   "stars": 338,
+   "lines": [
+    " * Loaded via <Script src=\"https://app.lemonsqueezy.com/js/lemon.js\" />."
+   ]
+  },
+  {
+   "repo": "github.com/merlinfuchs/kite",
+   "path": "kite-web/src/pages/_document.tsx",
+   "commit": "6a72e771304352864b59cf5c0965d762f46ec065",
+   "stars": 334,
+   "lines": [
+    "        <script src=\"https://app.lemonsqueezy.com/js/lemon.js\" defer></script>"
+   ]
+  },
+  {
+   "repo": "github.com/saas-js/saas-ui",
+   "path": "apps/website/app/layout.tsx",
+   "commit": "992bcaea5cd0f82a0247007d73d4966633c4dce0",
+   "stars": 1658,
+   "lines": [
+    "        <Script src=\"https://app.lemonsqueezy.com/js/lemon.js\" defer />"
+   ]
+  },
+  {
+   "repo": "github.com/withastro/docs",
+   "path": "src/content/docs/en/guides/ecommerce.mdx",
+   "commit": "8d99d4dafa6fe1fa984e9eccce4bc9142f841103",
+   "stars": 1716,
+   "lines": [
+    "    <script src=\"https://app.lemonsqueezy.com/js/lemon.js\" defer></script>"
+   ]
+  },
+  {
+   "repo": "github.com/withastro/docs",
+   "path": "src/content/docs/ko/guides/ecommerce.mdx",
+   "commit": "8d99d4dafa6fe1fa984e9eccce4bc9142f841103",
+   "stars": 1716,
+   "lines": [
+    "    <script src=\"https://app.lemonsqueezy.com/js/lemon.js\" defer></script>"
+   ]
+  },
+  {
+   "repo": "github.com/pockethost/pockethost",
+   "path": ".claude/skills/lemon-squeezy-integration/lemonjs.md",
+   "commit": "f004ce1b5bbe9bb32a6a089951a5ad34886a4ceb",
+   "stars": 1443,
+   "lines": [
+    "<script src=\"https://app.lemonsqueezy.com/js/lemon.js\" defer></script>"
+   ]
+  },
+  {
+   "repo": "github.com/withastro/docs",
+   "path": "src/content/docs/es/guides/ecommerce.mdx",
+   "commit": "8d99d4dafa6fe1fa984e9eccce4bc9142f841103",
+   "stars": 1716,
+   "lines": [
+    "    <script src=\"https://app.lemonsqueezy.com/js/lemon.js\" defer></script>"
+   ]
+  },
+  {
+   "repo": "github.com/withastro/docs",
+   "path": "src/content/docs/ja/guides/ecommerce.mdx",
+   "commit": "8d99d4dafa6fe1fa984e9eccce4bc9142f841103",
+   "stars": 1716,
+   "lines": [
+    "    <script src=\"https://app.lemonsqueezy.com/js/lemon.js\" defer></script>"
+   ]
+  },
+  {
+   "repo": "github.com/withastro/docs",
+   "path": "src/content/docs/fr/guides/ecommerce.mdx",
+   "commit": "8d99d4dafa6fe1fa984e9eccce4bc9142f841103",
+   "stars": 1716,
+   "lines": [
+    "    <script src=\"https://app.lemonsqueezy.com/js/lemon.js\" defer></script>"
+   ]
+  },
+  {
+   "repo": "github.com/withastro/docs",
+   "path": "src/content/docs/zh-cn/guides/ecommerce.mdx",
+   "commit": "8d99d4dafa6fe1fa984e9eccce4bc9142f841103",
+   "stars": 1716,
+   "lines": [
+    "    <script src=\"https://app.lemonsqueezy.com/js/lemon.js\" defer></script>"
+   ]
+  },
+  {
+   "repo": "github.com/withastro/docs",
+   "path": "src/content/docs/pt-br/guides/ecommerce.mdx",
+   "commit": "8d99d4dafa6fe1fa984e9eccce4bc9142f841103",
+   "stars": 1716,
+   "lines": [
+    "    <script src=\"https://app.lemonsqueezy.com/js/lemon.js\" defer></script>"
+   ]
+  },
+  {
+   "repo": "github.com/schedule-x/schedule-x",
+   "path": "website/app/layout.tsx",
+   "commit": "e21b2c2fc0463a565b0a0ac3ff7602cb39b5172b",
+   "stars": 2624,
+   "lines": [
+    "        <Script src=\"https://app.lemonsqueezy.com/js/lemon.js\" />"
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/nextjs-billing",
+   "path": "src/app/dashboard/layout.tsx",
+   "commit": "5ddd76809e8d8fdfc06efb0b902c4fd082977f4f",
+   "stars": 742,
+   "lines": [
+    "        src=\"https://app.lemonsqueezy.com/js/lemon.js\""
+   ]
+  },
+  {
+   "repo": "github.com/uixmat/firestarta",
+   "path": "src/components/marketing/plans/Plans.tsx",
+   "commit": "510a229c050e47d555b6b2aa3a533c08b024be8e",
+   "stars": 244,
+   "lines": [
+    "      <script src=\"https://app.lemonsqueezy.com/js/lemon.js\" defer />"
+   ]
+  },
+  {
+   "repo": "github.com/gokulkrishh/bmrk.cc",
+   "path": "components/settings/plan-upgrade.tsx",
+   "commit": "e17cff78840c81903e4e58435a4dcb3eede9ea4b",
+   "stars": 329,
+   "lines": [
+    "        src=\"https://app.lemonsqueezy.com/js/lemon.js\""
+   ]
+  },
+  {
+   "repo": "github.com/codelitdev/courselit",
+   "path": "apps/web/components/public/payments/checkout.tsx",
+   "commit": "8d5851091ac2ee34db1a0ab25f09ad759b4b869b",
+   "stars": 1315,
+   "lines": [
+    "                src=\"https://app.lemonsqueezy.com/js/lemon.js\""
+   ]
+  },
+  {
+   "repo": "github.com/lmsqueezy/laravel",
+   "path": "resources/views/js.blade.php",
+   "commit": "7e8721ddb9e855629d9cbe54a75702838732d940",
+   "stars": 593,
+   "lines": [
+    "<script src=\"https://app.lemonsqueezy.com/js/lemon.js\" defer></script>"
+   ]
+  },
+  {
+   "repo": "github.com/d-ivashchuk/cascade",
+   "path": "src/app/layout.tsx",
+   "commit": "336691c97e6bf08b1bd8c027c52b147f775e100d",
+   "stars": 656,
+   "lines": [
+    "          src=\"https://app.lemonsqueezy.com/js/lemon.js\""
+   ]
+  },
+  {
+   "repo": "github.com/pay-rails/pay",
+   "path": "docs/lemon_squeezy/2_javascript.md",
+   "commit": "1c4eb985a243fa3ece4f8e9e92b5af30a7dacae4",
+   "stars": 2262,
+   "lines": [
+    "<script src=\"https://app.lemonsqueezy.com/js/lemon.js\" defer></script>"
+   ]
+  },
+  {
+   "repo": "github.com/pay-rails/pay",
+   "path": "test/dummy/app/views/layouts/application.html.erb",
+   "commit": "1c4eb985a243fa3ece4f8e9e92b5af30a7dacae4",
+   "stars": 2262,
+   "lines": [
+    "    <script src=\"https://app.lemonsqueezy.com/js/lemon.js\" defer></script>"
+   ]
+  }
+ ],
+ "webhook_xsig": [],
+ "py_license": [
+  {
+   "repo": "github.com/eliautobot/my-virtual-office",
+   "path": "app/license.py",
+   "commit": "79355ce932d604fa042116cbb6eff5fcbf57619e",
+   "stars": 503,
+   "lines": [
+    "_LS_ACTIVATE_URL = \"https://api.lemonsqueezy.com/v1/licenses/activate\"",
+    "_LS_VALIDATE_URL = \"https://api.lemonsqueezy.com/v1/licenses/validate\"",
+    "_LS_DEACTIVATE_URL = \"https://api.lemonsqueezy.com/v1/licenses/deactivate\""
+   ]
+  }
+ ]
+}
